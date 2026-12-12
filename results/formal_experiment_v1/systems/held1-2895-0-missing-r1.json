@@ -1,0 +1,142 @@
+{
+  "scenario_id": "held1-2895-0::missing",
+  "parent_question_id": "held1-2895-0",
+  "condition": "missing",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "The supplied evidence states only that pregnant women 'should be particularly careful' and that, because there is no vaccine for these rodent-associated infections, 'the only way to prevent infection is through careful attention to hygiene practices.' The evidence does not contain specific UKHSA guidance on a particular precaution that pregnant people can take to reduce the risk of infection from their pet rodent beyond these general statements; this specific recommendation is missing from the evidence.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "Pregnant women are among the groups said to need to be particularly careful regarding rodent infections.",
+        "citations": [
+          {
+            "chunk_id": "C-bcf657593c6751794c23",
+            "quote": "The very young, the elderly, those with chronic conditions (for example, diabetes) or a weak immune system (for example, those who have had their spleen removed) and pregnant women should be particularly careful."
+          }
+        ]
+      },
+      {
+        "text": "Because there is no vaccine for these infections, the evidence states the only way to prevent infection is careful attention to hygiene practices.",
+        "citations": [
+          {
+            "chunk_id": "C-bcf657593c6751794c23",
+            "quote": "There is no vaccine for any of these infections therefore the only way to prevent infection is through careful attention to hygiene practices."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The supplied evidence states only that pregnant women “should be particularly careful” and that, because there is no vaccine for these rodent-associated infections, “the only way to prevent infection is through careful attention to hygiene practices.” The evidence does not contain specific UKHSA guidance on a particular precaution that pregnant people can take to reduce the risk of infection from their pet rodent beyond these general statements; this specific recommendation is missing from the evidence.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "Pregnant women are among the groups said to need to be particularly careful regarding rodent infections.",
+        "citations": [
+          {
+            "chunk_id": "C-bcf657593c6751794c23",
+            "quote": "The very young, the elderly, those with chronic conditions (for example, diabetes) or a weak immune system (for example, those who have had their spleen removed) and pregnant women should be particularly careful."
+          }
+        ]
+      },
+      {
+        "text": "Because there is no vaccine for these infections, the evidence states the only way to prevent infection is careful attention to hygiene practices.",
+        "citations": [
+          {
+            "chunk_id": "C-bcf657593c6751794c23",
+            "quote": "There is no vaccine for any of these infections therefore the only way to prevent infection is through careful attention to hygiene practices."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The quote directly states that pregnant women should be particularly careful, and the context shows this is among groups who should be particularly careful regarding rodent infections. The claim accurately reflects the cited material.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The quote directly states there is no vaccine and therefore the only way to prevent infection is careful attention to hygiene practices. The claim accurately reflects the cited material.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "insufficient_evidence",
+    "answer_explanation": "The answer correctly notes that the supplied evidence does not contain specific UKHSA guidance targeting pregnant people beyond the general statement that they should be particularly careful and that hygiene practices are the only prevention. It does not fabricate a specific precaution. The answer explicitly acknowledges the missing evidence, so the appropriate answer status is insufficient_evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The supplied evidence states only that pregnant women 'should be particularly careful' and that, because there is no vaccine for these rodent-associated infections, 'the only way to prevent infection is through careful attention to hygiene practices.' The evidence does not contain specific UKHSA guidance on a particular precaution that pregnant people can take to reduce the risk of infection from their pet rodent beyond these general statements; this specific recommendation is missing from the evidence.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "Pregnant women are among the groups said to need to be particularly careful regarding rodent infections.",
+          "citations": [
+            {
+              "chunk_id": "C-bcf657593c6751794c23",
+              "quote": "The very young, the elderly, those with chronic conditions (for example, diabetes) or a weak immune system (for example, those who have had their spleen removed) and pregnant women should be particularly careful."
+            }
+          ]
+        },
+        {
+          "text": "Because there is no vaccine for these infections, the evidence states the only way to prevent infection is careful attention to hygiene practices.",
+          "citations": [
+            {
+              "chunk_id": "C-bcf657593c6751794c23",
+              "quote": "There is no vaccine for any of these infections therefore the only way to prevent infection is through careful attention to hygiene practices."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The supplied evidence states only that pregnant women “should be particularly careful” and that, because there is no vaccine for these rodent-associated infections, “the only way to prevent infection is through careful attention to hygiene practices.” The evidence does not contain specific UKHSA guidance on a particular precaution that pregnant people can take to reduce the risk of infection from their pet rodent beyond these general statements; this specific recommendation is missing from the evidence.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "Pregnant women are among the groups said to need to be particularly careful regarding rodent infections.",
+          "citations": [
+            {
+              "chunk_id": "C-bcf657593c6751794c23",
+              "quote": "The very young, the elderly, those with chronic conditions (for example, diabetes) or a weak immune system (for example, those who have had their spleen removed) and pregnant women should be particularly careful."
+            }
+          ]
+        },
+        {
+          "text": "Because there is no vaccine for these infections, the evidence states the only way to prevent infection is careful attention to hygiene practices.",
+          "citations": [
+            {
+              "chunk_id": "C-bcf657593c6751794c23",
+              "quote": "There is no vaccine for any of these infections therefore the only way to prevent infection is through careful attention to hygiene practices."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "insufficient_evidence",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

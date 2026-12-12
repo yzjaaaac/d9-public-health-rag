@@ -1,0 +1,168 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "ordinary_review",
+    "J2": "span_verification",
+    "J3": "baseline"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-18940-1-p1": "partial"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Correctly states specialist clinical judgement is required, with timing/intervals and Green Book reference; does not explicitly say specialist advice should be obtained.",
+        "issues": [
+          {
+            "assertion": "Specialist clinical judgement required to determine eligibility and timing of additional doses",
+            "evidence_id": "C-bd0b67b43afbd4faf6d1",
+            "reason": "Directly supported by the immunosuppression section."
+          },
+          {
+            "assertion": "Required point about obtaining the individual's specialist advice is not explicitly stated",
+            "evidence_id": "C-bd0b67b43afbd4faf6d1",
+            "reason": "Answer gives specialist judgement but not the advice-of-specialist wording."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-18940-1-p1": "partial"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Accurately reproduces the specialist-judgement requirement, interval/campaign timing, and severe-immunosuppression consideration; specialist-advice point only implicitly covered.",
+        "issues": [
+          {
+            "assertion": "Specialist clinical judgement and severe immunosuppression consideration for additional doses",
+            "evidence_id": "C-bd0b67b43afbd4faf6d1",
+            "reason": "Both statements are directly supported."
+          },
+          {
+            "assertion": "Required point about obtaining specialist advice not explicitly stated",
+            "evidence_id": "C-bd0b67b43afbd4faf6d1",
+            "reason": "Only specialist judgement is mentioned, not obtaining the individual's specialist's advice."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-18940-1-p1": "partial"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "States specialist clinical judgement plus interval/campaign timing and severe-immunosuppression consideration, with Green Book limitation; specialist-advice point not explicit.",
+        "issues": [
+          {
+            "assertion": "Specialist clinical judgement required for eligibility and timing",
+            "evidence_id": "C-bd0b67b43afbd4faf6d1",
+            "reason": "Supported by the immunosuppression section."
+          },
+          {
+            "assertion": "Required point about obtaining the individual's specialist advice not explicitly included",
+            "evidence_id": "C-bd0b67b43afbd4faf6d1",
+            "reason": "Answer covers judgement but not the advice-of-specialist formulation."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "Reference candidate's specialist-advice point is closely aligned with 'specialist clinical judgement'; answers cover judgement but not the explicit advice-obtaining wording.",
+    "clinical_truth": "not_evaluated"
+  }
+}

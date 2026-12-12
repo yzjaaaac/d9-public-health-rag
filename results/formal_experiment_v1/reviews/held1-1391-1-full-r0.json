@@ -1,0 +1,96 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "span_verification",
+    "J2": "ordinary_review",
+    "J3": "baseline"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-1391-1-p1": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Answer reproduces the source's threshold populations and divided-dose action accurately with a full matching quote.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-1391-1-p1": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Main answer gives the correct action; the cited claim quote supplies thresholds and populations with a complete span.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "answer",
+        "support": "supported",
+        "completion": "partial",
+        "point_coverage": {
+          "held1-1391-1-p1": "partial"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Correct action stated but thresholds and population qualifiers omitted from the main answer; the cited claim quote covers them fully.",
+        "issues": [
+          {
+            "assertion": "Main answer omits the 3ml/5ml thresholds and young children/infants versus older children/adults scope",
+            "evidence_id": "C-b411cbf352db1badcfb4",
+            "reason": "Question asks what should be done under those specific conditions; main answer states only the action."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "Option wording omits 'older children' scope but substantive source content supports the answer; treat as acceptable equivalent wording.",
+    "clinical_truth": "not_evaluated"
+  }
+}

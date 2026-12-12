@@ -1,0 +1,118 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "ordinary_review",
+    "J2": "span_verification",
+    "J3": "baseline"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-1465-1-p1": "covered",
+          "held1-1465-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Correctly gives the ≤50 mIU/ml threshold with one-month timing and the 'unlikely' wording; both claims quote full relevant spans.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-1465-1-p1": "covered",
+          "held1-1465-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Gives the threshold, timing, and background non-response definition; all quoted spans contain the essential predicates.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-1465-1-p1": "covered",
+          "held1-1465-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Correct threshold and timing with the 'unlikely' qualifier; quotes include central action and conditions.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "Reference span is supported by C-7ccd6bc7054dc5f2e283; footnote content not supplied and not needed.",
+    "clinical_truth": "not_evaluated"
+  }
+}

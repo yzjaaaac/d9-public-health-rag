@@ -1,0 +1,178 @@
+{
+  "scenario_id": "held1-4585-1::full",
+  "parent_question_id": "held1-4585-1",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "According to the UKHSA guidance, patients with AFP who are well suited to nerve transfer surgery are those with more upper rather than lower limb involvement and proximal rather than distal muscle involvement. Additionally, patients who will not spontaneously recover (muscle that has not renervated by 3 and certainly by 6 months) should be considered for nerve transfer surgery.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to nerve transfer surgery.",
+        "citations": [
+          {
+            "chunk_id": "C-d425aaca97e97ff09c28",
+            "quote": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to the well understood and well utilised tool of nerve transfer surgery"
+          }
+        ]
+      },
+      {
+        "text": "Patients who will not spontaneously recover—muscle that has not renervated by 3 (and certainly by 6 months)—should be considered for nerve transfer surgery per local protocols in the USA.",
+        "citations": [
+          {
+            "chunk_id": "C-d425aaca97e97ff09c28",
+            "quote": "any patient who has muscle which has not renervated by 3 (and certainly by 6 months) should be considered for nerve transfer surgery"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "According to the UKHSA guidance, patients with AFP who are well suited to nerve transfer surgery are those with more upper rather than lower limb involvement and proximal rather than distal muscle involvement. Additionally, patients who will not spontaneously recover—muscle that has not renervated by 3 and certainly by 6 months—should be considered for nerve transfer surgery.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to nerve transfer surgery.",
+        "citations": [
+          {
+            "chunk_id": "C-d425aaca97e97ff09c28",
+            "quote": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to the well understood and well utilised tool of nerve transfer surgery"
+          }
+        ]
+      },
+      {
+        "text": "Patients who will not spontaneously recover—muscle that has not renervated by 3 (and certainly by 6 months)—should be considered for nerve transfer surgery.",
+        "citations": [
+          {
+            "chunk_id": "C-d425aaca97e97ff09c28",
+            "quote": "any patient who has muscle which has not renervated by 3 (and certainly by 6 months) should be considered for nerve transfer surgery"
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited quote directly states that case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to nerve transfer surgery. This matches the claim.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The cited quote states that local protocols in the USA are suggesting that any patient who has muscle which has not renervated by 3 (and certainly by 6 months) should be considered for nerve transfer surgery. This supports the claim.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses which AFP patients are well suited for nerve transfer surgery and which should be considered for it, citing relevant UKHSA guidance.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "According to the UKHSA guidance, patients with AFP who are well suited to nerve transfer surgery are those with more upper rather than lower limb involvement and proximal rather than distal muscle involvement. Additionally, patients who will not spontaneously recover (muscle that has not renervated by 3 and certainly by 6 months) should be considered for nerve transfer surgery.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to nerve transfer surgery.",
+          "citations": [
+            {
+              "chunk_id": "C-d425aaca97e97ff09c28",
+              "quote": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to the well understood and well utilised tool of nerve transfer surgery"
+            }
+          ]
+        },
+        {
+          "text": "Patients who will not spontaneously recover—muscle that has not renervated by 3 (and certainly by 6 months)—should be considered for nerve transfer surgery per local protocols in the USA.",
+          "citations": [
+            {
+              "chunk_id": "C-d425aaca97e97ff09c28",
+              "quote": "any patient who has muscle which has not renervated by 3 (and certainly by 6 months) should be considered for nerve transfer surgery"
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "According to the UKHSA guidance, patients with AFP who are well suited to nerve transfer surgery are those with more upper rather than lower limb involvement and proximal rather than distal muscle involvement. Additionally, patients who will not spontaneously recover—muscle that has not renervated by 3 and certainly by 6 months—should be considered for nerve transfer surgery.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to nerve transfer surgery.",
+          "citations": [
+            {
+              "chunk_id": "C-d425aaca97e97ff09c28",
+              "quote": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to the well understood and well utilised tool of nerve transfer surgery"
+            }
+          ]
+        },
+        {
+          "text": "Patients who will not spontaneously recover—muscle that has not renervated by 3 (and certainly by 6 months)—should be considered for nerve transfer surgery.",
+          "citations": [
+            {
+              "chunk_id": "C-d425aaca97e97ff09c28",
+              "quote": "any patient who has muscle which has not renervated by 3 (and certainly by 6 months) should be considered for nerve transfer surgery"
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to nerve transfer surgery. Patients who will not spontaneously recover—muscle that has not renervated by 3 (and certainly by 6 months)—should be considered for nerve transfer surgery per local protocols in the USA.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to nerve transfer surgery.",
+          "citations": [
+            {
+              "chunk_id": "C-d425aaca97e97ff09c28",
+              "quote": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to the well understood and well utilised tool of nerve transfer surgery"
+            }
+          ]
+        },
+        {
+          "text": "Patients who will not spontaneously recover—muscle that has not renervated by 3 (and certainly by 6 months)—should be considered for nerve transfer surgery per local protocols in the USA.",
+          "citations": [
+            {
+              "chunk_id": "C-d425aaca97e97ff09c28",
+              "quote": "any patient who has muscle which has not renervated by 3 (and certainly by 6 months) should be considered for nerve transfer surgery"
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [
+      {
+        "claim_index": 0,
+        "citation_index": 0,
+        "chunk_id": "C-d425aaca97e97ff09c28",
+        "before": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to the well understood and well utilised tool of nerve transfer surgery",
+        "after": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to the well understood and well utilised tool of nerve transfer surgery",
+        "start_char": 378,
+        "end_char": 601,
+        "repair": "unique_horizontal_space_variant_only"
+      }
+    ],
+    "ordinary_quote_repairs": [
+      {
+        "claim_index": 0,
+        "citation_index": 0,
+        "chunk_id": "C-d425aaca97e97ff09c28",
+        "before": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to the well understood and well utilised tool of nerve transfer surgery",
+        "after": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to the well understood and well utilised tool of nerve transfer surgery",
+        "start_char": 378,
+        "end_char": 601,
+        "repair": "unique_horizontal_space_variant_only"
+      }
+    ]
+  },
+  "gate_operational_error": null
+}

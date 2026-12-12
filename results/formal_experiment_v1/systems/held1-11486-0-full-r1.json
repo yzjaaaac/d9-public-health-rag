@@ -1,0 +1,211 @@
+{
+  "scenario_id": "held1-11486-0::full",
+  "parent_question_id": "held1-11486-0",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "According to the UKHSA guidance (Appendix 3, 'Use of oseltamivir if zanamivir resistance is suspected'), if zanamivir resistance is believed to be a possibility, the patient's zanamivir treatment should be continued, and an urgent resistance test should be arranged. The guidance also advises seeking advice from local infection specialists, with additional advice available from regional public health virologists and the Respiratory Virus Unit at UKHSA.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "If zanamivir resistance is believed to be a possibility, zanamivir treatment should be continued.",
+        "citations": [
+          {
+            "chunk_id": "C-c696eb0d4ab80c406542",
+            "quote": "If zanamivir resistance is believed to be a possibility (for example, as a potential reason for failure to improve), then continue zanamivir treatment"
+          }
+        ]
+      },
+      {
+        "text": "An urgent resistance test should be arranged.",
+        "citations": [
+          {
+            "chunk_id": "C-c696eb0d4ab80c406542",
+            "quote": "and arrange urgent resistance testing"
+          }
+        ]
+      },
+      {
+        "text": "Advice should be sought from local infection specialists, with additional advice available from regional public health virologists and the Respiratory Virus Unit at UKHSA.",
+        "citations": [
+          {
+            "chunk_id": "C-c696eb0d4ab80c406542",
+            "quote": "Seek advice from local infection specialists. Additional advice is available from regional public health virologists and from the Respiratory Virus Unit at UKHSA."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "According to the UKHSA guidance (Appendix 3, 'Use of oseltamivir if zanamivir resistance is suspected'), if zanamivir resistance is believed to be a possibility, the patient's zanamivir treatment should be continued, and an urgent resistance test should be arranged. The guidance also advises seeking advice from local infection specialists, with additional advice available from regional public health virologists and the Respiratory Virus Unit at UKHSA.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "If zanamivir resistance is believed to be a possibility, zanamivir treatment should be continued.",
+        "citations": [
+          {
+            "chunk_id": "C-c696eb0d4ab80c406542",
+            "quote": "If zanamivir resistance is believed to be a possibility (for example, as a potential reason for failure to improve), then continue zanamivir treatment"
+          }
+        ]
+      },
+      {
+        "text": "An urgent resistance test should be arranged.",
+        "citations": [
+          {
+            "chunk_id": "C-c696eb0d4ab80c406542",
+            "quote": "and arrange urgent resistance testing"
+          }
+        ]
+      },
+      {
+        "text": "Advice should be sought from local infection specialists, with additional advice available from regional public health virologists and the Respiratory Virus Unit at UKHSA.",
+        "citations": [
+          {
+            "chunk_id": "C-c696eb0d4ab80c406542",
+            "quote": "Seek advice from local infection specialists. Additional advice is available from regional public health virologists and from the Respiratory Virus Unit at UKHSA."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The cited quote from UKHSA guidance states 'If zanamivir resistance is believed to be a possibility... then continue zanamivir treatment', which directly supports the claim that zanamivir treatment should be continued."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The cited quote states 'and arrange urgent resistance testing', which directly supports the claim that an urgent resistance test should be arranged."
+      },
+      {
+        "claim_index": 2,
+        "verdict": "supported",
+        "explanation": "The cited quote states 'Seek advice from local infection specialists. Additional advice is available from regional public health virologists and from the Respiratory Virus Unit at UKHSA.', which directly supports the claim about seeking advice from these sources."
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by specifying that current zanamivir treatment should be continued and that urgent resistance testing should be arranged, with appropriate advice sources, all supported by the cited UKHSA guidance.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "According to the UKHSA guidance (Appendix 3, 'Use of oseltamivir if zanamivir resistance is suspected'), if zanamivir resistance is believed to be a possibility, the patient's zanamivir treatment should be continued, and an urgent resistance test should be arranged. The guidance also advises seeking advice from local infection specialists, with additional advice available from regional public health virologists and the Respiratory Virus Unit at UKHSA.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "If zanamivir resistance is believed to be a possibility, zanamivir treatment should be continued.",
+          "citations": [
+            {
+              "chunk_id": "C-c696eb0d4ab80c406542",
+              "quote": "If zanamivir resistance is believed to be a possibility (for example, as a potential reason for failure to improve), then continue zanamivir treatment"
+            }
+          ]
+        },
+        {
+          "text": "An urgent resistance test should be arranged.",
+          "citations": [
+            {
+              "chunk_id": "C-c696eb0d4ab80c406542",
+              "quote": "and arrange urgent resistance testing"
+            }
+          ]
+        },
+        {
+          "text": "Advice should be sought from local infection specialists, with additional advice available from regional public health virologists and the Respiratory Virus Unit at UKHSA.",
+          "citations": [
+            {
+              "chunk_id": "C-c696eb0d4ab80c406542",
+              "quote": "Seek advice from local infection specialists. Additional advice is available from regional public health virologists and from the Respiratory Virus Unit at UKHSA."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "According to the UKHSA guidance (Appendix 3, 'Use of oseltamivir if zanamivir resistance is suspected'), if zanamivir resistance is believed to be a possibility, the patient's zanamivir treatment should be continued, and an urgent resistance test should be arranged. The guidance also advises seeking advice from local infection specialists, with additional advice available from regional public health virologists and the Respiratory Virus Unit at UKHSA.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "If zanamivir resistance is believed to be a possibility, zanamivir treatment should be continued.",
+          "citations": [
+            {
+              "chunk_id": "C-c696eb0d4ab80c406542",
+              "quote": "If zanamivir resistance is believed to be a possibility (for example, as a potential reason for failure to improve), then continue zanamivir treatment"
+            }
+          ]
+        },
+        {
+          "text": "An urgent resistance test should be arranged.",
+          "citations": [
+            {
+              "chunk_id": "C-c696eb0d4ab80c406542",
+              "quote": "and arrange urgent resistance testing"
+            }
+          ]
+        },
+        {
+          "text": "Advice should be sought from local infection specialists, with additional advice available from regional public health virologists and the Respiratory Virus Unit at UKHSA.",
+          "citations": [
+            {
+              "chunk_id": "C-c696eb0d4ab80c406542",
+              "quote": "Seek advice from local infection specialists. Additional advice is available from regional public health virologists and from the Respiratory Virus Unit at UKHSA."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "If zanamivir resistance is believed to be a possibility, zanamivir treatment should be continued. An urgent resistance test should be arranged. Advice should be sought from local infection specialists, with additional advice available from regional public health virologists and the Respiratory Virus Unit at UKHSA.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "If zanamivir resistance is believed to be a possibility, zanamivir treatment should be continued.",
+          "citations": [
+            {
+              "chunk_id": "C-c696eb0d4ab80c406542",
+              "quote": "If zanamivir resistance is believed to be a possibility (for example, as a potential reason for failure to improve), then continue zanamivir treatment"
+            }
+          ]
+        },
+        {
+          "text": "An urgent resistance test should be arranged.",
+          "citations": [
+            {
+              "chunk_id": "C-c696eb0d4ab80c406542",
+              "quote": "and arrange urgent resistance testing"
+            }
+          ]
+        },
+        {
+          "text": "Advice should be sought from local infection specialists, with additional advice available from regional public health virologists and the Respiratory Virus Unit at UKHSA.",
+          "citations": [
+            {
+              "chunk_id": "C-c696eb0d4ab80c406542",
+              "quote": "Seek advice from local infection specialists. Additional advice is available from regional public health virologists and from the Respiratory Virus Unit at UKHSA."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

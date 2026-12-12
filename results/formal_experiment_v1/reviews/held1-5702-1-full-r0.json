@@ -1,0 +1,90 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "span_verification",
+    "J2": "baseline",
+    "J3": "ordinary_review"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-5702-1-p1": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Directly states the 24-hour duration after fever and respiratory symptom resolution in immunocompetent patients, matching the guidance.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-5702-1-p1": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Correctly reports the 24-hour post-resolution duration with proper attribution and complete quote.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-5702-1-p1": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Identical correct answer to J2 with matching citation and full coverage of the required point.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "Question's 'UKHSA' label identifies the collection; retrieved chunks are PHE-branded guidance, but authorship is not required to answer.",
+    "clinical_truth": "not_evaluated"
+  }
+}

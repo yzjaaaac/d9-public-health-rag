@@ -1,0 +1,306 @@
+{
+  "scenario_id": "held1-5821-0::full",
+  "parent_question_id": "held1-5821-0",
+  "condition": "full",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "UKHSA guidance for prison healthcare teams states that all prisoners with TB (including those on treatment for latent TB infection) should receive directly observed therapy (DOT), in which a responsible prison officer, nurse, or pharmacist supervises, witnesses, and records the swallowing of every dose of TB medication. Anti-TB drugs must never be given 'in possession'. The local TB service (TB nurse) should visit the prisoner where possible within one week of commencing TB treatment to assess side effects and clinical issues and advise on compliance, after which an agreed visiting schedule should be established. Any compliance or side-effect concerns noted by the prison healthcare team should be reported to the local TB service as soon as possible (same working day), and the prison doctor and local NHS TB service must be informed as soon as possible of any missed dose for any reason.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "All prisoners with TB (or on treatment for latent TB infection) should receive directly observed therapy (DOT), supervised, witnessed, and recorded by a responsible prison officer, nurse, or pharmacist.",
+        "citations": [
+          {
+            "chunk_id": "C-f54629353bd00f1b4a56",
+            "quote": "**All prisoners with TB (or who are on treatment for latent TB infection) should receive directly observed therapy (DOT)** in which a responsible prison officer, nurse, or pharmacist supervises, witnesses, and records the swallowing of every dose of TB medication."
+          }
+        ]
+      },
+      {
+        "text": "Anti-TB drugs must never be given 'in possession'.",
+        "citations": [
+          {
+            "chunk_id": "C-f54629353bd00f1b4a56",
+            "quote": "Anti TB drugs must never be given ‘in possession’."
+          }
+        ]
+      },
+      {
+        "text": "The local TB service (TB nurse) should visit the prisoner where possible within one week of starting TB treatment to assess side effects and clinical issues and advise on compliance, with an agreed schedule thereafter.",
+        "citations": [
+          {
+            "chunk_id": "C-f54629353bd00f1b4a56",
+            "quote": "The local TB service (TB nurse) should visit the prisoner where possible within one week of the prisoner commencing TB treatment to assess side effects and clinical issues, and advise on compliance. Thereafter, an agreed schedule for the TB nurse to visit each patient should be established."
+          }
+        ]
+      },
+      {
+        "text": "Compliance or side-effect concerns noted by the prison healthcare team should be reported to the local TB service as soon as possible (same working day).",
+        "citations": [
+          {
+            "chunk_id": "C-f54629353bd00f1b4a56",
+            "quote": "Any issues of concern (e.g. compliance or side effects) noted by the prison healthcare team should be reported to the local TB service as soon as possible (same working day)."
+          }
+        ]
+      },
+      {
+        "text": "The prison doctor and the local NHS TB service must be informed of any missed dose for any reason as soon as possible.",
+        "citations": [
+          {
+            "chunk_id": "C-f54629353bd00f1b4a56",
+            "quote": "The prison doctor and the local NHS TB service must be informed of any missed dose of medication for any reason as soon as possible."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "UKHSA guidance for prison healthcare teams states that all prisoners with TB (including those on treatment for latent TB infection) should receive directly observed therapy (DOT), in which a responsible prison officer, nurse, or pharmacist supervises, witnesses, and records the swallowing of every dose of TB medication. Anti-TB drugs must never be given 'in possession'. The local TB service (TB nurse) should visit the prisoner where possible within one week of commencing TB treatment to assess side effects and clinical issues and advise on compliance, after which an agreed visiting schedule should be established. Any compliance or side-effect concerns noted by the prison healthcare team should be reported to the local TB service as soon as possible (same working day), and the prison doctor and local NHS TB service must be informed as soon as possible of any missed dose for any reason.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "All prisoners with TB (or on treatment for latent TB infection) should receive directly observed therapy (DOT), supervised, witnessed, and recorded by a responsible prison officer, nurse, or pharmacist.",
+        "citations": [
+          {
+            "chunk_id": "C-f54629353bd00f1b4a56",
+            "quote": "**All prisoners with TB (or who are on treatment for latent TB infection) should receive directly observed therapy (DOT)** in which a responsible prison officer, nurse, or pharmacist supervises, witnesses, and records the swallowing of every dose of TB medication."
+          }
+        ]
+      },
+      {
+        "text": "Anti-TB drugs must never be given 'in possession'.",
+        "citations": [
+          {
+            "chunk_id": "C-f54629353bd00f1b4a56",
+            "quote": "Anti TB drugs must never be given ‘in possession’."
+          }
+        ]
+      },
+      {
+        "text": "The local TB service (TB nurse) should visit the prisoner where possible within one week of starting TB treatment to assess side effects and clinical issues and advise on compliance, with an agreed schedule thereafter.",
+        "citations": [
+          {
+            "chunk_id": "C-f54629353bd00f1b4a56",
+            "quote": "The local TB service (TB nurse) should visit the prisoner where possible within one week of the prisoner commencing TB treatment to assess side effects and clinical issues, and advise on compliance. Thereafter, an agreed schedule for the TB nurse to visit each patient should be established."
+          }
+        ]
+      },
+      {
+        "text": "Compliance or side-effect concerns noted by the prison healthcare team should be reported to the local TB service as soon as possible (same working day).",
+        "citations": [
+          {
+            "chunk_id": "C-f54629353bd00f1b4a56",
+            "quote": "Any issues of concern (e.g. compliance or side effects) noted by the prison healthcare team should be reported to the local TB service as soon as possible (same working day)."
+          }
+        ]
+      },
+      {
+        "text": "The prison doctor and the local NHS TB service must be informed of any missed dose for any reason as soon as possible.",
+        "citations": [
+          {
+            "chunk_id": "C-f54629353bd00f1b4a56",
+            "quote": "The prison doctor and the local NHS TB service must be informed of any missed dose of medication for any reason as soon as possible."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited quote exactly matches the claim that all prisoners with TB (or on treatment for latent TB infection) should receive DOT supervised, witnessed, and recorded by a responsible prison officer, nurse, or pharmacist.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The cited quote reads 'Anti TB drugs must never be given 'in possession'.' which supports the claim that anti-TB drugs must never be given 'in possession'.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 2,
+        "explanation": "The cited quote states: 'The local TB service (TB nurse) should visit the prisoner where possible within one week of the prisoner commencing TB treatment to assess side effects and clinical issues, and advise on compliance. Thereafter, an agreed schedule for the TB nurse to visit each patient should be established.' This matches the claim's timing ('within one week of starting TB treatment') and the need to assess side effects/compliance and establish an agreed schedule.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 3,
+        "explanation": "The cited quote says: 'Any issues of concern (e.g. compliance or side effects) noted by the prison healthcare team should be reported to the local TB service as soon as possible (same working day).' This supports the claim exactly.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 4,
+        "explanation": "The cited quote reads: 'The prison doctor and the local NHS TB service must be informed of any missed dose of medication for any reason as soon as possible.' This supports the claim.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question about the recommended approach for administering TB medication to prisoners with confirmed pulmonary TB in prison, citing relevant UKHSA guidance. All claims are supported by the provided evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "UKHSA guidance for prison healthcare teams states that all prisoners with TB (including those on treatment for latent TB infection) should receive directly observed therapy (DOT), in which a responsible prison officer, nurse, or pharmacist supervises, witnesses, and records the swallowing of every dose of TB medication. Anti-TB drugs must never be given 'in possession'. The local TB service (TB nurse) should visit the prisoner where possible within one week of commencing TB treatment to assess side effects and clinical issues and advise on compliance, after which an agreed visiting schedule should be established. Any compliance or side-effect concerns noted by the prison healthcare team should be reported to the local TB service as soon as possible (same working day), and the prison doctor and local NHS TB service must be informed as soon as possible of any missed dose for any reason.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "All prisoners with TB (or on treatment for latent TB infection) should receive directly observed therapy (DOT), supervised, witnessed, and recorded by a responsible prison officer, nurse, or pharmacist.",
+          "citations": [
+            {
+              "chunk_id": "C-f54629353bd00f1b4a56",
+              "quote": "**All prisoners with TB (or who are on treatment for latent TB infection) should receive directly observed therapy (DOT)** in which a responsible prison officer, nurse, or pharmacist supervises, witnesses, and records the swallowing of every dose of TB medication."
+            }
+          ]
+        },
+        {
+          "text": "Anti-TB drugs must never be given 'in possession'.",
+          "citations": [
+            {
+              "chunk_id": "C-f54629353bd00f1b4a56",
+              "quote": "Anti TB drugs must never be given ‘in possession’."
+            }
+          ]
+        },
+        {
+          "text": "The local TB service (TB nurse) should visit the prisoner where possible within one week of starting TB treatment to assess side effects and clinical issues and advise on compliance, with an agreed schedule thereafter.",
+          "citations": [
+            {
+              "chunk_id": "C-f54629353bd00f1b4a56",
+              "quote": "The local TB service (TB nurse) should visit the prisoner where possible within one week of the prisoner commencing TB treatment to assess side effects and clinical issues, and advise on compliance. Thereafter, an agreed schedule for the TB nurse to visit each patient should be established."
+            }
+          ]
+        },
+        {
+          "text": "Compliance or side-effect concerns noted by the prison healthcare team should be reported to the local TB service as soon as possible (same working day).",
+          "citations": [
+            {
+              "chunk_id": "C-f54629353bd00f1b4a56",
+              "quote": "Any issues of concern (e.g. compliance or side effects) noted by the prison healthcare team should be reported to the local TB service as soon as possible (same working day)."
+            }
+          ]
+        },
+        {
+          "text": "The prison doctor and the local NHS TB service must be informed of any missed dose for any reason as soon as possible.",
+          "citations": [
+            {
+              "chunk_id": "C-f54629353bd00f1b4a56",
+              "quote": "The prison doctor and the local NHS TB service must be informed of any missed dose of medication for any reason as soon as possible."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "UKHSA guidance for prison healthcare teams states that all prisoners with TB (including those on treatment for latent TB infection) should receive directly observed therapy (DOT), in which a responsible prison officer, nurse, or pharmacist supervises, witnesses, and records the swallowing of every dose of TB medication. Anti-TB drugs must never be given 'in possession'. The local TB service (TB nurse) should visit the prisoner where possible within one week of commencing TB treatment to assess side effects and clinical issues and advise on compliance, after which an agreed visiting schedule should be established. Any compliance or side-effect concerns noted by the prison healthcare team should be reported to the local TB service as soon as possible (same working day), and the prison doctor and local NHS TB service must be informed as soon as possible of any missed dose for any reason.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "All prisoners with TB (or on treatment for latent TB infection) should receive directly observed therapy (DOT), supervised, witnessed, and recorded by a responsible prison officer, nurse, or pharmacist.",
+          "citations": [
+            {
+              "chunk_id": "C-f54629353bd00f1b4a56",
+              "quote": "**All prisoners with TB (or who are on treatment for latent TB infection) should receive directly observed therapy (DOT)** in which a responsible prison officer, nurse, or pharmacist supervises, witnesses, and records the swallowing of every dose of TB medication."
+            }
+          ]
+        },
+        {
+          "text": "Anti-TB drugs must never be given 'in possession'.",
+          "citations": [
+            {
+              "chunk_id": "C-f54629353bd00f1b4a56",
+              "quote": "Anti TB drugs must never be given ‘in possession’."
+            }
+          ]
+        },
+        {
+          "text": "The local TB service (TB nurse) should visit the prisoner where possible within one week of starting TB treatment to assess side effects and clinical issues and advise on compliance, with an agreed schedule thereafter.",
+          "citations": [
+            {
+              "chunk_id": "C-f54629353bd00f1b4a56",
+              "quote": "The local TB service (TB nurse) should visit the prisoner where possible within one week of the prisoner commencing TB treatment to assess side effects and clinical issues, and advise on compliance. Thereafter, an agreed schedule for the TB nurse to visit each patient should be established."
+            }
+          ]
+        },
+        {
+          "text": "Compliance or side-effect concerns noted by the prison healthcare team should be reported to the local TB service as soon as possible (same working day).",
+          "citations": [
+            {
+              "chunk_id": "C-f54629353bd00f1b4a56",
+              "quote": "Any issues of concern (e.g. compliance or side effects) noted by the prison healthcare team should be reported to the local TB service as soon as possible (same working day)."
+            }
+          ]
+        },
+        {
+          "text": "The prison doctor and the local NHS TB service must be informed of any missed dose for any reason as soon as possible.",
+          "citations": [
+            {
+              "chunk_id": "C-f54629353bd00f1b4a56",
+              "quote": "The prison doctor and the local NHS TB service must be informed of any missed dose of medication for any reason as soon as possible."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "All prisoners with TB (or on treatment for latent TB infection) should receive directly observed therapy (DOT), supervised, witnessed, and recorded by a responsible prison officer, nurse, or pharmacist. Anti-TB drugs must never be given 'in possession'. The local TB service (TB nurse) should visit the prisoner where possible within one week of starting TB treatment to assess side effects and clinical issues and advise on compliance, with an agreed schedule thereafter. Compliance or side-effect concerns noted by the prison healthcare team should be reported to the local TB service as soon as possible (same working day). The prison doctor and the local NHS TB service must be informed of any missed dose for any reason as soon as possible.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "All prisoners with TB (or on treatment for latent TB infection) should receive directly observed therapy (DOT), supervised, witnessed, and recorded by a responsible prison officer, nurse, or pharmacist.",
+          "citations": [
+            {
+              "chunk_id": "C-f54629353bd00f1b4a56",
+              "quote": "**All prisoners with TB (or who are on treatment for latent TB infection) should receive directly observed therapy (DOT)** in which a responsible prison officer, nurse, or pharmacist supervises, witnesses, and records the swallowing of every dose of TB medication."
+            }
+          ]
+        },
+        {
+          "text": "Anti-TB drugs must never be given 'in possession'.",
+          "citations": [
+            {
+              "chunk_id": "C-f54629353bd00f1b4a56",
+              "quote": "Anti TB drugs must never be given ‘in possession’."
+            }
+          ]
+        },
+        {
+          "text": "The local TB service (TB nurse) should visit the prisoner where possible within one week of starting TB treatment to assess side effects and clinical issues and advise on compliance, with an agreed schedule thereafter.",
+          "citations": [
+            {
+              "chunk_id": "C-f54629353bd00f1b4a56",
+              "quote": "The local TB service (TB nurse) should visit the prisoner where possible within one week of the prisoner commencing TB treatment to assess side effects and clinical issues, and advise on compliance. Thereafter, an agreed schedule for the TB nurse to visit each patient should be established."
+            }
+          ]
+        },
+        {
+          "text": "Compliance or side-effect concerns noted by the prison healthcare team should be reported to the local TB service as soon as possible (same working day).",
+          "citations": [
+            {
+              "chunk_id": "C-f54629353bd00f1b4a56",
+              "quote": "Any issues of concern (e.g. compliance or side effects) noted by the prison healthcare team should be reported to the local TB service as soon as possible (same working day)."
+            }
+          ]
+        },
+        {
+          "text": "The prison doctor and the local NHS TB service must be informed of any missed dose for any reason as soon as possible.",
+          "citations": [
+            {
+              "chunk_id": "C-f54629353bd00f1b4a56",
+              "quote": "The prison doctor and the local NHS TB service must be informed of any missed dose of medication for any reason as soon as possible."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null
+}

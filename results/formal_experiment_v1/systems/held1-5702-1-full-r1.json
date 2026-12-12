@@ -1,0 +1,111 @@
+{
+  "scenario_id": "held1-5702-1::full",
+  "parent_question_id": "held1-5702-1",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "For immunocompetent patients, isolation precautions should generally be continued for 24 hours after resolution of fever and respiratory symptoms attributable to influenza.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "For immunocompetent patients, the duration of isolation precautions should generally be continued for 24 hours after resolution of fever and respiratory symptoms attributable to influenza.",
+        "citations": [
+          {
+            "chunk_id": "C-13eb87488a12f1b94bc9",
+            "quote": "Generally, the duration of isolation precautions for immunocompetent patients should be continued for 24 hours after resolution of fever and respiratory symptoms attributable to influenza."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "For immunocompetent patients, isolation precautions should generally be continued for 24 hours after resolution of fever and respiratory symptoms attributable to influenza.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "For immunocompetent patients, the duration of isolation precautions should generally be continued for 24 hours after resolution of fever and respiratory symptoms attributable to influenza.",
+        "citations": [
+          {
+            "chunk_id": "C-13eb87488a12f1b94bc9",
+            "quote": "Generally, the duration of isolation precautions for immunocompetent patients should be continued for 24 hours after resolution of fever and respiratory symptoms attributable to influenza."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited quote from the UKHSA guidance directly states that for immunocompetent patients, the duration of isolation precautions should be continued for 24 hours after resolution of fever and respiratory symptoms attributable to influenza. The answer restates this guidance accurately without adding conditions or altering the timeframe.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question and is fully supported by the provided evidence, which explicitly matches the requested duration and patient population.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "For immunocompetent patients, isolation precautions should generally be continued for 24 hours after resolution of fever and respiratory symptoms attributable to influenza.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "For immunocompetent patients, the duration of isolation precautions should generally be continued for 24 hours after resolution of fever and respiratory symptoms attributable to influenza.",
+          "citations": [
+            {
+              "chunk_id": "C-13eb87488a12f1b94bc9",
+              "quote": "Generally, the duration of isolation precautions for immunocompetent patients should be continued for 24 hours after resolution of fever and respiratory symptoms attributable to influenza."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "For immunocompetent patients, isolation precautions should generally be continued for 24 hours after resolution of fever and respiratory symptoms attributable to influenza.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "For immunocompetent patients, the duration of isolation precautions should generally be continued for 24 hours after resolution of fever and respiratory symptoms attributable to influenza.",
+          "citations": [
+            {
+              "chunk_id": "C-13eb87488a12f1b94bc9",
+              "quote": "Generally, the duration of isolation precautions for immunocompetent patients should be continued for 24 hours after resolution of fever and respiratory symptoms attributable to influenza."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "For immunocompetent patients, the duration of isolation precautions should generally be continued for 24 hours after resolution of fever and respiratory symptoms attributable to influenza.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "For immunocompetent patients, the duration of isolation precautions should generally be continued for 24 hours after resolution of fever and respiratory symptoms attributable to influenza.",
+          "citations": [
+            {
+              "chunk_id": "C-13eb87488a12f1b94bc9",
+              "quote": "Generally, the duration of isolation precautions for immunocompetent patients should be continued for 24 hours after resolution of fever and respiratory symptoms attributable to influenza."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

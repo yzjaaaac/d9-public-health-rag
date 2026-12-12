@@ -1,0 +1,206 @@
+{
+  "scenario_id": "held1-12752-0::full",
+  "parent_question_id": "held1-12752-0",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "According to the UKHSA guidance, devices should be microbiologically monitored according to instructions from the manufacturer and according to Legionella spp advice from HSE. In England, PHE (now UKHSA) offers a laboratory service for water microbiology including mycobacteria and Legionella in water samples from HCUs, and providers should contact their nearest PHE Food Water and Environment laboratory for more information; for Wales, Scotland and Northern Ireland, providers should refer to the local guidance published alongside the document.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Devices should be microbiologically monitored according to instructions from the manufacturer and according to Legionella spp advice from HSE.",
+        "citations": [
+          {
+            "chunk_id": "C-2688714f89dccf908c97",
+            "quote": "Devices should be microbiologically monitored according to instructions from the manufacturer and according to *Legionella* spp advice from HSE below."
+          }
+        ]
+      },
+      {
+        "text": "In England, PHE offers a laboratory service for water microbiology including mycobacteria and Legionella in water samples from HCUs, and providers should contact their nearest PHE Food Water and Environment laboratory for more information.",
+        "citations": [
+          {
+            "chunk_id": "C-2688714f89dccf908c97",
+            "quote": "In England, PHE offers a laboratory service for water microbiology including mycobacteria and Legionella in water samples from HCUs. Contact your nearest PHE Food Water and Environment laboratory for more information."
+          }
+        ]
+      },
+      {
+        "text": "For Wales, Scotland and Northern Ireland, providers should refer to the local guidance published alongside this document.",
+        "citations": [
+          {
+            "chunk_id": "C-2688714f89dccf908c97",
+            "quote": "For Wales, Scotland and Northern Ireland, refer to the local guidance published alongside this document."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "According to the UKHSA guidance, devices should be microbiologically monitored according to instructions from the manufacturer and according to Legionella spp advice from HSE. In England, PHE offers a laboratory service for water microbiology including mycobacteria and Legionella in water samples from HCUs; providers should contact their nearest PHE Food Water and Environment laboratory for more information. For Wales, Scotland and Northern Ireland, providers should refer to the local guidance published alongside the document.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Devices should be microbiologically monitored according to instructions from the manufacturer and according to Legionella spp advice from HSE.",
+        "citations": [
+          {
+            "chunk_id": "C-2688714f89dccf908c97",
+            "quote": "Devices should be microbiologically monitored according to instructions from the manufacturer and according to *Legionella* spp advice from HSE below."
+          }
+        ]
+      },
+      {
+        "text": "In England, PHE offers a laboratory service for water microbiology including mycobacteria and Legionella in water samples from HCUs, and providers should contact their nearest PHE Food Water and Environment laboratory for more information.",
+        "citations": [
+          {
+            "chunk_id": "C-2688714f89dccf908c97",
+            "quote": "In England, PHE offers a laboratory service for water microbiology including mycobacteria and Legionella in water samples from HCUs. Contact your nearest PHE Food Water and Environment laboratory for more information."
+          }
+        ]
+      },
+      {
+        "text": "For Wales, Scotland and Northern Ireland, providers should refer to the local guidance published alongside this document.",
+        "citations": [
+          {
+            "chunk_id": "C-2688714f89dccf908c97",
+            "quote": "For Wales, Scotland and Northern Ireland, refer to the local guidance published alongside this document."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited passage states, 'Devices should be microbiologically monitored according to instructions from the manufacturer and according to *Legionella* spp advice from HSE below.' The answer accurately repeats this guidance.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The cited passage states, 'In England, PHE offers a laboratory service for water microbiology including mycobacteria and Legionella in water samples from HCUs. Contact your nearest PHE Food Water and Environment laboratory for more information.' The answer accurately repeats this, substituting PHE (now UKHSA) but retaining PHE.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 2,
+        "explanation": "The cited passage states, 'For Wales, Scotland and Northern Ireland, refer to the local guidance published alongside this document.' The answer accurately repeats this, using 'providers should refer'.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by summarizing the UKHSA guidance on microbiological monitoring of HCUs, including manufacturer instructions, HSE Legionella advice, PHE laboratory services, and referral to local guidance for devolved administrations. All provided claims are supported by the cited evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "According to the UKHSA guidance, devices should be microbiologically monitored according to instructions from the manufacturer and according to Legionella spp advice from HSE. In England, PHE (now UKHSA) offers a laboratory service for water microbiology including mycobacteria and Legionella in water samples from HCUs, and providers should contact their nearest PHE Food Water and Environment laboratory for more information; for Wales, Scotland and Northern Ireland, providers should refer to the local guidance published alongside the document.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Devices should be microbiologically monitored according to instructions from the manufacturer and according to Legionella spp advice from HSE.",
+          "citations": [
+            {
+              "chunk_id": "C-2688714f89dccf908c97",
+              "quote": "Devices should be microbiologically monitored according to instructions from the manufacturer and according to *Legionella* spp advice from HSE below."
+            }
+          ]
+        },
+        {
+          "text": "In England, PHE offers a laboratory service for water microbiology including mycobacteria and Legionella in water samples from HCUs, and providers should contact their nearest PHE Food Water and Environment laboratory for more information.",
+          "citations": [
+            {
+              "chunk_id": "C-2688714f89dccf908c97",
+              "quote": "In England, PHE offers a laboratory service for water microbiology including mycobacteria and Legionella in water samples from HCUs. Contact your nearest PHE Food Water and Environment laboratory for more information."
+            }
+          ]
+        },
+        {
+          "text": "For Wales, Scotland and Northern Ireland, providers should refer to the local guidance published alongside this document.",
+          "citations": [
+            {
+              "chunk_id": "C-2688714f89dccf908c97",
+              "quote": "For Wales, Scotland and Northern Ireland, refer to the local guidance published alongside this document."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "According to the UKHSA guidance, devices should be microbiologically monitored according to instructions from the manufacturer and according to Legionella spp advice from HSE. In England, PHE offers a laboratory service for water microbiology including mycobacteria and Legionella in water samples from HCUs; providers should contact their nearest PHE Food Water and Environment laboratory for more information. For Wales, Scotland and Northern Ireland, providers should refer to the local guidance published alongside the document.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Devices should be microbiologically monitored according to instructions from the manufacturer and according to Legionella spp advice from HSE.",
+          "citations": [
+            {
+              "chunk_id": "C-2688714f89dccf908c97",
+              "quote": "Devices should be microbiologically monitored according to instructions from the manufacturer and according to *Legionella* spp advice from HSE below."
+            }
+          ]
+        },
+        {
+          "text": "In England, PHE offers a laboratory service for water microbiology including mycobacteria and Legionella in water samples from HCUs, and providers should contact their nearest PHE Food Water and Environment laboratory for more information.",
+          "citations": [
+            {
+              "chunk_id": "C-2688714f89dccf908c97",
+              "quote": "In England, PHE offers a laboratory service for water microbiology including mycobacteria and Legionella in water samples from HCUs. Contact your nearest PHE Food Water and Environment laboratory for more information."
+            }
+          ]
+        },
+        {
+          "text": "For Wales, Scotland and Northern Ireland, providers should refer to the local guidance published alongside this document.",
+          "citations": [
+            {
+              "chunk_id": "C-2688714f89dccf908c97",
+              "quote": "For Wales, Scotland and Northern Ireland, refer to the local guidance published alongside this document."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "Devices should be microbiologically monitored according to instructions from the manufacturer and according to Legionella spp advice from HSE. In England, PHE offers a laboratory service for water microbiology including mycobacteria and Legionella in water samples from HCUs, and providers should contact their nearest PHE Food Water and Environment laboratory for more information. For Wales, Scotland and Northern Ireland, providers should refer to the local guidance published alongside this document.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Devices should be microbiologically monitored according to instructions from the manufacturer and according to Legionella spp advice from HSE.",
+          "citations": [
+            {
+              "chunk_id": "C-2688714f89dccf908c97",
+              "quote": "Devices should be microbiologically monitored according to instructions from the manufacturer and according to *Legionella* spp advice from HSE below."
+            }
+          ]
+        },
+        {
+          "text": "In England, PHE offers a laboratory service for water microbiology including mycobacteria and Legionella in water samples from HCUs, and providers should contact their nearest PHE Food Water and Environment laboratory for more information.",
+          "citations": [
+            {
+              "chunk_id": "C-2688714f89dccf908c97",
+              "quote": "In England, PHE offers a laboratory service for water microbiology including mycobacteria and Legionella in water samples from HCUs. Contact your nearest PHE Food Water and Environment laboratory for more information."
+            }
+          ]
+        },
+        {
+          "text": "For Wales, Scotland and Northern Ireland, providers should refer to the local guidance published alongside this document.",
+          "citations": [
+            {
+              "chunk_id": "C-2688714f89dccf908c97",
+              "quote": "For Wales, Scotland and Northern Ireland, refer to the local guidance published alongside this document."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null
+}

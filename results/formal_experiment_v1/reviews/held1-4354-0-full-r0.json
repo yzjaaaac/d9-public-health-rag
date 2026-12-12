@@ -1,0 +1,144 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "span_verification",
+    "J2": "ordinary_review",
+    "J3": "baseline"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-4354-0-p1": "covered",
+          "held1-4354-0-p2": "covered",
+          "held1-4354-0-p3": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "All three required points are correctly attributed, but the 70-80 span quote omits the 'eligible patients not previously vaccinated' framing from its local antecedent.",
+        "issues": [
+          {
+            "assertion": "70-80 age bullet framed as eligible patients not previously vaccinated",
+            "evidence_id": "C-cf86124d7b039e77a0c3",
+            "reason": "Quote ends at the age phrase and misses the preceding 'identify eligible patients who have not received shingles vaccine previously' predicate, though the answer text itself states the prior-vaccination framing."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "partial"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-4354-0-p1": "covered",
+          "held1-4354-0-p2": "covered",
+          "held1-4354-0-p3": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "Content is correct and complete, but the 70-80 citation truncates before the 'not previously vaccinated' framing.",
+        "issues": [
+          {
+            "assertion": "70-80 age bullet framed as eligible patients not previously vaccinated",
+            "evidence_id": "C-cf86124d7b039e77a0c3",
+            "reason": "Quoted span stops at the age range and does not include the local predicate about prior vaccination, though the answer text states it."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "partial"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-4354-0-p1": "covered",
+          "held1-4354-0-p2": "covered",
+          "held1-4354-0-p3": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "Correct and complete content, but the 70-80 quote omits the prior-vaccination antecedent that frames eligibility.",
+        "issues": [
+          {
+            "assertion": "70-80 age bullet framed as eligible patients not previously vaccinated",
+            "evidence_id": "C-cf86124d7b039e77a0c3",
+            "reason": "Span ends before the 'identify eligible patients who have not received shingles vaccine previously' predicate."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "partial"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "All required points align with source text; answers consistently separate dated cohorts from the undated 70-80 bullet without wrongly merging dates.",
+    "clinical_truth": "not_evaluated"
+  }
+}

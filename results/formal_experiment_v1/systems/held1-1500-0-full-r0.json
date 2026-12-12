@@ -1,0 +1,266 @@
+{
+  "scenario_id": "held1-1500-0::full",
+  "parent_question_id": "held1-1500-0",
+  "condition": "full",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "UKHSA guidance states that a history of heparin-induced thrombocytopaenia and thrombosis (HITT or HIT type 2) is a contraindication to vaccination with the AZ vaccine, and such individuals may be offered an alternative COVID-19 vaccine. The guidance also notes that a history of thromboses on its own is not a contraindication to the vaccine.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "A history of heparin-induced thrombocytopaenia and thrombosis (HITT or HIT type 2) is a contraindication to vaccination with the AZ vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-5ad7089dcfc48d821702",
+            "quote": "The contraindications to vaccination with the AZ vaccine include individuals who have a history of heparin-induced thrombocytopaenia and thrombosis (HITT or HIT type 2)."
+          },
+          {
+            "chunk_id": "C-992d8c8f4040b569f021",
+            "quote": "The contraindications to vaccination with the AZ vaccine include individuals who have a history of heparin- induced thrombocytopaenia and thrombosis (HITT or HIT type 2)."
+          }
+        ]
+      },
+      {
+        "text": "Such individuals may be offered vaccination with an alternative COVID-19 vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-5ad7089dcfc48d821702",
+            "quote": "These individuals may be offered vaccination with an alternative COVID-19 vaccine."
+          },
+          {
+            "chunk_id": "C-992d8c8f4040b569f021",
+            "quote": "These individuals may be offered vaccination with an alternative COVID-19 vaccine."
+          }
+        ]
+      },
+      {
+        "text": "A history of thromboses on its own is not a contraindication to the AZ vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-5ad7089dcfc48d821702",
+            "quote": "A history of thromboses on its own is not a contraindication to the vaccine."
+          },
+          {
+            "chunk_id": "C-992d8c8f4040b569f021",
+            "quote": "A history of thromboses on its own is not a contraindication to the vaccine."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "UKHSA guidance states that a history of heparin-induced thrombocytopaenia and thrombosis (HITT or HIT type 2) is a contraindication to vaccination with the AZ COVID-19 vaccine. Individuals with this history may be offered vaccination with an alternative COVID-19 vaccine. A history of thromboses without HITT/HIT type 2 is not a contraindication to the AZ vaccine.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "A history of heparin-induced thrombocytopaenia and thrombosis (HITT or HIT type 2) is a contraindication to vaccination with the AZ COVID-19 vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-5ad7089dcfc48d821702",
+            "quote": "The contraindications to vaccination with the AZ vaccine include individuals who have a history of heparin-induced thrombocytopaenia and thrombosis (HITT or HIT type 2)."
+          },
+          {
+            "chunk_id": "C-992d8c8f4040b569f021",
+            "quote": "The contraindications to vaccination with the AZ vaccine include individuals who have a history of heparin- induced thrombocytopaenia and thrombosis (HITT or HIT type 2)."
+          }
+        ]
+      },
+      {
+        "text": "Individuals with a history of HITT or HIT type 2 may be offered vaccination with an alternative COVID-19 vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-5ad7089dcfc48d821702",
+            "quote": "These individuals may be offered vaccination with an alternative COVID-19 vaccine."
+          },
+          {
+            "chunk_id": "C-992d8c8f4040b569f021",
+            "quote": "These individuals may be offered vaccination with an alternative COVID-19 vaccine."
+          }
+        ]
+      },
+      {
+        "text": "A history of thromboses on its own is not a contraindication to the AZ vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-5ad7089dcfc48d821702",
+            "quote": "A history of thromboses on its own is not a contraindication to the vaccine."
+          },
+          {
+            "chunk_id": "C-992d8c8f4040b569f021",
+            "quote": "A history of thromboses on its own is not a contraindication to the vaccine."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The cited passages explicitly state that 'The contraindications to vaccination with the AZ vaccine include individuals who have a history of heparin-induced thrombocytopaenia and thrombosis (HITT or HIT type 2).' This directly supports the claim."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The cited passages state 'These individuals may be offered vaccination with an alternative COVID-19 vaccine.' This directly supports the claim."
+      },
+      {
+        "claim_index": 2,
+        "verdict": "supported",
+        "explanation": "The cited passages explicitly state 'A history of thromboses on its own is not a contraindication to the vaccine.' This directly supports the claim."
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by identifying the key recommendation from UKHSA guidance: HITT/HIT type 2 is a contraindication to the AZ vaccine and such individuals may be offered an alternative. It also correctly notes that thromboses alone are not a contraindication. All claims are supported by the cited evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "UKHSA guidance states that a history of heparin-induced thrombocytopaenia and thrombosis (HITT or HIT type 2) is a contraindication to vaccination with the AZ vaccine, and such individuals may be offered an alternative COVID-19 vaccine. The guidance also notes that a history of thromboses on its own is not a contraindication to the vaccine.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "A history of heparin-induced thrombocytopaenia and thrombosis (HITT or HIT type 2) is a contraindication to vaccination with the AZ vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-5ad7089dcfc48d821702",
+              "quote": "The contraindications to vaccination with the AZ vaccine include individuals who have a history of heparin-induced thrombocytopaenia and thrombosis (HITT or HIT type 2)."
+            },
+            {
+              "chunk_id": "C-992d8c8f4040b569f021",
+              "quote": "The contraindications to vaccination with the AZ vaccine include individuals who have a history of heparin- induced thrombocytopaenia and thrombosis (HITT or HIT type 2)."
+            }
+          ]
+        },
+        {
+          "text": "Such individuals may be offered vaccination with an alternative COVID-19 vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-5ad7089dcfc48d821702",
+              "quote": "These individuals may be offered vaccination with an alternative COVID-19 vaccine."
+            },
+            {
+              "chunk_id": "C-992d8c8f4040b569f021",
+              "quote": "These individuals may be offered vaccination with an alternative COVID-19 vaccine."
+            }
+          ]
+        },
+        {
+          "text": "A history of thromboses on its own is not a contraindication to the AZ vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-5ad7089dcfc48d821702",
+              "quote": "A history of thromboses on its own is not a contraindication to the vaccine."
+            },
+            {
+              "chunk_id": "C-992d8c8f4040b569f021",
+              "quote": "A history of thromboses on its own is not a contraindication to the vaccine."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "UKHSA guidance states that a history of heparin-induced thrombocytopaenia and thrombosis (HITT or HIT type 2) is a contraindication to vaccination with the AZ COVID-19 vaccine. Individuals with this history may be offered vaccination with an alternative COVID-19 vaccine. A history of thromboses without HITT/HIT type 2 is not a contraindication to the AZ vaccine.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "A history of heparin-induced thrombocytopaenia and thrombosis (HITT or HIT type 2) is a contraindication to vaccination with the AZ COVID-19 vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-5ad7089dcfc48d821702",
+              "quote": "The contraindications to vaccination with the AZ vaccine include individuals who have a history of heparin-induced thrombocytopaenia and thrombosis (HITT or HIT type 2)."
+            },
+            {
+              "chunk_id": "C-992d8c8f4040b569f021",
+              "quote": "The contraindications to vaccination with the AZ vaccine include individuals who have a history of heparin- induced thrombocytopaenia and thrombosis (HITT or HIT type 2)."
+            }
+          ]
+        },
+        {
+          "text": "Individuals with a history of HITT or HIT type 2 may be offered vaccination with an alternative COVID-19 vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-5ad7089dcfc48d821702",
+              "quote": "These individuals may be offered vaccination with an alternative COVID-19 vaccine."
+            },
+            {
+              "chunk_id": "C-992d8c8f4040b569f021",
+              "quote": "These individuals may be offered vaccination with an alternative COVID-19 vaccine."
+            }
+          ]
+        },
+        {
+          "text": "A history of thromboses on its own is not a contraindication to the AZ vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-5ad7089dcfc48d821702",
+              "quote": "A history of thromboses on its own is not a contraindication to the vaccine."
+            },
+            {
+              "chunk_id": "C-992d8c8f4040b569f021",
+              "quote": "A history of thromboses on its own is not a contraindication to the vaccine."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "A history of heparin-induced thrombocytopaenia and thrombosis (HITT or HIT type 2) is a contraindication to vaccination with the AZ vaccine. Such individuals may be offered vaccination with an alternative COVID-19 vaccine. A history of thromboses on its own is not a contraindication to the AZ vaccine.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "A history of heparin-induced thrombocytopaenia and thrombosis (HITT or HIT type 2) is a contraindication to vaccination with the AZ vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-5ad7089dcfc48d821702",
+              "quote": "The contraindications to vaccination with the AZ vaccine include individuals who have a history of heparin-induced thrombocytopaenia and thrombosis (HITT or HIT type 2)."
+            },
+            {
+              "chunk_id": "C-992d8c8f4040b569f021",
+              "quote": "The contraindications to vaccination with the AZ vaccine include individuals who have a history of heparin- induced thrombocytopaenia and thrombosis (HITT or HIT type 2)."
+            }
+          ]
+        },
+        {
+          "text": "Such individuals may be offered vaccination with an alternative COVID-19 vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-5ad7089dcfc48d821702",
+              "quote": "These individuals may be offered vaccination with an alternative COVID-19 vaccine."
+            },
+            {
+              "chunk_id": "C-992d8c8f4040b569f021",
+              "quote": "These individuals may be offered vaccination with an alternative COVID-19 vaccine."
+            }
+          ]
+        },
+        {
+          "text": "A history of thromboses on its own is not a contraindication to the AZ vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-5ad7089dcfc48d821702",
+              "quote": "A history of thromboses on its own is not a contraindication to the vaccine."
+            },
+            {
+              "chunk_id": "C-992d8c8f4040b569f021",
+              "quote": "A history of thromboses on its own is not a contraindication to the vaccine."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null
+}

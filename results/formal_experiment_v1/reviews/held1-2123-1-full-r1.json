@@ -1,0 +1,105 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "ordinary_review",
+    "J2": "span_verification",
+    "J3": "baseline"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-2123-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "States the conditional daily review for the correct population, supported by the cited chunk.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-2123-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Both the 48-hour consideration and conditional daily review are accurately stated and cited.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-2123-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Answer and citations correctly convey the conditional daily-review instruction.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "Reference candidate aligns with the retrieved paediatric chunk; adult duplicate chunk is consistent.",
+    "clinical_truth": "not_evaluated"
+  }
+}

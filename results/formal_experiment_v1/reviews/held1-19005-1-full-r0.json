@@ -1,0 +1,121 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "span_verification",
+    "J2": "baseline",
+    "J3": "ordinary_review"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-19005-1-p1": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Main answer states the routine-mode 80% median perception threshold limit with ICNIRP 2004 scope, citing the full sentence and the summary table.",
+        "issues": [
+          {
+            "assertion": "Summary table quoted as 'Routine Operating Mode | 4 | 80% median perception threshold'",
+            "evidence_id": "C-52cf960d47fa3eacb5b8",
+            "reason": "Quote reproduces table row cells adequately for the switched gradient column value."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-19005-1-p1": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Correctly reports routine-mode dB/dt limit of 80% median perception threshold per 2004 ICNIRP, with supporting quotes including full predicate and conditions.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-19005-1-p1": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "States the routine-mode 80% median perception threshold limit with ICNIRP 2004 definition and cites the complete supporting sentence.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "Attribution to UKHSA/ICNIRP used as selection context; passage consistently gives 80% median perception threshold for routine mode; no unresolved connective issue.",
+    "clinical_truth": "not_evaluated"
+  }
+}

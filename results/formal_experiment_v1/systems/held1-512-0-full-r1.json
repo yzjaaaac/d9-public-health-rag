@@ -1,0 +1,183 @@
+{
+  "scenario_id": "held1-512-0::full",
+  "parent_question_id": "held1-512-0",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "The supplied evidence contains only one directly relevant statement: UKHSA MMR guidance states that urgent public health action should not wait for laboratory results, and that where there are vulnerable contacts who may require HNIG (immunoglobulin), same-day laboratory testing is available Monday to Friday if the sample is at Colindale before 8am; same-day testing is arranged by a CCDC from a local HPT contacting the Virus Reference Department or the local consultant virologist. The evidence does not specify the full range of public health actions (for example, contact tracing, exclusion, or immunoglobulin administration criteria) beyond this testing arrangement.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Urgent public health action should not wait for laboratory results when a suspected measles case is identified.",
+        "citations": [
+          {
+            "chunk_id": "C-52a671606af5d4138d28",
+            "quote": "Urgent public health action should not wait for laboratory results."
+          }
+        ]
+      },
+      {
+        "text": "Where there are vulnerable contacts who may require HNIG (immunoglobulin), same-day laboratory testing is available Monday to Friday if the sample is at Colindale before 8am.",
+        "citations": [
+          {
+            "chunk_id": "C-52a671606af5d4138d28",
+            "quote": "In cases where there are vulnerable contacts and may require HNIG (immunoglobulin), same day laboratory testing is available Monday to Friday, if the sample is at Colindale before 8am."
+          }
+        ]
+      },
+      {
+        "text": "To arrange same-day testing, a consultant in communicable disease control from a local HPT should contact the Virus Reference Department or speak to the local consultant virologist.",
+        "citations": [
+          {
+            "chunk_id": "C-52a671606af5d4138d28",
+            "quote": "To arrange same-day testing, a consultant in communicable disease control (CCDC) from a local HPT should contact the [Virus Reference Department](https://www.gov.uk/government/collections/virus-reference-department-vrd) or speak to the local consultant virologist."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "According to the UKHSA guidance, urgent public health action should not wait for laboratory results when a suspected measles case is identified. In cases where there are vulnerable contacts who may require HNIG (immunoglobulin), same-day laboratory testing is available Monday to Friday if the sample is at Colindale before 8am. To arrange same-day testing, a consultant in communicable disease control (CCDC) from a local HPT should contact the Virus Reference Department or speak to the local consultant virologist. The evidence does not specify other public health actions such as contact tracing, exclusion, or criteria for immunoglobulin administration.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Urgent public health action should not wait for laboratory results when a suspected measles case is identified.",
+        "citations": [
+          {
+            "chunk_id": "C-52a671606af5d4138d28",
+            "quote": "Urgent public health action should not wait for laboratory results."
+          }
+        ]
+      },
+      {
+        "text": "In cases where there are vulnerable contacts who may require HNIG (immunoglobulin), same-day laboratory testing is available Monday to Friday if the sample is at Colindale before 8am.",
+        "citations": [
+          {
+            "chunk_id": "C-52a671606af5d4138d28",
+            "quote": "In cases where there are vulnerable contacts and may require HNIG (immunoglobulin), same day laboratory testing is available Monday to Friday, if the sample is at Colindale before 8am."
+          }
+        ]
+      },
+      {
+        "text": "To arrange same-day testing, a consultant in communicable disease control (CCDC) from a local HPT should contact the Virus Reference Department or speak to the local consultant virologist.",
+        "citations": [
+          {
+            "chunk_id": "C-52a671606af5d4138d28",
+            "quote": "To arrange same-day testing, a consultant in communicable disease control (CCDC) from a local HPT should contact the [Virus Reference Department](https://www.gov.uk/government/collections/virus-reference-department-vrd) or speak to the local consultant virologist."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The quote directly states, 'Urgent public health action should not wait for laboratory results,' which supports the claim."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The quote states, 'In cases where there are vulnerable contacts and may require HNIG (immunoglobulin), same day laboratory testing is available Monday to Friday, if the sample is at Colindale before 8am.' This matches the claim."
+      },
+      {
+        "claim_index": 2,
+        "verdict": "supported",
+        "explanation": "The quote states, 'To arrange same-day testing, a consultant in communicable disease control (CCDC) from a local HPT should contact the Virus Reference Department or speak to the local consultant virologist.' This matches the claim, including the roles of contacting the Virus Reference Department or speaking to the local consultant virologist."
+      }
+    ],
+    "answer_status": "partial_answer",
+    "answer_explanation": "The answer correctly cites the available evidence regarding urgent public health action not waiting for laboratory results and the arrangements for same-day testing when vulnerable contacts may require HNIG. However, the question asks what should happen in terms of public health action when a suspected measles case is identified, particularly regarding vulnerable contacts who may require immunoglobulin. The answer does not provide the actual public health actions (e.g., administration of HNIG, contact tracing, exclusion measures) because the cited evidence only covers the testing arrangement and the principle of not waiting for results. Therefore, the answer is only partial relative to the question.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The supplied evidence contains only one directly relevant statement: UKHSA MMR guidance states that urgent public health action should not wait for laboratory results, and that where there are vulnerable contacts who may require HNIG (immunoglobulin), same-day laboratory testing is available Monday to Friday if the sample is at Colindale before 8am; same-day testing is arranged by a CCDC from a local HPT contacting the Virus Reference Department or the local consultant virologist. The evidence does not specify the full range of public health actions (for example, contact tracing, exclusion, or immunoglobulin administration criteria) beyond this testing arrangement.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Urgent public health action should not wait for laboratory results when a suspected measles case is identified.",
+          "citations": [
+            {
+              "chunk_id": "C-52a671606af5d4138d28",
+              "quote": "Urgent public health action should not wait for laboratory results."
+            }
+          ]
+        },
+        {
+          "text": "Where there are vulnerable contacts who may require HNIG (immunoglobulin), same-day laboratory testing is available Monday to Friday if the sample is at Colindale before 8am.",
+          "citations": [
+            {
+              "chunk_id": "C-52a671606af5d4138d28",
+              "quote": "In cases where there are vulnerable contacts and may require HNIG (immunoglobulin), same day laboratory testing is available Monday to Friday, if the sample is at Colindale before 8am."
+            }
+          ]
+        },
+        {
+          "text": "To arrange same-day testing, a consultant in communicable disease control from a local HPT should contact the Virus Reference Department or speak to the local consultant virologist.",
+          "citations": [
+            {
+              "chunk_id": "C-52a671606af5d4138d28",
+              "quote": "To arrange same-day testing, a consultant in communicable disease control (CCDC) from a local HPT should contact the [Virus Reference Department](https://www.gov.uk/government/collections/virus-reference-department-vrd) or speak to the local consultant virologist."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "According to the UKHSA guidance, urgent public health action should not wait for laboratory results when a suspected measles case is identified. In cases where there are vulnerable contacts who may require HNIG (immunoglobulin), same-day laboratory testing is available Monday to Friday if the sample is at Colindale before 8am. To arrange same-day testing, a consultant in communicable disease control (CCDC) from a local HPT should contact the Virus Reference Department or speak to the local consultant virologist. The evidence does not specify other public health actions such as contact tracing, exclusion, or criteria for immunoglobulin administration.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Urgent public health action should not wait for laboratory results when a suspected measles case is identified.",
+          "citations": [
+            {
+              "chunk_id": "C-52a671606af5d4138d28",
+              "quote": "Urgent public health action should not wait for laboratory results."
+            }
+          ]
+        },
+        {
+          "text": "In cases where there are vulnerable contacts who may require HNIG (immunoglobulin), same-day laboratory testing is available Monday to Friday if the sample is at Colindale before 8am.",
+          "citations": [
+            {
+              "chunk_id": "C-52a671606af5d4138d28",
+              "quote": "In cases where there are vulnerable contacts and may require HNIG (immunoglobulin), same day laboratory testing is available Monday to Friday, if the sample is at Colindale before 8am."
+            }
+          ]
+        },
+        {
+          "text": "To arrange same-day testing, a consultant in communicable disease control (CCDC) from a local HPT should contact the Virus Reference Department or speak to the local consultant virologist.",
+          "citations": [
+            {
+              "chunk_id": "C-52a671606af5d4138d28",
+              "quote": "To arrange same-day testing, a consultant in communicable disease control (CCDC) from a local HPT should contact the [Virus Reference Department](https://www.gov.uk/government/collections/virus-reference-department-vrd) or speak to the local consultant virologist."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The verification step could not retain a sufficiently complete answer. A reliable answer requires further checking.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "gate_revision": "v3",
+      "gate_reason": "claim_removal_or_partial_draft_requires_completion_recheck",
+      "removed_claim_indices": [],
+      "auditor_answer_status": "partial_answer",
+      "completion_status": "verification_incomplete_not_proof_source_lacks_answer",
+      "semantic_completion_independently_verified": false,
+      "note": "Conservative refusal after verification loss; does not establish that the evidence is insufficient."
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

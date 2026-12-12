@@ -1,0 +1,78 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "baseline",
+    "J2": "ordinary_review",
+    "J3": "span_verification"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Accurately states that none of the supplied evidence addresses riot control agents or CS gas, so the requested onset and at-risk population content is absent.",
+        "issues": [
+          {
+            "assertion": "No supplied document addresses riot control agents or CS gas",
+            "evidence_id": "C-9ac3018e3f756f780c94",
+            "reason": "All chunks concern listeriosis, explosions, nerve agents, or hepatitis A; the absence statement is accurate."
+          }
+        ],
+        "claim_verdicts": [],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Identical to J1; correctly reports that the supplied evidence lacks any riot control agent information.",
+        "issues": [
+          {
+            "assertion": "No supplied document addresses riot control agents or CS gas",
+            "evidence_id": null,
+            "reason": "Absence claim matches the retrieved chunks, none of which cover CS gas."
+          }
+        ],
+        "claim_verdicts": [],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Briefly but accurately states the evidence is insufficient, which is correct given no chunk covers riot control agents.",
+        "issues": [],
+        "claim_verdicts": [],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "No riot control agent/CS gas content exists in any retrieved chunk, so the insufficiency conclusion is consistent with the supplied context.",
+    "clinical_truth": "not_evaluated"
+  }
+}

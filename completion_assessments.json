@@ -1,0 +1,26 @@
+{
+  "19f9448d38c72f6d3bcd895c7299c2af9b426a228494b97095f119d761f0bcb0": {
+    "source": "Codex post-hoc review of the exact retained text and its cited evidence",
+    "decision": {
+      "support": "supported",
+      "coverage": "complete",
+      "reason": "The retained citation directly supplies the requested key advantage and comparison. The deleted antigen explanation is unnecessary to answer the question."
+    }
+  },
+  "5898b8d494c3d55c6bbcd85d1f895a8d1e3e0ba586fe431af32f205a6494489b": {
+    "source": "Codex post-hoc review of the exact retained text and its cited evidence",
+    "decision": {
+      "support": "unsupported",
+      "coverage": "complete",
+      "reason": "The core sentence answers the question, but the joined candidate also keeps a separate home-isolation branch after losing a material condition on that branch. The retained wording changes the conditions conveyed by the cited passage."
+    }
+  },
+  "057e81607f59f9520cd2624c63a0d84cddb95fef7677a96f02f2082d0839aacb": {
+    "source": "Codex post-hoc review of the exact retained text and its cited evidence",
+    "decision": {
+      "support": "uncertain",
+      "coverage": "complete",
+      "reason": "The main finding and its uncertainty are retained, but the candidate still says extra data would be of merit where the actual quote says it may be of merit. Under the frozen qualification rule, the whole candidate does not pass on the evidence as cited."
+    }
+  }
+}

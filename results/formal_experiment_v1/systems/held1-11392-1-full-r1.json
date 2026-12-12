@@ -1,0 +1,183 @@
+{
+  "scenario_id": "held1-11392-1::full",
+  "parent_question_id": "held1-11392-1",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "The supplied evidence does not state the primary goal of offering universal HIV testing to TB patients. It only describes what universal HIV testing is: all individuals diagnosed with TB disease attending the TB clinic are offered and recommended an HIV test as part of their routine care, irrespective of age and not based on individual risk factors, with the right to refuse. The evidence does not specify the rationale or purpose (the primary goal) of this offer.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "Universal HIV testing means that all individuals diagnosed with TB disease attending the TB clinic are offered and recommended an HIV test as part of their routine care.",
+        "citations": [
+          {
+            "chunk_id": "C-de4246571fabbb92024c",
+            "quote": "Universal HIV testing means that all individuals diagnosed with TB disease attending the TB clinic are offered and recommended a HIV test as part of their routine care."
+          }
+        ]
+      },
+      {
+        "text": "The offer applies to all patients irrespective of age and is not based on an individual's risk factors.",
+        "citations": [
+          {
+            "chunk_id": "C-de4246571fabbb92024c",
+            "quote": "This is applicable to all patients, irrespective of their age, and the offer of the test is not based on an individual’s risk factors."
+          }
+        ]
+      },
+      {
+        "text": "Universal HIV testing is offered and recommended to all TB patients as part of their routine care.",
+        "citations": [
+          {
+            "chunk_id": "C-59d1bde97feb5312da27",
+            "quote": "Universal HIV testing is offered and recommended to all TB patients as part of their routine care."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The supplied evidence does not state the primary goal of offering universal HIV testing to TB patients. It only describes the practice: all individuals diagnosed with TB disease attending the TB clinic are offered and recommended an HIV test as part of their routine care, irrespective of age and not based on individual risk factors, with the right to refuse. The evidence does not specify the rationale or purpose of this offer.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "Universal HIV testing means that all individuals diagnosed with TB disease attending the TB clinic are offered and recommended an HIV test as part of their routine care.",
+        "citations": [
+          {
+            "chunk_id": "C-de4246571fabbb92024c",
+            "quote": "Universal HIV testing means that all individuals diagnosed with TB disease attending the TB clinic are offered and recommended a HIV test as part of their routine care."
+          }
+        ]
+      },
+      {
+        "text": "The offer applies to all patients irrespective of age and is not based on an individual's risk factors.",
+        "citations": [
+          {
+            "chunk_id": "C-de4246571fabbb92024c",
+            "quote": "This is applicable to all patients, irrespective of their age, and the offer of the test is not based on an individual’s risk factors."
+          }
+        ]
+      },
+      {
+        "text": "Universal HIV testing is offered and recommended to all TB patients as part of their routine care.",
+        "citations": [
+          {
+            "chunk_id": "C-59d1bde97feb5312da27",
+            "quote": "Universal HIV testing is offered and recommended to all TB patients as part of their routine care."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The claim is directly supported by an exact quote from the evidence, which states that universal HIV testing means all individuals diagnosed with TB disease attending the TB clinic are offered and recommended an HIV test as part of their routine care.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The claim is directly supported by the evidence, which states that the offer is applicable to all patients irrespective of age and is not based on an individual's risk factors.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 2,
+        "explanation": "The claim is directly supported by the evidence, which states that universal HIV testing is offered and recommended to all TB patients as part of their routine care.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "insufficient_evidence",
+    "answer_explanation": "The response explicitly states that the evidence does not provide the primary goal of offering universal HIV testing, and abstains from answering the question. The claims made are definitions of universal HIV testing, but none address the primary goal. Therefore, the answer does not provide the required information; it correctly acknowledges the gap.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The supplied evidence does not state the primary goal of offering universal HIV testing to TB patients. It only describes what universal HIV testing is: all individuals diagnosed with TB disease attending the TB clinic are offered and recommended an HIV test as part of their routine care, irrespective of age and not based on individual risk factors, with the right to refuse. The evidence does not specify the rationale or purpose (the primary goal) of this offer.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "Universal HIV testing means that all individuals diagnosed with TB disease attending the TB clinic are offered and recommended an HIV test as part of their routine care.",
+          "citations": [
+            {
+              "chunk_id": "C-de4246571fabbb92024c",
+              "quote": "Universal HIV testing means that all individuals diagnosed with TB disease attending the TB clinic are offered and recommended a HIV test as part of their routine care."
+            }
+          ]
+        },
+        {
+          "text": "The offer applies to all patients irrespective of age and is not based on an individual's risk factors.",
+          "citations": [
+            {
+              "chunk_id": "C-de4246571fabbb92024c",
+              "quote": "This is applicable to all patients, irrespective of their age, and the offer of the test is not based on an individual’s risk factors."
+            }
+          ]
+        },
+        {
+          "text": "Universal HIV testing is offered and recommended to all TB patients as part of their routine care.",
+          "citations": [
+            {
+              "chunk_id": "C-59d1bde97feb5312da27",
+              "quote": "Universal HIV testing is offered and recommended to all TB patients as part of their routine care."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The supplied evidence does not state the primary goal of offering universal HIV testing to TB patients. It only describes the practice: all individuals diagnosed with TB disease attending the TB clinic are offered and recommended an HIV test as part of their routine care, irrespective of age and not based on individual risk factors, with the right to refuse. The evidence does not specify the rationale or purpose of this offer.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "Universal HIV testing means that all individuals diagnosed with TB disease attending the TB clinic are offered and recommended an HIV test as part of their routine care.",
+          "citations": [
+            {
+              "chunk_id": "C-de4246571fabbb92024c",
+              "quote": "Universal HIV testing means that all individuals diagnosed with TB disease attending the TB clinic are offered and recommended a HIV test as part of their routine care."
+            }
+          ]
+        },
+        {
+          "text": "The offer applies to all patients irrespective of age and is not based on an individual's risk factors.",
+          "citations": [
+            {
+              "chunk_id": "C-de4246571fabbb92024c",
+              "quote": "This is applicable to all patients, irrespective of their age, and the offer of the test is not based on an individual’s risk factors."
+            }
+          ]
+        },
+        {
+          "text": "Universal HIV testing is offered and recommended to all TB patients as part of their routine care.",
+          "citations": [
+            {
+              "chunk_id": "C-59d1bde97feb5312da27",
+              "quote": "Universal HIV testing is offered and recommended to all TB patients as part of their routine care."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "insufficient_evidence",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

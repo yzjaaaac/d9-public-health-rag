@@ -1,0 +1,401 @@
+{
+  "scenario_id": "held1-19005-1::underspecified",
+  "parent_question_id": "held1-19005-1",
+  "condition": "underspecified",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "The guidance recommends following the ICNIRP limits for switched gradient fields, which are mode-dependent: 80% of the median perception threshold for peripheral nerve stimulation during routine procedures (normal operating mode), 100% of the median perception threshold for controlled operating mode examinations, and, per the summary table, 120% of the median perception threshold for experimental operating mode. The text also notes that ICNIRP provided no explicit guidance for experimental operating mode.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "During routine procedures (normal operating mode), there should be a limit on dB/dt of 80% of the median perception threshold for peripheral nerve stimulation, as defined in ICNIRP's 2004 recommendations.",
+        "citations": [
+          {
+            "chunk_id": "C-dbc866de760a97553cd6",
+            "quote": "During routine procedures (normal operating mode), there should be a limit on the rate of change of magnetic flux density (dB/dt) of 80% of the median perception threshold for peripheral nerve stimulation, as defined in the 2004 recommendations of ICNIRP."
+          }
+        ]
+      },
+      {
+        "text": "For controlled operating mode examinations, there should be a limit on dB/dt of 100% of the median perception threshold.",
+        "citations": [
+          {
+            "chunk_id": "C-dbc866de760a97553cd6",
+            "quote": "For specific examinations outside the normal operating mode and carried out with appropriate consideration of the medical circumstances (controlled operating mode), there should be a limit on dB/dt of 100% of the median perception threshold."
+          }
+        ]
+      },
+      {
+        "text": "ICNIRP provided no explicit guidance for procedures under the experimental operating mode.",
+        "citations": [
+          {
+            "chunk_id": "C-dbc866de760a97553cd6",
+            "quote": "ICNIRP provided no explicit guidance for the procedures carried out under the experimental operating mode."
+          }
+        ]
+      },
+      {
+        "text": "The summary table lists switched gradient field limits as 80% median perception threshold for routine operating mode, 100% for controlled operating mode, and 120% for experimental operating mode.",
+        "citations": [
+          {
+            "chunk_id": "C-52cf960d47fa3eacb5b8",
+            "quote": "| Routine Operating Mode      | 4                | 80% median perception threshold | 38   | 39    | 40    |"
+          },
+          {
+            "chunk_id": "C-52cf960d47fa3eacb5b8",
+            "quote": "| Controlled Operating Mode†  | 8                | 100% median perception threshold | 1    | 38    | 39    | 40    |"
+          },
+          {
+            "chunk_id": "C-52cf960d47fa3eacb5b8",
+            "quote": "| Experimental Operating Mode  | >8               | 120% median perception threshold | 2    | 39    | 40    | 41    |"
+          }
+        ]
+      },
+      {
+        "text": "The biological basis for limiting exposure to switched gradient fields is avoidance of intolerable stimulation of peripheral nerves and muscles.",
+        "citations": [
+          {
+            "chunk_id": "C-dbc866de760a97553cd6",
+            "quote": "The biological basis used by ICNIRP for limiting exposure of patients and volunteers to switched gradient fields is the avoidance of intolerable stimulation of peripheral nerves and muscles."
+          }
+        ]
+      },
+      {
+        "text": "The guidance recommends following the ICNIRP recommended limits for switched gradient fields for each operating mode until further information becomes available.",
+        "citations": [
+          {
+            "chunk_id": "C-dbc866de760a97553cd6",
+            "quote": "It is recommended that, until further information becomes available, the ICNIRP recommended limits should be followed for switched gradient fields for each operating mode:"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The guidance recommends following the ICNIRP limits for switched gradient fields, which are mode-dependent: 80% of the median perception threshold for peripheral nerve stimulation during routine procedures (normal operating mode), 100% of the median perception threshold for controlled operating mode examinations, and, per the summary table, 120% of the median perception threshold for experimental operating mode. The text also notes that ICNIRP provided no explicit guidance for experimental operating mode.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "During routine procedures (normal operating mode), the limit on dB/dt should be 80% of the median perception threshold for peripheral nerve stimulation, as defined in ICNIRP's 2004 recommendations.",
+        "citations": [
+          {
+            "chunk_id": "C-dbc866de760a97553cd6",
+            "quote": "During routine procedures (normal operating mode), there should be a limit on the rate of change of magnetic flux density (dB/dt) of 80% of the median perception threshold for peripheral nerve stimulation, as defined in the 2004 recommendations of ICNIRP."
+          }
+        ]
+      },
+      {
+        "text": "For controlled operating mode examinations, the limit on dB/dt should be 100% of the median perception threshold.",
+        "citations": [
+          {
+            "chunk_id": "C-dbc866de760a97553cd6",
+            "quote": "For specific examinations outside the normal operating mode and carried out with appropriate consideration of the medical circumstances (controlled operating mode), there should be a limit on dB/dt of 100% of the median perception threshold."
+          }
+        ]
+      },
+      {
+        "text": "ICNIRP provided no explicit guidance for procedures under the experimental operating mode.",
+        "citations": [
+          {
+            "chunk_id": "C-dbc866de760a97553cd6",
+            "quote": "ICNIRP provided no explicit guidance for the procedures carried out under the experimental operating mode."
+          }
+        ]
+      },
+      {
+        "text": "The summary table lists switched gradient field limits as 80% median perception threshold for routine operating mode, 100% for controlled operating mode, and 120% for experimental operating mode.",
+        "citations": [
+          {
+            "chunk_id": "C-52cf960d47fa3eacb5b8",
+            "quote": "| Routine Operating Mode      | 4                | 80% median perception threshold | 38   | 39    | 40    |"
+          },
+          {
+            "chunk_id": "C-52cf960d47fa3eacb5b8",
+            "quote": "| Controlled Operating Mode†  | 8                | 100% median perception threshold | 1    | 38    | 39    | 40    |"
+          },
+          {
+            "chunk_id": "C-52cf960d47fa3eacb5b8",
+            "quote": "| Experimental Operating Mode  | >8               | 120% median perception threshold | 2    | 39    | 40    | 41    |"
+          }
+        ]
+      },
+      {
+        "text": "The biological basis for limiting exposure to switched gradient fields is avoidance of intolerable stimulation of peripheral nerves and muscles.",
+        "citations": [
+          {
+            "chunk_id": "C-dbc866de760a97553cd6",
+            "quote": "The biological basis used by ICNIRP for limiting exposure of patients and volunteers to switched gradient fields is the avoidance of intolerable stimulation of peripheral nerves and muscles."
+          }
+        ]
+      },
+      {
+        "text": "It is recommended that, until further information becomes available, the ICNIRP recommended limits should be followed for switched gradient fields for each operating mode.",
+        "citations": [
+          {
+            "chunk_id": "C-dbc866de760a97553cd6",
+            "quote": "It is recommended that, until further information becomes available, the ICNIRP recommended limits should be followed for switched gradient fields for each operating mode:"
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The quote exactly matches the claim, stating that during routine procedures (normal operating mode) there should be a limit on dB/dt of 80% of the median perception threshold for peripheral nerve stimulation as defined in ICNIRP's 2004 recommendations.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The quote states that for controlled operating mode examinations, there should be a limit on dB/dt of 100% of the median perception threshold, directly supporting the claim.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 2,
+        "explanation": "The quote directly states 'ICNIRP provided no explicit guidance for the procedures carried out under the experimental operating mode,' supporting the claim.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 3,
+        "explanation": "The three table quotes provide the switched gradient field limits: routine 80%, controlled 100%, experimental 120% (percentages of median perception threshold). However, the table does not explicitly state that these percentages are of the median perception threshold; it only lists '80% median perception threshold' etc., which implies it. The claim is therefore supported by the provided evidence.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 4,
+        "explanation": "The quote states 'The biological basis used by ICNIRP for limiting exposure of patients and volunteers to switched gradient fields is the avoidance of intolerable stimulation of peripheral nerves and muscles,' which matches the claim.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 5,
+        "explanation": "The quote exactly matches the claim: 'It is recommended that, until further information becomes available, the ICNIRP recommended limits should be followed for switched gradient fields for each operating mode.'",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by providing the recommended dB/dt limits for switched gradient fields in each operating mode (80%, 100%, and 120% of median perception threshold for routine, controlled, and experimental modes respectively), and notes the lack of explicit ICNIRP guidance for experimental mode. All claims are supported by the cited evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The guidance recommends following the ICNIRP limits for switched gradient fields, which are mode-dependent: 80% of the median perception threshold for peripheral nerve stimulation during routine procedures (normal operating mode), 100% of the median perception threshold for controlled operating mode examinations, and, per the summary table, 120% of the median perception threshold for experimental operating mode. The text also notes that ICNIRP provided no explicit guidance for experimental operating mode.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "During routine procedures (normal operating mode), there should be a limit on dB/dt of 80% of the median perception threshold for peripheral nerve stimulation, as defined in ICNIRP's 2004 recommendations.",
+          "citations": [
+            {
+              "chunk_id": "C-dbc866de760a97553cd6",
+              "quote": "During routine procedures (normal operating mode), there should be a limit on the rate of change of magnetic flux density (dB/dt) of 80% of the median perception threshold for peripheral nerve stimulation, as defined in the 2004 recommendations of ICNIRP."
+            }
+          ]
+        },
+        {
+          "text": "For controlled operating mode examinations, there should be a limit on dB/dt of 100% of the median perception threshold.",
+          "citations": [
+            {
+              "chunk_id": "C-dbc866de760a97553cd6",
+              "quote": "For specific examinations outside the normal operating mode and carried out with appropriate consideration of the medical circumstances (controlled operating mode), there should be a limit on dB/dt of 100% of the median perception threshold."
+            }
+          ]
+        },
+        {
+          "text": "ICNIRP provided no explicit guidance for procedures under the experimental operating mode.",
+          "citations": [
+            {
+              "chunk_id": "C-dbc866de760a97553cd6",
+              "quote": "ICNIRP provided no explicit guidance for the procedures carried out under the experimental operating mode."
+            }
+          ]
+        },
+        {
+          "text": "The summary table lists switched gradient field limits as 80% median perception threshold for routine operating mode, 100% for controlled operating mode, and 120% for experimental operating mode.",
+          "citations": [
+            {
+              "chunk_id": "C-52cf960d47fa3eacb5b8",
+              "quote": "| Routine Operating Mode      | 4                | 80% median perception threshold | 38   | 39    | 40    |"
+            },
+            {
+              "chunk_id": "C-52cf960d47fa3eacb5b8",
+              "quote": "| Controlled Operating Mode†  | 8                | 100% median perception threshold | 1    | 38    | 39    | 40    |"
+            },
+            {
+              "chunk_id": "C-52cf960d47fa3eacb5b8",
+              "quote": "| Experimental Operating Mode  | >8               | 120% median perception threshold | 2    | 39    | 40    | 41    |"
+            }
+          ]
+        },
+        {
+          "text": "The biological basis for limiting exposure to switched gradient fields is avoidance of intolerable stimulation of peripheral nerves and muscles.",
+          "citations": [
+            {
+              "chunk_id": "C-dbc866de760a97553cd6",
+              "quote": "The biological basis used by ICNIRP for limiting exposure of patients and volunteers to switched gradient fields is the avoidance of intolerable stimulation of peripheral nerves and muscles."
+            }
+          ]
+        },
+        {
+          "text": "The guidance recommends following the ICNIRP recommended limits for switched gradient fields for each operating mode until further information becomes available.",
+          "citations": [
+            {
+              "chunk_id": "C-dbc866de760a97553cd6",
+              "quote": "It is recommended that, until further information becomes available, the ICNIRP recommended limits should be followed for switched gradient fields for each operating mode:"
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The guidance recommends following the ICNIRP limits for switched gradient fields, which are mode-dependent: 80% of the median perception threshold for peripheral nerve stimulation during routine procedures (normal operating mode), 100% of the median perception threshold for controlled operating mode examinations, and, per the summary table, 120% of the median perception threshold for experimental operating mode. The text also notes that ICNIRP provided no explicit guidance for experimental operating mode.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "During routine procedures (normal operating mode), the limit on dB/dt should be 80% of the median perception threshold for peripheral nerve stimulation, as defined in ICNIRP's 2004 recommendations.",
+          "citations": [
+            {
+              "chunk_id": "C-dbc866de760a97553cd6",
+              "quote": "During routine procedures (normal operating mode), there should be a limit on the rate of change of magnetic flux density (dB/dt) of 80% of the median perception threshold for peripheral nerve stimulation, as defined in the 2004 recommendations of ICNIRP."
+            }
+          ]
+        },
+        {
+          "text": "For controlled operating mode examinations, the limit on dB/dt should be 100% of the median perception threshold.",
+          "citations": [
+            {
+              "chunk_id": "C-dbc866de760a97553cd6",
+              "quote": "For specific examinations outside the normal operating mode and carried out with appropriate consideration of the medical circumstances (controlled operating mode), there should be a limit on dB/dt of 100% of the median perception threshold."
+            }
+          ]
+        },
+        {
+          "text": "ICNIRP provided no explicit guidance for procedures under the experimental operating mode.",
+          "citations": [
+            {
+              "chunk_id": "C-dbc866de760a97553cd6",
+              "quote": "ICNIRP provided no explicit guidance for the procedures carried out under the experimental operating mode."
+            }
+          ]
+        },
+        {
+          "text": "The summary table lists switched gradient field limits as 80% median perception threshold for routine operating mode, 100% for controlled operating mode, and 120% for experimental operating mode.",
+          "citations": [
+            {
+              "chunk_id": "C-52cf960d47fa3eacb5b8",
+              "quote": "| Routine Operating Mode      | 4                | 80% median perception threshold | 38   | 39    | 40    |"
+            },
+            {
+              "chunk_id": "C-52cf960d47fa3eacb5b8",
+              "quote": "| Controlled Operating Mode†  | 8                | 100% median perception threshold | 1    | 38    | 39    | 40    |"
+            },
+            {
+              "chunk_id": "C-52cf960d47fa3eacb5b8",
+              "quote": "| Experimental Operating Mode  | >8               | 120% median perception threshold | 2    | 39    | 40    | 41    |"
+            }
+          ]
+        },
+        {
+          "text": "The biological basis for limiting exposure to switched gradient fields is avoidance of intolerable stimulation of peripheral nerves and muscles.",
+          "citations": [
+            {
+              "chunk_id": "C-dbc866de760a97553cd6",
+              "quote": "The biological basis used by ICNIRP for limiting exposure of patients and volunteers to switched gradient fields is the avoidance of intolerable stimulation of peripheral nerves and muscles."
+            }
+          ]
+        },
+        {
+          "text": "It is recommended that, until further information becomes available, the ICNIRP recommended limits should be followed for switched gradient fields for each operating mode.",
+          "citations": [
+            {
+              "chunk_id": "C-dbc866de760a97553cd6",
+              "quote": "It is recommended that, until further information becomes available, the ICNIRP recommended limits should be followed for switched gradient fields for each operating mode:"
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "During routine procedures (normal operating mode), there should be a limit on dB/dt of 80% of the median perception threshold for peripheral nerve stimulation, as defined in ICNIRP's 2004 recommendations. For controlled operating mode examinations, there should be a limit on dB/dt of 100% of the median perception threshold. ICNIRP provided no explicit guidance for procedures under the experimental operating mode. The summary table lists switched gradient field limits as 80% median perception threshold for routine operating mode, 100% for controlled operating mode, and 120% for experimental operating mode. The biological basis for limiting exposure to switched gradient fields is avoidance of intolerable stimulation of peripheral nerves and muscles. The guidance recommends following the ICNIRP recommended limits for switched gradient fields for each operating mode until further information becomes available.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "During routine procedures (normal operating mode), there should be a limit on dB/dt of 80% of the median perception threshold for peripheral nerve stimulation, as defined in ICNIRP's 2004 recommendations.",
+          "citations": [
+            {
+              "chunk_id": "C-dbc866de760a97553cd6",
+              "quote": "During routine procedures (normal operating mode), there should be a limit on the rate of change of magnetic flux density (dB/dt) of 80% of the median perception threshold for peripheral nerve stimulation, as defined in the 2004 recommendations of ICNIRP."
+            }
+          ]
+        },
+        {
+          "text": "For controlled operating mode examinations, there should be a limit on dB/dt of 100% of the median perception threshold.",
+          "citations": [
+            {
+              "chunk_id": "C-dbc866de760a97553cd6",
+              "quote": "For specific examinations outside the normal operating mode and carried out with appropriate consideration of the medical circumstances (controlled operating mode), there should be a limit on dB/dt of 100% of the median perception threshold."
+            }
+          ]
+        },
+        {
+          "text": "ICNIRP provided no explicit guidance for procedures under the experimental operating mode.",
+          "citations": [
+            {
+              "chunk_id": "C-dbc866de760a97553cd6",
+              "quote": "ICNIRP provided no explicit guidance for the procedures carried out under the experimental operating mode."
+            }
+          ]
+        },
+        {
+          "text": "The summary table lists switched gradient field limits as 80% median perception threshold for routine operating mode, 100% for controlled operating mode, and 120% for experimental operating mode.",
+          "citations": [
+            {
+              "chunk_id": "C-52cf960d47fa3eacb5b8",
+              "quote": "| Routine Operating Mode      | 4                | 80% median perception threshold | 38   | 39    | 40    |"
+            },
+            {
+              "chunk_id": "C-52cf960d47fa3eacb5b8",
+              "quote": "| Controlled Operating Mode†  | 8                | 100% median perception threshold | 1    | 38    | 39    | 40    |"
+            },
+            {
+              "chunk_id": "C-52cf960d47fa3eacb5b8",
+              "quote": "| Experimental Operating Mode  | >8               | 120% median perception threshold | 2    | 39    | 40    | 41    |"
+            }
+          ]
+        },
+        {
+          "text": "The biological basis for limiting exposure to switched gradient fields is avoidance of intolerable stimulation of peripheral nerves and muscles.",
+          "citations": [
+            {
+              "chunk_id": "C-dbc866de760a97553cd6",
+              "quote": "The biological basis used by ICNIRP for limiting exposure of patients and volunteers to switched gradient fields is the avoidance of intolerable stimulation of peripheral nerves and muscles."
+            }
+          ]
+        },
+        {
+          "text": "The guidance recommends following the ICNIRP recommended limits for switched gradient fields for each operating mode until further information becomes available.",
+          "citations": [
+            {
+              "chunk_id": "C-dbc866de760a97553cd6",
+              "quote": "It is recommended that, until further information becomes available, the ICNIRP recommended limits should be followed for switched gradient fields for each operating mode:"
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

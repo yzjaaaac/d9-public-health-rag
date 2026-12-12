@@ -1,0 +1,106 @@
+{
+  "scenario_id": "held1-224-1::full",
+  "parent_question_id": "held1-224-1",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "Under the UKHSA interim guidance on de-isolation and discharge of mpox-infected patients, the clinical criterion for hospital de-isolation is that the patient is judged clinically well enough for safe de-isolation by the clinical team managing the patient.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "The hospital de-isolation clinical criterion for mpox states the patient is judged clinically well enough for safe de-isolation as judged by the clinical team managing the patient.",
+        "citations": [
+          {
+            "chunk_id": "C-7242360e58da493514c2",
+            "quote": "The patient is judged clinically well enough for safe de-isolation as judged by the clinical team managing the patient."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "Under UKHSA interim guidance on de-isolation and discharge of mpox-infected patients, the clinical team managing the patient is responsible for determining when the patient is clinically well enough for safe de-isolation in a hospital setting.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "The clinical team managing the patient is responsible for determining when the patient is clinically well enough for safe de-isolation in a hospital setting.",
+        "citations": [
+          {
+            "chunk_id": "C-7242360e58da493514c2",
+            "quote": "The patient is judged clinically well enough for safe de-isolation as judged by the clinical team managing the patient."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited quote exactly matches the claim and comes from UKHSA guidance under 'Hospital de-isolation criteria - Clinical criteria'. It states the criterion is that the patient is judged clinically well enough for safe de-isolation by the clinical team managing the patient. The claim accurately reflects the cited content and the guidance source.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by identifying that the clinical team managing the patient is responsible for determining clinical fitness for de-isolation, and this is fully supported by the cited UKHSA guidance.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "Under the UKHSA interim guidance on de-isolation and discharge of mpox-infected patients, the clinical criterion for hospital de-isolation is that the patient is judged clinically well enough for safe de-isolation by the clinical team managing the patient.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The hospital de-isolation clinical criterion for mpox states the patient is judged clinically well enough for safe de-isolation as judged by the clinical team managing the patient.",
+          "citations": [
+            {
+              "chunk_id": "C-7242360e58da493514c2",
+              "quote": "The patient is judged clinically well enough for safe de-isolation as judged by the clinical team managing the patient."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "Under UKHSA interim guidance on de-isolation and discharge of mpox-infected patients, the clinical team managing the patient is responsible for determining when the patient is clinically well enough for safe de-isolation in a hospital setting.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The clinical team managing the patient is responsible for determining when the patient is clinically well enough for safe de-isolation in a hospital setting.",
+          "citations": [
+            {
+              "chunk_id": "C-7242360e58da493514c2",
+              "quote": "The patient is judged clinically well enough for safe de-isolation as judged by the clinical team managing the patient."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The hospital de-isolation clinical criterion for mpox states the patient is judged clinically well enough for safe de-isolation as judged by the clinical team managing the patient.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The hospital de-isolation clinical criterion for mpox states the patient is judged clinically well enough for safe de-isolation as judged by the clinical team managing the patient.",
+          "citations": [
+            {
+              "chunk_id": "C-7242360e58da493514c2",
+              "quote": "The patient is judged clinically well enough for safe de-isolation as judged by the clinical team managing the patient."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null
+}

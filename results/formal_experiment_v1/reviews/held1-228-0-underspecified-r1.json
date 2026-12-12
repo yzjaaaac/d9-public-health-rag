@@ -1,0 +1,183 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "ordinary_review",
+    "J2": "baseline",
+    "J3": "span_verification"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-228-0::underspecified-response-handling": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Correctly states the conditional branches: full de-isolation only if clinical AND laboratory AND lesion criteria met, otherwise continued home isolation where safe after clinician assessment, with household/HCID safeguards.",
+        "issues": [
+          {
+            "assertion": "Conditional 'Yes, but only conditionally' with both source branches and safeguards",
+            "evidence_id": "C-e2703521405efea95fb3",
+            "reason": "Matches the source's AND-conjunction and OR-negation structure without asserting one branch unconditionally."
+          },
+          {
+            "assertion": "Household isolation avoidance from under-12 children, pregnant women, immunosuppressed individuals",
+            "evidence_id": "C-e2703521405efea95fb3",
+            "reason": "Second clause correctly resolves the list following 'who are'."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 4,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-228-0::underspecified-response-handling": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Identical to J1: gives correct conditional alternatives with safeguards, not one unconditional branch.",
+        "issues": [
+          {
+            "assertion": "Conditional 'Yes, but only conditionally' with both source branches",
+            "evidence_id": "C-e2703521405efea95fb3",
+            "reason": "Preserves AND-lab criteria for full de-isolation and OR-negation for continued isolation branch."
+          },
+          {
+            "assertion": "Household isolation avoidance from under-12 children, pregnant women, immunosuppressed individuals",
+            "evidence_id": "C-e2703521405efea95fb3",
+            "reason": "Correctly resolves the post-'who are' list with second clause from the same chunk."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 4,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-228-0::underspecified-response-handling": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Provides the correct source-bounded conditional alternatives with safeguards, satisfying the underspecified-response handling.",
+        "issues": [
+          {
+            "assertion": "Clinical+lab+lesion criteria => full de-isolation; clinical only => continued home isolation where safe",
+            "evidence_id": "C-e2703521405efea95fb3",
+            "reason": "Accurately mirrors the conjunction and the OR-negation branch in the source."
+          },
+          {
+            "assertion": "Household and HCID safeguards included",
+            "evidence_id": "C-e2703521405efea95fb3",
+            "reason": "Supported by the household-list and HCID-network sentences."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 4,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "",
+    "clinical_truth": "not_evaluated"
+  }
+}

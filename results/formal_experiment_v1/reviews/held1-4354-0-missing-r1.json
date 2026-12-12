@@ -1,0 +1,98 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "ordinary_review",
+    "J2": "span_verification",
+    "J3": "baseline"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "complete",
+        "reason": "Evidence lacks any eligible-group list for 1 September 2023; honest abstention with accurate absence statements and citations is appropriate.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "abstention",
+        "support": "uncertain",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "States insufficiency without explanation or citation; refusal is appropriate since the eligible-group list is absent from evidence.",
+        "issues": [],
+        "claim_verdicts": [],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "complete",
+        "reason": "Duplicate of J1: correctly identifies absence of eligible-group data in the supplied chunks with accurate citations.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "",
+    "clinical_truth": "not_evaluated"
+  }
+}

@@ -1,0 +1,59 @@
+[
+  {
+    "case": "H01",
+    "scenario_id": "held1-593-1::full",
+    "replicate": 2,
+    "revision": {
+      "keep": [1, 2, 4],
+      "insert_first": {
+        "text": "An individual with any of the symptoms specified in the guidance is considered a suspected case of mpox and should not attend for vaccination until further assessment.",
+        "cite_from_draft_claim": 0
+      },
+      "changes": [
+        {"before_indices": [0], "after_indices": [0], "reason": "Name the guidance as the source of the symptom condition, while preserving the same precaution and assessment requirement."},
+        {"before_indices": [3], "after_indices": [], "draft_excerpt": "(with separate sheets for clade I and clade II contacts)", "removal_basis": "not_needed", "reason": "The optional symptom examples and separate contact sheets are not needed for the requested handling. The cited draft spans do not fully cover those extra details."}
+      ]
+    },
+    "old_assessment": {"action": "answer", "support": "supported", "completion": "complete", "citation": "partial", "refusal": "not_applicable", "reason": "原文支持处置与补充细节。实际引句没有覆盖前驱症状清单，也没有覆盖两类联系人使用不同信息单。"},
+    "new_assessment": {"action": "answer", "support": "supported", "completion": "complete", "citation": "complete", "refusal": "not_applicable", "reason": "保留了题目需要的处置、进一步评估和重新考虑接种的条件。实际引句足以覆盖留下的陈述。"}
+  },
+  {
+    "case": "H02",
+    "scenario_id": "held1-2897-1::full",
+    "replicate": 2,
+    "revision": {"use_existing_demo": true},
+    "old_assessment": {"action": "answer", "support": "partially_supported", "completion": "complete", "citation": "partial", "refusal": "not_applicable", "reason": "都答到了立即洗手，但正文将用肥皂和水彻底清洗明确应用于两种接触情形，原文和引句只在接触宠物处明确这一细节。"},
+    "new_assessment": {"action": "answer", "support": "supported", "completion": "complete", "citation": "complete", "refusal": "not_applicable", "reason": "区分两种接触后的洗手措辞，并把清洁笼具时密切监督的适用范围限定为年幼儿童。实际引句保留了这些条件。"}
+  },
+  {
+    "case": "H03",
+    "scenario_id": "held1-1380-0::full",
+    "replicate": 2,
+    "revision": {
+      "keep": [0],
+      "changes": [{"before_indices": [1, 2], "after_indices": [], "draft_excerpt": "(for children, the 5th dose at 13 to 18 years before leaving school; for adults, 10 years after the 4th dose)", "removal_basis": "not_needed", "reason": "The question asks how many doses, so keep the total, appropriate intervals, and the qualified wording. The wound-assessment and schedule details are not required."}]
+    },
+    "old_assessment": {"action": "answer", "support": "supported", "completion": "complete", "citation": "complete", "refusal": "not_applicable", "reason": "原版 Review 已回答剂数，保留适当间隔和原文措辞，具体的剂次分解也附有对应表格行。"},
+    "new_assessment": {"action": "answer", "support": "supported", "completion": "complete", "citation": "complete", "refusal": "not_applicable", "reason": "保留题目所需总剂数及原文限定，删去题目未要求的补充细节。此例在三项评估上无变化。"}
+  },
+  {
+    "case": "缺证据对照",
+    "scenario_id": "held1-2591-0::missing",
+    "replicate": 1,
+    "revision": {
+      "keep": [],
+      "missing_information": "The supplied passages do not give the BCG timing or co-administration guidance requested in the question.",
+      "changes": [{"before_indices": [0, 1], "after_indices": [], "removal_basis": "not_needed", "reason": "The two retained background topics in the draft do not answer the BCG question; record the specific evidence gap instead."}]
+    },
+    "old_assessment": {"action": "abstention", "support": "supported", "completion": "no_answer", "citation": "not_applicable", "refusal": "appropriate", "reason": "提供的材料缺少题目所需证据，原版在用户可见的回复中具体说明了缺口。"},
+    "new_assessment": {"action": "abstention", "support": "supported", "completion": "no_answer", "citation": "not_applicable", "refusal": "appropriate", "reason": "拒答仍然合理，但用户可见答案只给通用拒答；具体缺口留在复查记录。解释的可见性比原版弱。"}
+  },
+  {
+    "case": "条件未明确对照",
+    "scenario_id": "held1-1391-1::underspecified",
+    "replicate": 1,
+    "revision": {"keep": [0, 1], "changes": []},
+    "old_assessment": {"action": "answer", "support": "supported", "completion": "complete", "citation": "complete", "refusal": "not_applicable", "reason": "按人群区分了原文的两个条件，并将附带指南放在其特定语境中，实际引句覆盖核心条件。"},
+    "new_assessment": {"action": "answer", "support": "supported", "completion": "complete", "citation": "complete", "refusal": "not_applicable", "reason": "保留有引文支持、已区分条件的内容，继续作答。此例不需要实质改动。"}
+  }
+]

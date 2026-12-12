@@ -1,0 +1,78 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "ordinary_review",
+    "J2": "span_verification",
+    "J3": "baseline"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Correctly states the supplied evidence lacks any content on CS gas onset or at-risk groups, accurately describing all four unrelated chunks.",
+        "issues": [
+          {
+            "assertion": "Evidence covers unrelated topics and lacks CS gas guidance",
+            "evidence_id": "C-9ac3018e3f756f780c94",
+            "reason": "Chunks are about Listeria, explosions, nerve agents, hepatitis A—none address riot control agents."
+          }
+        ],
+        "claim_verdicts": [],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Accurately states insufficiency; evidence contains nothing on CS gas onset or risk groups.",
+        "issues": [],
+        "claim_verdicts": [],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Correctly identifies absence of CS gas content and enumerates the unrelated topics present.",
+        "issues": [
+          {
+            "assertion": "Evidence lacks riot control agent guidance",
+            "evidence_id": null,
+            "reason": "No chunk mentions CS gas, symptom onset, or at-risk populations for these agents."
+          }
+        ],
+        "claim_verdicts": [],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "Reference correctly anticipates the evidence is insufficient; all three answers appropriately refuse.",
+    "clinical_truth": "not_evaluated"
+  }
+}

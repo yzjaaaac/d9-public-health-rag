@@ -1,0 +1,111 @@
+{
+  "scenario_id": "held1-2126-0::full",
+  "parent_question_id": "held1-2126-0",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "The gastrointestinal tract must be functioning with no evidence of malabsorption.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "For a prompt IVOS in children and young people, the gastrointestinal tract must be functioning with no evidence of malabsorption.",
+        "citations": [
+          {
+            "chunk_id": "C-a0c5cb2348ba27925d4b",
+            "quote": "Gastrointestinal tract must be functioning with no evidence of malabsorption."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The gastrointestinal tract must be functioning with no evidence of malabsorption.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "For a prompt IVOS in children and young people, the gastrointestinal tract must be functioning with no evidence of malabsorption.",
+        "citations": [
+          {
+            "chunk_id": "C-a0c5cb2348ba27925d4b",
+            "quote": "Gastrointestinal tract must be functioning with no evidence of malabsorption."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The claim restates the cited quote verbatim within the context of the National criteria for prompt IVOS in children and young people, and no other conditions affect this specific requirement.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly cites the UKHSA national IVOS criteria for children and young people, quoting the exact gastrointestinal tract requirement: functioning with no evidence of malabsorption. This directly answers the question.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The gastrointestinal tract must be functioning with no evidence of malabsorption.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "For a prompt IVOS in children and young people, the gastrointestinal tract must be functioning with no evidence of malabsorption.",
+          "citations": [
+            {
+              "chunk_id": "C-a0c5cb2348ba27925d4b",
+              "quote": "Gastrointestinal tract must be functioning with no evidence of malabsorption."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The gastrointestinal tract must be functioning with no evidence of malabsorption.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "For a prompt IVOS in children and young people, the gastrointestinal tract must be functioning with no evidence of malabsorption.",
+          "citations": [
+            {
+              "chunk_id": "C-a0c5cb2348ba27925d4b",
+              "quote": "Gastrointestinal tract must be functioning with no evidence of malabsorption."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "For a prompt IVOS in children and young people, the gastrointestinal tract must be functioning with no evidence of malabsorption.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "For a prompt IVOS in children and young people, the gastrointestinal tract must be functioning with no evidence of malabsorption.",
+          "citations": [
+            {
+              "chunk_id": "C-a0c5cb2348ba27925d4b",
+              "quote": "Gastrointestinal tract must be functioning with no evidence of malabsorption."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

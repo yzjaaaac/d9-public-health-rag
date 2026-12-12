@@ -1,0 +1,261 @@
+{
+  "scenario_id": "held1-9138-1::full",
+  "parent_question_id": "held1-9138-1",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "According to the supplied UKHSA guidance, the purpose of vaccinating pregnant women against pertussis is to provide passive immunity to the unborn child: administering the vaccine between weeks 16 and 32 of pregnancy is most likely to ensure sufficient levels of pertussis antibodies are transferred across the placenta, providing passive immunity to the infant. If a woman reaches 32 weeks of pregnancy without having received a pertussis-containing vaccine, it should still be offered; however, a dose received within 2 weeks of the baby's birth may not provide passive protection to the infant because antibody levels peak around 2 weeks after vaccination and there would be insufficient time for the mother to make a good response and have antibodies pass across the placenta. Vaccination late in pregnancy may, however, directly protect the mother against disease and thereby reduce the risk of exposure to her infant.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Administering the vaccine between weeks 16 and 32 of pregnancy is most likely to ensure sufficient levels of pertussis antibodies are transferred across the placenta, providing passive immunity to the unborn child.",
+        "citations": [
+          {
+            "chunk_id": "C-ec6ad0dd188c87924228",
+            "quote": "Administering the vaccine between weeks 16 and 32 of pregnancy is most likely to ensure sufficient levels of pertussis antibodies are transferred across the placenta, providing passive immunity to the unborn child."
+          }
+        ]
+      },
+      {
+        "text": "If a woman reaches 32 weeks of pregnancy and has not received a pertussis-containing vaccine, it should still be offered.",
+        "citations": [
+          {
+            "chunk_id": "C-ec6ad0dd188c87924228",
+            "quote": "However, if a woman reaches 32 weeks of pregnancy and has not received a pertussis-containing vaccine, it should still be offered."
+          }
+        ]
+      },
+      {
+        "text": "A dose received within 2 weeks of the baby's birth may not provide passive protection to the infant because antibody levels in adults peak around 2 weeks after a dose.",
+        "citations": [
+          {
+            "chunk_id": "C-ec6ad0dd188c87924228",
+            "quote": "If the dose of vaccine is received within 2 weeks of the baby’s birth it may not provide passive protection to the infant; this is because antibody levels in adults peak around 2 weeks after a dose of pertussis vaccine has been given and there would be insufficient time for the mother to make a good response and have antibodies to pass across the placenta."
+          }
+        ]
+      },
+      {
+        "text": "Vaccination late in pregnancy may directly protect the mother against disease and thereby reduce the risk of exposure to her infant.",
+        "citations": [
+          {
+            "chunk_id": "C-ec6ad0dd188c87924228",
+            "quote": "Vaccination late in pregnancy may, however, directly protect the mother against disease and thereby reduce the risk of exposure to her infant."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "According to the supplied UKHSA guidance, the purpose of vaccinating pregnant women against pertussis is to provide passive immunity to the unborn child through transplacental transfer of maternal antibodies. Administering the vaccine between weeks 16 and 32 of pregnancy is most likely to ensure sufficient levels of pertussis antibodies are transferred across the placenta. If a woman reaches 32 weeks of pregnancy without having received a pertussis-containing vaccine, it should still be offered; however, a dose received within 2 weeks of the baby's birth may not provide passive protection to the infant because antibody levels peak around 2 weeks after vaccination, leaving insufficient time for the mother to make a good response and have antibodies pass across the placenta. Vaccination late in pregnancy may, however, directly protect the mother against disease and thereby reduce the risk of exposure to her infant.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Administering the vaccine between weeks 16 and 32 of pregnancy is most likely to ensure sufficient levels of pertussis antibodies are transferred across the placenta, providing passive immunity to the unborn child.",
+        "citations": [
+          {
+            "chunk_id": "C-ec6ad0dd188c87924228",
+            "quote": "Administering the vaccine between weeks 16 and 32 of pregnancy is most likely to ensure sufficient levels of pertussis antibodies are transferred across the placenta, providing passive immunity to the unborn child."
+          }
+        ]
+      },
+      {
+        "text": "If a woman reaches 32 weeks of pregnancy and has not received a pertussis-containing vaccine, it should still be offered.",
+        "citations": [
+          {
+            "chunk_id": "C-ec6ad0dd188c87924228",
+            "quote": "However, if a woman reaches 32 weeks of pregnancy and has not received a pertussis-containing vaccine, it should still be offered."
+          }
+        ]
+      },
+      {
+        "text": "A dose received within 2 weeks of the baby's birth may not provide passive protection to the infant because antibody levels in adults peak around 2 weeks after a dose.",
+        "citations": [
+          {
+            "chunk_id": "C-ec6ad0dd188c87924228",
+            "quote": "If the dose of vaccine is received within 2 weeks of the baby’s birth it may not provide passive protection to the infant; this is because antibody levels in adults peak around 2 weeks after a dose of pertussis vaccine has been given and there would be insufficient time for the mother to make a good response and have antibodies to pass across the placenta."
+          }
+        ]
+      },
+      {
+        "text": "Vaccination late in pregnancy may directly protect the mother against disease and thereby reduce the risk of exposure to her infant.",
+        "citations": [
+          {
+            "chunk_id": "C-ec6ad0dd188c87924228",
+            "quote": "Vaccination late in pregnancy may, however, directly protect the mother against disease and thereby reduce the risk of exposure to her infant."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The claim matches the quoted UKHSA guidance, which states that administering the vaccine between weeks 16 and 32 is most likely to ensure sufficient antibody transfer across the placenta, providing passive immunity to the unborn child.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The claim is directly supported by the cited text, which states that if a woman reaches 32 weeks without vaccination, it should still be offered.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 2,
+        "explanation": "The claim accurately reflects the quote, including the timing (within 2 weeks of birth) and the reason (antibody levels peak around 2 weeks, leaving insufficient time for transfer).",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 3,
+        "explanation": "The claim is directly supported by the cited text, which states that late vaccination may directly protect the mother and reduce the risk of exposure to her infant.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by explaining, according to UKHSA guidance, that the purpose of vaccinating pregnant women against pertussis is to provide passive immunity to the unborn child, and it includes additional relevant details about timing and late vaccination. All claims are supported by the cited UKHSA guidance.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "According to the supplied UKHSA guidance, the purpose of vaccinating pregnant women against pertussis is to provide passive immunity to the unborn child: administering the vaccine between weeks 16 and 32 of pregnancy is most likely to ensure sufficient levels of pertussis antibodies are transferred across the placenta, providing passive immunity to the infant. If a woman reaches 32 weeks of pregnancy without having received a pertussis-containing vaccine, it should still be offered; however, a dose received within 2 weeks of the baby's birth may not provide passive protection to the infant because antibody levels peak around 2 weeks after vaccination and there would be insufficient time for the mother to make a good response and have antibodies pass across the placenta. Vaccination late in pregnancy may, however, directly protect the mother against disease and thereby reduce the risk of exposure to her infant.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Administering the vaccine between weeks 16 and 32 of pregnancy is most likely to ensure sufficient levels of pertussis antibodies are transferred across the placenta, providing passive immunity to the unborn child.",
+          "citations": [
+            {
+              "chunk_id": "C-ec6ad0dd188c87924228",
+              "quote": "Administering the vaccine between weeks 16 and 32 of pregnancy is most likely to ensure sufficient levels of pertussis antibodies are transferred across the placenta, providing passive immunity to the unborn child."
+            }
+          ]
+        },
+        {
+          "text": "If a woman reaches 32 weeks of pregnancy and has not received a pertussis-containing vaccine, it should still be offered.",
+          "citations": [
+            {
+              "chunk_id": "C-ec6ad0dd188c87924228",
+              "quote": "However, if a woman reaches 32 weeks of pregnancy and has not received a pertussis-containing vaccine, it should still be offered."
+            }
+          ]
+        },
+        {
+          "text": "A dose received within 2 weeks of the baby's birth may not provide passive protection to the infant because antibody levels in adults peak around 2 weeks after a dose.",
+          "citations": [
+            {
+              "chunk_id": "C-ec6ad0dd188c87924228",
+              "quote": "If the dose of vaccine is received within 2 weeks of the baby’s birth it may not provide passive protection to the infant; this is because antibody levels in adults peak around 2 weeks after a dose of pertussis vaccine has been given and there would be insufficient time for the mother to make a good response and have antibodies to pass across the placenta."
+            }
+          ]
+        },
+        {
+          "text": "Vaccination late in pregnancy may directly protect the mother against disease and thereby reduce the risk of exposure to her infant.",
+          "citations": [
+            {
+              "chunk_id": "C-ec6ad0dd188c87924228",
+              "quote": "Vaccination late in pregnancy may, however, directly protect the mother against disease and thereby reduce the risk of exposure to her infant."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "According to the supplied UKHSA guidance, the purpose of vaccinating pregnant women against pertussis is to provide passive immunity to the unborn child through transplacental transfer of maternal antibodies. Administering the vaccine between weeks 16 and 32 of pregnancy is most likely to ensure sufficient levels of pertussis antibodies are transferred across the placenta. If a woman reaches 32 weeks of pregnancy without having received a pertussis-containing vaccine, it should still be offered; however, a dose received within 2 weeks of the baby's birth may not provide passive protection to the infant because antibody levels peak around 2 weeks after vaccination, leaving insufficient time for the mother to make a good response and have antibodies pass across the placenta. Vaccination late in pregnancy may, however, directly protect the mother against disease and thereby reduce the risk of exposure to her infant.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Administering the vaccine between weeks 16 and 32 of pregnancy is most likely to ensure sufficient levels of pertussis antibodies are transferred across the placenta, providing passive immunity to the unborn child.",
+          "citations": [
+            {
+              "chunk_id": "C-ec6ad0dd188c87924228",
+              "quote": "Administering the vaccine between weeks 16 and 32 of pregnancy is most likely to ensure sufficient levels of pertussis antibodies are transferred across the placenta, providing passive immunity to the unborn child."
+            }
+          ]
+        },
+        {
+          "text": "If a woman reaches 32 weeks of pregnancy and has not received a pertussis-containing vaccine, it should still be offered.",
+          "citations": [
+            {
+              "chunk_id": "C-ec6ad0dd188c87924228",
+              "quote": "However, if a woman reaches 32 weeks of pregnancy and has not received a pertussis-containing vaccine, it should still be offered."
+            }
+          ]
+        },
+        {
+          "text": "A dose received within 2 weeks of the baby's birth may not provide passive protection to the infant because antibody levels in adults peak around 2 weeks after a dose.",
+          "citations": [
+            {
+              "chunk_id": "C-ec6ad0dd188c87924228",
+              "quote": "If the dose of vaccine is received within 2 weeks of the baby’s birth it may not provide passive protection to the infant; this is because antibody levels in adults peak around 2 weeks after a dose of pertussis vaccine has been given and there would be insufficient time for the mother to make a good response and have antibodies to pass across the placenta."
+            }
+          ]
+        },
+        {
+          "text": "Vaccination late in pregnancy may directly protect the mother against disease and thereby reduce the risk of exposure to her infant.",
+          "citations": [
+            {
+              "chunk_id": "C-ec6ad0dd188c87924228",
+              "quote": "Vaccination late in pregnancy may, however, directly protect the mother against disease and thereby reduce the risk of exposure to her infant."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "Administering the vaccine between weeks 16 and 32 of pregnancy is most likely to ensure sufficient levels of pertussis antibodies are transferred across the placenta, providing passive immunity to the unborn child. If a woman reaches 32 weeks of pregnancy and has not received a pertussis-containing vaccine, it should still be offered. A dose received within 2 weeks of the baby's birth may not provide passive protection to the infant because antibody levels in adults peak around 2 weeks after a dose. Vaccination late in pregnancy may directly protect the mother against disease and thereby reduce the risk of exposure to her infant.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Administering the vaccine between weeks 16 and 32 of pregnancy is most likely to ensure sufficient levels of pertussis antibodies are transferred across the placenta, providing passive immunity to the unborn child.",
+          "citations": [
+            {
+              "chunk_id": "C-ec6ad0dd188c87924228",
+              "quote": "Administering the vaccine between weeks 16 and 32 of pregnancy is most likely to ensure sufficient levels of pertussis antibodies are transferred across the placenta, providing passive immunity to the unborn child."
+            }
+          ]
+        },
+        {
+          "text": "If a woman reaches 32 weeks of pregnancy and has not received a pertussis-containing vaccine, it should still be offered.",
+          "citations": [
+            {
+              "chunk_id": "C-ec6ad0dd188c87924228",
+              "quote": "However, if a woman reaches 32 weeks of pregnancy and has not received a pertussis-containing vaccine, it should still be offered."
+            }
+          ]
+        },
+        {
+          "text": "A dose received within 2 weeks of the baby's birth may not provide passive protection to the infant because antibody levels in adults peak around 2 weeks after a dose.",
+          "citations": [
+            {
+              "chunk_id": "C-ec6ad0dd188c87924228",
+              "quote": "If the dose of vaccine is received within 2 weeks of the baby’s birth it may not provide passive protection to the infant; this is because antibody levels in adults peak around 2 weeks after a dose of pertussis vaccine has been given and there would be insufficient time for the mother to make a good response and have antibodies to pass across the placenta."
+            }
+          ]
+        },
+        {
+          "text": "Vaccination late in pregnancy may directly protect the mother against disease and thereby reduce the risk of exposure to her infant.",
+          "citations": [
+            {
+              "chunk_id": "C-ec6ad0dd188c87924228",
+              "quote": "Vaccination late in pregnancy may, however, directly protect the mother against disease and thereby reduce the risk of exposure to her infant."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

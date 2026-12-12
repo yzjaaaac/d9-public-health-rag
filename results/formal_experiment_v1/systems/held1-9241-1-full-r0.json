@@ -1,0 +1,126 @@
+{
+  "scenario_id": "held1-9241-1::full",
+  "parent_question_id": "held1-9241-1",
+  "condition": "full",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "A key advantage of IGRA tests for LTBI testing is that they have minimal cross-reactivity with non-tuberculous mycobacteria and BCG, which reduces the number of false positive results compared with the tuberculin skin test.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "The main benefit of IGRA tests is their minimal cross reactivity with non-tuberculous mycobacteria and BCG, reducing false positive results seen with the tuberculin skin test.",
+        "citations": [
+          {
+            "chunk_id": "C-4b646652e48cc7a3404e",
+            "quote": "The main benefit of IGRA tests is their minimal cross reactivity with non-tuberculous mycobacteria and BCG which reduces the number of false positive results seen with the tuberculin skin test"
+          }
+        ]
+      },
+      {
+        "text": "IGRA antigens ESAT-6 and CFP-10 are absent in BCG as well as most environmental mycobacteria.",
+        "citations": [
+          {
+            "chunk_id": "C-4b646652e48cc7a3404e",
+            "quote": "which are unique to the *M. tuberculosis* complex (and absent in Bacillus Calmette-Guerin (BCG) as well as most environmental mycobacteria)"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "A key advantage of IGRA tests for LTBI testing is their minimal cross-reactivity with non-tuberculous mycobacteria and BCG, which reduces the number of false positive results compared with the tuberculin skin test.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "The main benefit of IGRA tests is their minimal cross reactivity with non-tuberculous mycobacteria and BCG, which reduces the number of false positive results seen with the tuberculin skin test.",
+        "citations": [
+          {
+            "chunk_id": "C-4b646652e48cc7a3404e",
+            "quote": "The main benefit of IGRA tests is their minimal cross reactivity with non-tuberculous mycobacteria and BCG which reduces the number of false positive results seen with the tuberculin skin test"
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The claim states that the main benefit of IGRA tests is their minimal cross reactivity with non-tuberculous mycobacteria and BCG, reducing false positive results seen with the tuberculin skin test. The cited quote directly states exactly this: 'The main benefit of IGRA tests is their minimal cross reactivity with non-tuberculous mycobacteria and BCG which reduces the number of false positive results seen with the tuberculin skin test'. Therefore, the claim is fully supported.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The claim states that IGRA antigens ESAT-6 and CFP-10 are absent in BCG as well as most environmental mycobacteria. The cited quote says the antigens are 'unique to the M. tuberculosis complex (and absent in Bacillus Calmette-Guerin (BCG) as well as most environmental mycobacteria)'. However, the quote does not explicitly name ESAT-6 and CFP-10 as the antigens being referred to; it could be referring to other antigens. The preceding text in the passage does mention that IGRA tests detect IFN-γ produced in response to antigens (ESAT-6 and CFP-10), but the quote provided for the claim is incomplete and lacks the context of the preceding sentence. While likely true based on the full passage, the cited quote alone does not directly support the exact wording that ESAT-6 and CFP-10 are the antigens absent in BCG and most environmental mycobacteria. Therefore, the claim is only partially supported; the absence is stated, but the association of those specific antigens with the absence is not directly evidenced in the cited quote.",
+        "verdict": "uncertain"
+      }
+    ],
+    "answer_status": "partial_answer",
+    "answer_explanation": "The answer correctly identifies the key advantage of IGRA tests as minimal cross-reactivity with non-tuberculous mycobacteria and BCG, which reduces false positives compared to the tuberculin skin test. However, the second claim about the specific antigens ESAT-6 and CFP-10 being absent in BCG and most environmental mycobacteria is not fully supported by the cited quote because the quote does not explicitly name those antigens in the phrase about absence. While it is likely accurate based on the fuller context, the truncated quotation only says 'which are unique...' without connecting to ESAT-6/CFP-10. Therefore, the answer is partially supported.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "A key advantage of IGRA tests for LTBI testing is that they have minimal cross-reactivity with non-tuberculous mycobacteria and BCG, which reduces the number of false positive results compared with the tuberculin skin test.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The main benefit of IGRA tests is their minimal cross reactivity with non-tuberculous mycobacteria and BCG, reducing false positive results seen with the tuberculin skin test.",
+          "citations": [
+            {
+              "chunk_id": "C-4b646652e48cc7a3404e",
+              "quote": "The main benefit of IGRA tests is their minimal cross reactivity with non-tuberculous mycobacteria and BCG which reduces the number of false positive results seen with the tuberculin skin test"
+            }
+          ]
+        },
+        {
+          "text": "IGRA antigens ESAT-6 and CFP-10 are absent in BCG as well as most environmental mycobacteria.",
+          "citations": [
+            {
+              "chunk_id": "C-4b646652e48cc7a3404e",
+              "quote": "which are unique to the *M. tuberculosis* complex (and absent in Bacillus Calmette-Guerin (BCG) as well as most environmental mycobacteria)"
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "A key advantage of IGRA tests for LTBI testing is their minimal cross-reactivity with non-tuberculous mycobacteria and BCG, which reduces the number of false positive results compared with the tuberculin skin test.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The main benefit of IGRA tests is their minimal cross reactivity with non-tuberculous mycobacteria and BCG, which reduces the number of false positive results seen with the tuberculin skin test.",
+          "citations": [
+            {
+              "chunk_id": "C-4b646652e48cc7a3404e",
+              "quote": "The main benefit of IGRA tests is their minimal cross reactivity with non-tuberculous mycobacteria and BCG which reduces the number of false positive results seen with the tuberculin skin test"
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The verification step could not retain a sufficiently complete answer. A reliable answer requires further checking.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "gate_revision": "v3",
+      "gate_reason": "claim_removal_or_partial_draft_requires_completion_recheck",
+      "removed_claim_indices": [
+        1
+      ],
+      "auditor_answer_status": "partial_answer",
+      "completion_status": "verification_incomplete_not_proof_source_lacks_answer",
+      "semantic_completion_independently_verified": false,
+      "note": "Conservative refusal after verification loss; does not establish that the evidence is insufficient."
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

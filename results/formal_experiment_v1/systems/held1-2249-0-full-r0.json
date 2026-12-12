@@ -1,0 +1,327 @@
+{
+  "scenario_id": "held1-2249-0::full",
+  "parent_question_id": "held1-2249-0",
+  "condition": "full",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "UKHSA states that any febrile patient is eligible for testing if they have become unwell within 21 days of leaving an endemic country and they have visited an area with a current VHF outbreak. During the current outbreak, this applies to any patient with a fever who has left Uganda within the past 21 days. The ACDP algorithm should be used for assessment of any suspected EVD case, and suspected cases should be discussed with the local infection consultant who can access VHF testing pathways via the UKHSA Imported Fever Service; where no local infection consultant is available, the Imported Fever Service may be contacted directly by the treating clinician.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Any febrile patient is eligible for testing if they have become unwell within 21 days of leaving an endemic country and have visited an area with a current VHF outbreak.",
+        "citations": [
+          {
+            "chunk_id": "C-ebdc02844bdda24142d8",
+            "quote": "any febrile patient is eligible for testing if they have become unwell within 21 days of leaving an endemic country and they have visited an area with a current VHF outbreak"
+          }
+        ]
+      },
+      {
+        "text": "During the current outbreak, the testing criteria apply to any patient with a fever who has left Uganda within the past 21 days.",
+        "citations": [
+          {
+            "chunk_id": "C-ebdc02844bdda24142d8",
+            "quote": "During the current outbreak this applies to any patient with a fever who has left Uganda within the past 21 days."
+          }
+        ]
+      },
+      {
+        "text": "The ACDP algorithm should be used for the assessment of any suspected EVD case.",
+        "citations": [
+          {
+            "chunk_id": "C-ebdc02844bdda24142d8",
+            "quote": "algorithm that should be used for the assessment of any suspected EVD case"
+          }
+        ]
+      },
+      {
+        "text": "Suspected EVD cases should be discussed with the local infection consultant (microbiology, virology, or infectious diseases), who can access VHF testing pathways via the UKHSA Imported Fever Service.",
+        "citations": [
+          {
+            "chunk_id": "C-ebdc02844bdda24142d8",
+            "quote": "Suspected EVD cases should be discussed with the local infection consultant (microbiology, virology, or infectious diseases) who can access pathways for VHF testing via the UKHSA Imported Fever Service"
+          }
+        ]
+      },
+      {
+        "text": "Where no local infection consultant is available, the UKHSA Imported Fever Service may be contacted directly by the treating clinician.",
+        "citations": [
+          {
+            "chunk_id": "C-ebdc02844bdda24142d8",
+            "quote": "Where there is no local infection consultant available, the UKHSA Imported Fever Service may be contacted directly by the treating clinician."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "UKHSA states that any febrile patient is eligible for testing if they have become unwell within 21 days of leaving an endemic country and they have visited an area with a current viral haemorrhagic fever (VHF) outbreak. During the current outbreak, this applies to any patient with a fever who has left Uganda within the past 21 days. The ACDP algorithm should be used for the assessment of any suspected EVD case, and suspected cases should be discussed with the local infection consultant (microbiology, virology, or infectious diseases), who can access pathways for VHF testing via the UKHSA Imported Fever Service; where no local infection consultant is available, the Imported Fever Service may be contacted directly by the treating clinician.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Any febrile patient is eligible for testing if they have become unwell within 21 days of leaving an endemic country and they have visited an area with a current VHF outbreak.",
+        "citations": [
+          {
+            "chunk_id": "C-ebdc02844bdda24142d8",
+            "quote": "any febrile patient is eligible for testing if they have become unwell within 21 days of leaving an endemic country and they have visited an area with a current VHF outbreak"
+          }
+        ]
+      },
+      {
+        "text": "During the current outbreak, the testing criteria apply to any patient with a fever who has left Uganda within the past 21 days.",
+        "citations": [
+          {
+            "chunk_id": "C-ebdc02844bdda24142d8",
+            "quote": "During the current outbreak this applies to any patient with a fever who has left Uganda within the past 21 days."
+          }
+        ]
+      },
+      {
+        "text": "The ACDP algorithm should be used for the assessment of any suspected EVD case.",
+        "citations": [
+          {
+            "chunk_id": "C-ebdc02844bdda24142d8",
+            "quote": "[algorithm](https://www.gov.uk/government/publications/viral-haemorrhagic-fever-algorithm-and-guidance-on-management-of-patients) that should be used for the assessment of any suspected EVD case"
+          }
+        ]
+      },
+      {
+        "text": "Suspected EVD cases should be discussed with the local infection consultant (microbiology, virology, or infectious diseases), who can access VHF testing pathways via the UKHSA Imported Fever Service.",
+        "citations": [
+          {
+            "chunk_id": "C-ebdc02844bdda24142d8",
+            "quote": "Suspected EVD cases should be discussed with the local infection consultant (microbiology, virology, or infectious diseases) who can access pathways for VHF testing via the [UKHSA Imported Fever Service](https://www.gov.uk/guidance/imported-fever-service-ifs)"
+          }
+        ]
+      },
+      {
+        "text": "Where no local infection consultant is available, the UKHSA Imported Fever Service may be contacted directly by the treating clinician.",
+        "citations": [
+          {
+            "chunk_id": "C-ebdc02844bdda24142d8",
+            "quote": "Where there is no local infection consultant available, the UKHSA Imported Fever Service may be contacted directly by the treating clinician."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The cited quote directly matches the claim: any febrile patient is eligible if unwell within 21 days of leaving an endemic country and visited an area with a current VHF outbreak."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The quote explicitly states that during the current outbreak this applies to any patient with a fever who has left Uganda within the past 21 days, matching the claim."
+      },
+      {
+        "claim_index": 2,
+        "verdict": "supported",
+        "explanation": "The quote indicates the ACDP algorithm should be used for assessment of any suspected EVD case, directly supporting the claim."
+      },
+      {
+        "claim_index": 3,
+        "verdict": "supported",
+        "explanation": "The quote specifies discussion with the local infection consultant (microbiology, virology, or infectious diseases) who can access VHF testing via UKHSA Imported Fever Service, matching the claim."
+      },
+      {
+        "claim_index": 4,
+        "verdict": "supported",
+        "explanation": "The quote clearly states that where no local infection consultant is available, the UKHSA Imported Fever Service may be contacted directly by the treating clinician, supporting the claim."
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by stating the testing criteria for suspected EVD during the current Sudan ebolavirus outbreak in Uganda, and all claims are supported by the provided evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "UKHSA states that any febrile patient is eligible for testing if they have become unwell within 21 days of leaving an endemic country and they have visited an area with a current VHF outbreak. During the current outbreak, this applies to any patient with a fever who has left Uganda within the past 21 days. The ACDP algorithm should be used for assessment of any suspected EVD case, and suspected cases should be discussed with the local infection consultant who can access VHF testing pathways via the UKHSA Imported Fever Service; where no local infection consultant is available, the Imported Fever Service may be contacted directly by the treating clinician.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Any febrile patient is eligible for testing if they have become unwell within 21 days of leaving an endemic country and have visited an area with a current VHF outbreak.",
+          "citations": [
+            {
+              "chunk_id": "C-ebdc02844bdda24142d8",
+              "quote": "any febrile patient is eligible for testing if they have become unwell within 21 days of leaving an endemic country and they have visited an area with a current VHF outbreak"
+            }
+          ]
+        },
+        {
+          "text": "During the current outbreak, the testing criteria apply to any patient with a fever who has left Uganda within the past 21 days.",
+          "citations": [
+            {
+              "chunk_id": "C-ebdc02844bdda24142d8",
+              "quote": "During the current outbreak this applies to any patient with a fever who has left Uganda within the past 21 days."
+            }
+          ]
+        },
+        {
+          "text": "The ACDP algorithm should be used for the assessment of any suspected EVD case.",
+          "citations": [
+            {
+              "chunk_id": "C-ebdc02844bdda24142d8",
+              "quote": "[algorithm](https://www.gov.uk/government/publications/viral-haemorrhagic-fever-algorithm-and-guidance-on-management-of-patients) that should be used for the assessment of any suspected EVD case"
+            }
+          ]
+        },
+        {
+          "text": "Suspected EVD cases should be discussed with the local infection consultant (microbiology, virology, or infectious diseases), who can access VHF testing pathways via the UKHSA Imported Fever Service.",
+          "citations": [
+            {
+              "chunk_id": "C-ebdc02844bdda24142d8",
+              "quote": "Suspected EVD cases should be discussed with the local infection consultant (microbiology, virology, or infectious diseases) who can access pathways for VHF testing via the [UKHSA Imported Fever Service](https://www.gov.uk/guidance/imported-fever-service-ifs)"
+            }
+          ]
+        },
+        {
+          "text": "Where no local infection consultant is available, the UKHSA Imported Fever Service may be contacted directly by the treating clinician.",
+          "citations": [
+            {
+              "chunk_id": "C-ebdc02844bdda24142d8",
+              "quote": "Where there is no local infection consultant available, the UKHSA Imported Fever Service may be contacted directly by the treating clinician."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "UKHSA states that any febrile patient is eligible for testing if they have become unwell within 21 days of leaving an endemic country and they have visited an area with a current viral haemorrhagic fever (VHF) outbreak. During the current outbreak, this applies to any patient with a fever who has left Uganda within the past 21 days. The ACDP algorithm should be used for the assessment of any suspected EVD case, and suspected cases should be discussed with the local infection consultant (microbiology, virology, or infectious diseases), who can access pathways for VHF testing via the UKHSA Imported Fever Service; where no local infection consultant is available, the Imported Fever Service may be contacted directly by the treating clinician.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Any febrile patient is eligible for testing if they have become unwell within 21 days of leaving an endemic country and they have visited an area with a current VHF outbreak.",
+          "citations": [
+            {
+              "chunk_id": "C-ebdc02844bdda24142d8",
+              "quote": "any febrile patient is eligible for testing if they have become unwell within 21 days of leaving an endemic country and they have visited an area with a current VHF outbreak"
+            }
+          ]
+        },
+        {
+          "text": "During the current outbreak, the testing criteria apply to any patient with a fever who has left Uganda within the past 21 days.",
+          "citations": [
+            {
+              "chunk_id": "C-ebdc02844bdda24142d8",
+              "quote": "During the current outbreak this applies to any patient with a fever who has left Uganda within the past 21 days."
+            }
+          ]
+        },
+        {
+          "text": "The ACDP algorithm should be used for the assessment of any suspected EVD case.",
+          "citations": [
+            {
+              "chunk_id": "C-ebdc02844bdda24142d8",
+              "quote": "[algorithm](https://www.gov.uk/government/publications/viral-haemorrhagic-fever-algorithm-and-guidance-on-management-of-patients) that should be used for the assessment of any suspected EVD case"
+            }
+          ]
+        },
+        {
+          "text": "Suspected EVD cases should be discussed with the local infection consultant (microbiology, virology, or infectious diseases), who can access VHF testing pathways via the UKHSA Imported Fever Service.",
+          "citations": [
+            {
+              "chunk_id": "C-ebdc02844bdda24142d8",
+              "quote": "Suspected EVD cases should be discussed with the local infection consultant (microbiology, virology, or infectious diseases) who can access pathways for VHF testing via the [UKHSA Imported Fever Service](https://www.gov.uk/guidance/imported-fever-service-ifs)"
+            }
+          ]
+        },
+        {
+          "text": "Where no local infection consultant is available, the UKHSA Imported Fever Service may be contacted directly by the treating clinician.",
+          "citations": [
+            {
+              "chunk_id": "C-ebdc02844bdda24142d8",
+              "quote": "Where there is no local infection consultant available, the UKHSA Imported Fever Service may be contacted directly by the treating clinician."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "Any febrile patient is eligible for testing if they have become unwell within 21 days of leaving an endemic country and have visited an area with a current VHF outbreak. During the current outbreak, the testing criteria apply to any patient with a fever who has left Uganda within the past 21 days. The ACDP algorithm should be used for the assessment of any suspected EVD case. Suspected EVD cases should be discussed with the local infection consultant (microbiology, virology, or infectious diseases), who can access VHF testing pathways via the UKHSA Imported Fever Service. Where no local infection consultant is available, the UKHSA Imported Fever Service may be contacted directly by the treating clinician.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Any febrile patient is eligible for testing if they have become unwell within 21 days of leaving an endemic country and have visited an area with a current VHF outbreak.",
+          "citations": [
+            {
+              "chunk_id": "C-ebdc02844bdda24142d8",
+              "quote": "any febrile patient is eligible for testing if they have become unwell within 21 days of leaving an endemic country and they have visited an area with a current VHF outbreak"
+            }
+          ]
+        },
+        {
+          "text": "During the current outbreak, the testing criteria apply to any patient with a fever who has left Uganda within the past 21 days.",
+          "citations": [
+            {
+              "chunk_id": "C-ebdc02844bdda24142d8",
+              "quote": "During the current outbreak this applies to any patient with a fever who has left Uganda within the past 21 days."
+            }
+          ]
+        },
+        {
+          "text": "The ACDP algorithm should be used for the assessment of any suspected EVD case.",
+          "citations": [
+            {
+              "chunk_id": "C-ebdc02844bdda24142d8",
+              "quote": "[algorithm](https://www.gov.uk/government/publications/viral-haemorrhagic-fever-algorithm-and-guidance-on-management-of-patients) that should be used for the assessment of any suspected EVD case"
+            }
+          ]
+        },
+        {
+          "text": "Suspected EVD cases should be discussed with the local infection consultant (microbiology, virology, or infectious diseases), who can access VHF testing pathways via the UKHSA Imported Fever Service.",
+          "citations": [
+            {
+              "chunk_id": "C-ebdc02844bdda24142d8",
+              "quote": "Suspected EVD cases should be discussed with the local infection consultant (microbiology, virology, or infectious diseases) who can access pathways for VHF testing via the [UKHSA Imported Fever Service](https://www.gov.uk/guidance/imported-fever-service-ifs)"
+            }
+          ]
+        },
+        {
+          "text": "Where no local infection consultant is available, the UKHSA Imported Fever Service may be contacted directly by the treating clinician.",
+          "citations": [
+            {
+              "chunk_id": "C-ebdc02844bdda24142d8",
+              "quote": "Where there is no local infection consultant available, the UKHSA Imported Fever Service may be contacted directly by the treating clinician."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [
+      {
+        "claim_index": 2,
+        "citation_index": 0,
+        "chunk_id": "C-ebdc02844bdda24142d8",
+        "before": "algorithm that should be used for the assessment of any suspected EVD case",
+        "after": "[algorithm](https://www.gov.uk/government/publications/viral-haemorrhagic-fever-algorithm-and-guidance-on-management-of-patients) that should be used for the assessment of any suspected EVD case",
+        "start_char": 222,
+        "end_char": 416,
+        "repair": "unique_inline_link_display_text_to_original_span"
+      },
+      {
+        "claim_index": 3,
+        "citation_index": 0,
+        "chunk_id": "C-ebdc02844bdda24142d8",
+        "before": "Suspected EVD cases should be discussed with the local infection consultant (microbiology, virology, or infectious diseases) who can access pathways for VHF testing via the UKHSA Imported Fever Service",
+        "after": "Suspected EVD cases should be discussed with the local infection consultant (microbiology, virology, or infectious diseases) who can access pathways for VHF testing via the [UKHSA Imported Fever Service](https://www.gov.uk/guidance/imported-fever-service-ifs)",
+        "start_char": 1015,
+        "end_char": 1274,
+        "repair": "unique_inline_link_display_text_to_original_span"
+      }
+    ],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null
+}

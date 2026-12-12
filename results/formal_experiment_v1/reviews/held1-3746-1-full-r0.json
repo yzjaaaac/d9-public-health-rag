@@ -1,0 +1,176 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "baseline",
+    "J2": "span_verification",
+    "J3": "ordinary_review"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-3746-1-p1": "covered",
+          "held1-3746-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "Correctly identifies serum sickness at up to 5% under historic data; extra timing/symptom detail is accurate but some citations are truncated spans lacking central predicates.",
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        },
+        "issues": [
+          {
+            "assertion": "Quote 'usually around 7 to 12 days after the first injection'",
+            "evidence_id": "C-55ea948f8ff479b55a9b",
+            "reason": "Truncated span omits the subject serum sickness and its occurrence predicate."
+          },
+          {
+            "assertion": "Quote 'accelerated reactions have been reported...'",
+            "evidence_id": "C-55ea948f8ff479b55a9b",
+            "reason": "Fragment lacks the sentence's full antecedent that these are serum sickness reactions."
+          }
+        ]
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-3746-1-p1": "covered",
+          "held1-3746-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "Substantively correct and complete on the required points; claim 0 citation is complete while later citations are truncated fragments.",
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        },
+        "issues": [
+          {
+            "assertion": "Quote 'usually around 7 to 12 days after the first injection'",
+            "evidence_id": "C-55ea948f8ff479b55a9b",
+            "reason": "Span omits the central subject/action tied to serum sickness."
+          },
+          {
+            "assertion": "Quote 'accelerated reactions have been reported...'",
+            "evidence_id": "C-55ea948f8ff479b55a9b",
+            "reason": "Fragment omits that these reactions are serum sickness."
+          }
+        ]
+      },
+      {
+        "answer_id": "J3",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-3746-1-p1": "covered",
+          "held1-3746-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "Correctly states serum sickness as complication at up to 5% per historic data; claim 0 relies on a quote that only names serum sickness and 5%, later citations truncated.",
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 4,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        },
+        "issues": [
+          {
+            "assertion": "Serum sickness cited to 'Serum sickness can occur in up to 5%...'",
+            "evidence_id": "C-55ea948f8ff479b55a9b",
+            "reason": "Quote supports frequency but not the separate assertion that it is a complication of DAT."
+          },
+          {
+            "assertion": "Quote 'usually around 7 to 12 days after the first injection'",
+            "evidence_id": "C-55ea948f8ff479b55a9b",
+            "reason": "Truncated span lacks central subject/action."
+          }
+        ]
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "Reference points align with C-55ea948f8ff479b55a9b; historic-data qualifier and 'up to' bound are preserved.",
+    "clinical_truth": "not_evaluated"
+  }
+}

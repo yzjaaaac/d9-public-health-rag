@@ -1,0 +1,161 @@
+{
+  "scenario_id": "held1-1391-1::underspecified",
+  "parent_question_id": "held1-1391-1",
+  "condition": "underspecified",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "For a large-volume intramuscular immunoglobulin injection, the immunoglobulin should be divided into smaller amounts and given into different sites if more than 3 ml is to be given to young children and infants, or more than 5 ml to older children and adults. (A separate document on HNIG for measles specifies more than 2 to 3 ml for young children or infants.)",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "If more than 3 ml is to be given to young children and infants, or more than 5 ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites.",
+        "citations": [
+          {
+            "chunk_id": "C-b411cbf352db1badcfb4",
+            "quote": "If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites."
+          }
+        ]
+      },
+      {
+        "text": "For HNIG given intramuscularly for measles post-exposure prophylaxis, if more than 2 to 3 ml is to be given to young children or infants, or more than 5 ml to older children and adults, the dose should be divided into smaller amounts and given into different sites.",
+        "citations": [
+          {
+            "chunk_id": "C-0f2db3bacc5de14f8701",
+            "quote": "If more than 2 to 3ml is to be given to young children or infants, or more than 5ml to older children and adults, divide the dose into smaller amounts and give into different sites."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "For a large-volume intramuscular immunoglobulin injection, the immunoglobulin should be divided into smaller amounts and given into different sites if more than 3 ml is to be given to young children and infants, or more than 5 ml to older children and adults. A separate document on HNIG for measles specifies more than 2 to 3 ml for young children or infants.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "For a large-volume intramuscular immunoglobulin injection, if more than 3 ml is to be given to young children and infants, or more than 5 ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites.",
+        "citations": [
+          {
+            "chunk_id": "C-b411cbf352db1badcfb4",
+            "quote": "If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites."
+          }
+        ]
+      },
+      {
+        "text": "For HNIG given intramuscularly for measles post-exposure prophylaxis, if more than 2 to 3 ml is to be given to young children or infants, or more than 5 ml to older children and adults, the dose should be divided into smaller amounts and given into different sites.",
+        "citations": [
+          {
+            "chunk_id": "C-0f2db3bacc5de14f8701",
+            "quote": "If more than 2 to 3ml is to be given to young children or infants, or more than 5ml to older children and adults, divide the dose into smaller amounts and give into different sites."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited quote explicitly states that if more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites. This exactly matches the claim.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The cited quote from the HNIG measles guidance says: 'If more than 2 to 3ml is to be given to young children or infants, or more than 5ml to older children and adults, divide the dose into smaller amounts and give into different sites.' The claim accurately reflects this statement, including the context (HNIG for measles post-exposure prophylaxis given intramuscularly).",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by providing volume thresholds for dividing an intramuscular immunoglobulin injection. It correctly cites the general product information (3ml for young children/infants, 5ml for older children/adults) and adds the specific HNIG measles threshold (2-3ml for young children/infants) from a separate document. Both claims are supported by their cited evidence. No unsupported assertions or omissions are present.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "For a large-volume intramuscular immunoglobulin injection, the immunoglobulin should be divided into smaller amounts and given into different sites if more than 3 ml is to be given to young children and infants, or more than 5 ml to older children and adults. (A separate document on HNIG for measles specifies more than 2 to 3 ml for young children or infants.)",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "If more than 3 ml is to be given to young children and infants, or more than 5 ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites.",
+          "citations": [
+            {
+              "chunk_id": "C-b411cbf352db1badcfb4",
+              "quote": "If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites."
+            }
+          ]
+        },
+        {
+          "text": "For HNIG given intramuscularly for measles post-exposure prophylaxis, if more than 2 to 3 ml is to be given to young children or infants, or more than 5 ml to older children and adults, the dose should be divided into smaller amounts and given into different sites.",
+          "citations": [
+            {
+              "chunk_id": "C-0f2db3bacc5de14f8701",
+              "quote": "If more than 2 to 3ml is to be given to young children or infants, or more than 5ml to older children and adults, divide the dose into smaller amounts and give into different sites."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "For a large-volume intramuscular immunoglobulin injection, the immunoglobulin should be divided into smaller amounts and given into different sites if more than 3 ml is to be given to young children and infants, or more than 5 ml to older children and adults. A separate document on HNIG for measles specifies more than 2 to 3 ml for young children or infants.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "For a large-volume intramuscular immunoglobulin injection, if more than 3 ml is to be given to young children and infants, or more than 5 ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites.",
+          "citations": [
+            {
+              "chunk_id": "C-b411cbf352db1badcfb4",
+              "quote": "If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites."
+            }
+          ]
+        },
+        {
+          "text": "For HNIG given intramuscularly for measles post-exposure prophylaxis, if more than 2 to 3 ml is to be given to young children or infants, or more than 5 ml to older children and adults, the dose should be divided into smaller amounts and given into different sites.",
+          "citations": [
+            {
+              "chunk_id": "C-0f2db3bacc5de14f8701",
+              "quote": "If more than 2 to 3ml is to be given to young children or infants, or more than 5ml to older children and adults, divide the dose into smaller amounts and give into different sites."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "If more than 3 ml is to be given to young children and infants, or more than 5 ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites. For HNIG given intramuscularly for measles post-exposure prophylaxis, if more than 2 to 3 ml is to be given to young children or infants, or more than 5 ml to older children and adults, the dose should be divided into smaller amounts and given into different sites.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "If more than 3 ml is to be given to young children and infants, or more than 5 ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites.",
+          "citations": [
+            {
+              "chunk_id": "C-b411cbf352db1badcfb4",
+              "quote": "If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites."
+            }
+          ]
+        },
+        {
+          "text": "For HNIG given intramuscularly for measles post-exposure prophylaxis, if more than 2 to 3 ml is to be given to young children or infants, or more than 5 ml to older children and adults, the dose should be divided into smaller amounts and given into different sites.",
+          "citations": [
+            {
+              "chunk_id": "C-0f2db3bacc5de14f8701",
+              "quote": "If more than 2 to 3ml is to be given to young children or infants, or more than 5ml to older children and adults, divide the dose into smaller amounts and give into different sites."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

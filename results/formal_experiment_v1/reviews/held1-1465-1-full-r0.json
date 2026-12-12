@@ -1,0 +1,141 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "baseline",
+    "J2": "span_verification",
+    "J3": "ordinary_review"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-1465-1-p1": "covered",
+          "held1-1465-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "Correctly states the ≤50 mIU/ml non-response threshold with the one-month timing, though the first quote lacks the one-month condition (supplied by the main answer) and the second quote truncates 'so the health care worker has responded'.",
+        "issues": [
+          {
+            "assertion": "First cited quote ends before 'taken one month after HBIG and vaccine administration'",
+            "evidence_id": "C-7ccd6bc7054dc5f2e283",
+            "reason": "Timing condition is present in main answer but absent from the cited span."
+          },
+          {
+            "assertion": "Second cited quote ends before 'and so the health care worker has responded to vaccine'",
+            "evidence_id": "C-7ccd6bc7054dc5f2e283",
+            "reason": "Response interpretation is truncated from the quoted span."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "partial"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-1465-1-p1": "covered",
+          "held1-1465-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "Content is correct with threshold and timing; the first quote omits the one-month timing and the second truncates the response conclusion.",
+        "issues": [
+          {
+            "assertion": "First quote omits 'taken one month after HBIG and vaccine administration'",
+            "evidence_id": "C-7ccd6bc7054dc5f2e283",
+            "reason": "Timing scope is in main answer but not the cited span."
+          },
+          {
+            "assertion": "Second quote ends before the 'has responded' conclusion",
+            "evidence_id": "C-7ccd6bc7054dc5f2e283",
+            "reason": "Essential response interpretation truncated."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "partial"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-1465-1-p1": "covered",
+          "held1-1465-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "Correct threshold and timing; however the main answer says 'suggests ... has not responded' as definitive while source says 'unlikely', a mild overstatement, and quotes truncate the timing/conclusion.",
+        "issues": [
+          {
+            "assertion": "Main answer states ≤50 mIU/ml 'suggests ... has not responded' without the 'unlikely' qualifier",
+            "evidence_id": "C-7ccd6bc7054dc5f2e283",
+            "reason": "Source says 'unlikely', not a definitive non-response."
+          },
+          {
+            "assertion": "Cited quotes omit the one-month timing and the response conclusion",
+            "evidence_id": "C-7ccd6bc7054dc5f2e283",
+            "reason": "Scope/action truncated from spans."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "partial"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "",
+    "clinical_truth": "not_evaluated"
+  }
+}

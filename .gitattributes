@@ -1,0 +1,2 @@
+# Preserve byte-identical replay inputs on every platform.
+* -text

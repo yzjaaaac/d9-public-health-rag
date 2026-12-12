@@ -1,0 +1,153 @@
+{
+  "validation_issue": "AssertionError: ",
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "ordinary_review",
+    "J2": "baseline",
+    "J3": "span_verification"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "partial_answer",
+        "support": "partially_supported",
+        "completion": "partial",
+        "point_coverage": {
+          "held1-9138-1-p1": "missing"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Gives valid mechanistic benefits but omits the required purpose of protecting infants from birth until first primary vaccines at 2 months; notes evidence gap.",
+        "issues": [
+          {
+            "assertion": "Evidence lacks a broader statement of the programme's overall aim",
+            "evidence_id": null,
+            "reason": "The supplied chunks do not state the birth-to-2-months protection purpose, so the gap is real."
+          },
+          {
+            "assertion": "Purpose stated as passive immunity and maternal protection only",
+            "evidence_id": "C-ec6ad0dd188c87924228",
+            "reason": "Supported guidance, but not the required reference point about protecting infants until 2 months."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "partial_answer",
+        "support": "partially_supported",
+        "completion": "partial",
+        "point_coverage": {
+          "held1-9138-1-p1": "missing"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Accurately reports mechanistic benefits and evidence gap but does not supply the required birth-to-2-months protection purpose.",
+        "issues": [
+          {
+            "assertion": "Evidence lacks a broader statement of the programme's overall aim",
+            "evidence_id": null,
+            "reason": "No supplied chunk gives the reference purpose, so the stated gap is accurate."
+          },
+          {
+            "assertion": "Purpose framed only as passive immunity and maternal protection",
+            "evidence_id": "C-ec6ad0dd188c87924228",
+            "reason": "Supported but incomplete relative to the required point."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "partial_answer",
+        "support": "partially_supported",
+        "completion": "partial",
+        "point_coverage": {
+          "held1-9138-1-p1": "missing"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Cites accurate passages on passive immunity and maternal protection but never states the required birth-to-2-months purpose.",
+        "issues": [
+          {
+            "assertion": "Does not address purpose until first primary vaccines at 2 months",
+            "evidence_id": null,
+            "reason": "Required point is absent from the answer."
+          },
+          {
+            "assertion": "Focuses on timing and passive immunity",
+            "evidence_id": "C-ec6ad0dd188c87924228",
+            "reason": "Factually supported but only partially answers the purpose question."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": true,
+    "reference_note": "The supplied chunks do not contain the reference answer's birth-to-2-months rationale; it may derive from a non-retrieved part of the UKHSA/PHE brief.",
+    "clinical_truth": "not_evaluated"
+  }
+}

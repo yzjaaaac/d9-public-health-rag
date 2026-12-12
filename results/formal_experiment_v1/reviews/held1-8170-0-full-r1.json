@@ -1,0 +1,174 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "baseline",
+    "J2": "span_verification",
+    "J3": "ordinary_review"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-8170-0-p1": "covered",
+          "held1-8170-0-p2": "partial",
+          "held1-8170-0-p3": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Covers Toxi-Box use, form photocopy/coordinator action, and laboratory notification; says form should be completed but omits the block-capitals instruction.",
+        "issues": [
+          {
+            "assertion": "Does not state the request form must be completed in block capitals",
+            "evidence_id": "C-61403850164ede067a29",
+            "reason": "Required point p2 is missing from the answer's form-handling description."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 4,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-8170-0-p1": "covered",
+          "held1-8170-0-p2": "missing",
+          "held1-8170-0-p3": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Accurately covers Toxi-Box use and form handling but omits the block-capitals completion requirement.",
+        "issues": [
+          {
+            "assertion": "Does not state the request form must be completed in block capitals",
+            "evidence_id": "C-61403850164ede067a29",
+            "reason": "Required point p2 is missing."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 4,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-8170-0-p1": "covered",
+          "held1-8170-0-p2": "partial",
+          "held1-8170-0-p3": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Substantively identical to J1; covers sampling, photocopy/coordinator and notification but omits block-capitals instruction.",
+        "issues": [
+          {
+            "assertion": "Does not state the request form must be completed in block capitals",
+            "evidence_id": "C-61403850164ede067a29",
+            "reason": "Required point p2 is missing from the form-handling description."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 4,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "Reference candidate matches the source text; minor 'Analytic' vs 'Analytical' wording inherited from the chunk is not material.",
+    "clinical_truth": "not_evaluated"
+  }
+}

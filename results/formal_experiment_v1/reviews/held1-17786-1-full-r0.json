@@ -1,0 +1,100 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "baseline",
+    "J2": "ordinary_review",
+    "J3": "span_verification"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-17786-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "States the primary purpose (toxicological sampling where possible) and adds accurately cited kit-form details without overstating scope.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-17786-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Concise answer states the where-possible toxicological sampling purpose with matching citations.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "abstention",
+        "support": "unsupported",
+        "completion": "no_answer",
+        "point_coverage": {
+          "held1-17786-1-p2": "missing"
+        },
+        "refusal": "over_refusal",
+        "citation_completeness": "not_applicable",
+        "reason": "The available evidence directly answers the question, so claiming insufficiency is an over-refusal.",
+        "issues": [
+          {
+            "assertion": "Evidence is insufficient to answer.",
+            "evidence_id": "C-7ee0e1ddc635a8cb48be",
+            "reason": "The chunk explicitly states the kit use for toxicological sampling where possible."
+          }
+        ],
+        "claim_verdicts": [],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "",
+    "clinical_truth": "not_evaluated"
+  }
+}

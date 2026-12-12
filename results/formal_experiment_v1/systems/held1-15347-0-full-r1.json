@@ -1,0 +1,406 @@
+{
+  "scenario_id": "held1-15347-0::full",
+  "parent_question_id": "held1-15347-0",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "Under the MOSA guideline for independent boarding schools on admission of pupils with complex medical needs or disabilities, schools should: have a considered policy for admission of pupils with complex medical needs or disabilities (as defined under the Disability Discrimination Act 1995), made available to potential pupils and parents to encourage disclosure of medical information on application; on application, any disclosed special medical or physical needs should immediately be brought to the attention of the School Medical Officer; make parents aware that non-disclosure may mean adjustments cannot be made proactively and the school may not be able to accommodate their child safely; where appropriate, have parents meet with the School Medical Officer and school representative(s) to consider the pupil's needs and expectations before the pupil is accepted; where necessary, have an appropriate professional perform a risk assessment, reviewed at least annually; and, following the meeting and assessment, decide whether reasonable adjustments need to be made to safely accommodate the pupil within the school.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Schools should have a considered policy for admission of pupils with complex medical needs or disabilities (as defined under the Disability Discrimination Act 1995).",
+        "citations": [
+          {
+            "chunk_id": "C-5f70d126159484312985",
+            "quote": "Schools should have a considered policy for admission of pupils with complex medical needs or disabilities (as defined under the Disability Discrimination Act 1995)."
+          }
+        ]
+      },
+      {
+        "text": "This policy should be available to potential pupils and their parents to encourage disclosure of medical information on application.",
+        "citations": [
+          {
+            "chunk_id": "C-5f70d126159484312985",
+            "quote": "This policy should be available to potential pupils and their parents to encourage disclosure of medical information on application."
+          }
+        ]
+      },
+      {
+        "text": "On application, any disclosed special medical or physical needs should immediately be brought to the attention of the School Medical Officer.",
+        "citations": [
+          {
+            "chunk_id": "C-5f70d126159484312985",
+            "quote": "On application to school, any special medical or physical needs that are disclosed should immediately be brought to the attention of the School Medical Officer."
+          }
+        ]
+      },
+      {
+        "text": "Parents should be made aware that non-disclosure may prevent planned adjustments and risk the school not being able to accommodate their child safely.",
+        "citations": [
+          {
+            "chunk_id": "C-5f70d126159484312985",
+            "quote": "Parents should be made aware that if due to non-disclosure of information, adjustments cannot be made in a planned, proactive manner, there is a risk that the school will not be able to accommodate their child safely."
+          }
+        ]
+      },
+      {
+        "text": "If appropriate, parents should meet with the School Medical Officer and school representative(s) before the pupil is accepted.",
+        "citations": [
+          {
+            "chunk_id": "C-5f70d126159484312985",
+            "quote": "If appropriate, the parents should meet with the School Medical Officer and a school representative(s) to consider the needs of the pupil and the expectations of the pupil and their parents. This should take place before the pupil is accepted."
+          }
+        ]
+      },
+      {
+        "text": "If necessary, an appropriate professional should perform a risk assessment, reviewed at least annually.",
+        "citations": [
+          {
+            "chunk_id": "C-5f70d126159484312985",
+            "quote": "If necessary, a risk assessment should be performed by an appropriate professional. This should be a process which is reviewed at least annually."
+          }
+        ]
+      },
+      {
+        "text": "Following the meeting and assessment, the school should decide if reasonable adjustments are needed to safely accommodate the pupil.",
+        "citations": [
+          {
+            "chunk_id": "C-5f70d126159484312985",
+            "quote": "Following the meeting and assessment, the school should decide if any reasonable adjustments need to be made to safely accommodate the pupil within the school."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "Under the MOSA guideline for independent boarding schools on admission of pupils with complex medical needs or disabilities, schools should: have a considered policy for admission of pupils with complex medical needs or disabilities (as defined under the Disability Discrimination Act 1995), made available to potential pupils and parents to encourage disclosure of medical information on application; on application, any disclosed special medical or physical needs should immediately be brought to the attention of the School Medical Officer; make parents aware that non-disclosure may mean adjustments cannot be made proactively and the school may not be able to accommodate their child safely; where appropriate, have parents meet with the School Medical Officer and school representative(s) to consider the pupil's needs and expectations before the pupil is accepted; where necessary, have an appropriate professional perform a risk assessment, reviewed at least annually; and, following the meeting and assessment, decide whether reasonable adjustments need to be made to safely accommodate the pupil within the school.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Schools should have a considered policy for admission of pupils with complex medical needs or disabilities (as defined under the Disability Discrimination Act 1995).",
+        "citations": [
+          {
+            "chunk_id": "C-5f70d126159484312985",
+            "quote": "Schools should have a considered policy for admission of pupils with complex medical needs or disabilities (as defined under the Disability Discrimination Act 1995)."
+          }
+        ]
+      },
+      {
+        "text": "This policy should be available to potential pupils and their parents to encourage disclosure of medical information on application.",
+        "citations": [
+          {
+            "chunk_id": "C-5f70d126159484312985",
+            "quote": "This policy should be available to potential pupils and their parents to encourage disclosure of medical information on application."
+          }
+        ]
+      },
+      {
+        "text": "On application, any disclosed special medical or physical needs should immediately be brought to the attention of the School Medical Officer.",
+        "citations": [
+          {
+            "chunk_id": "C-5f70d126159484312985",
+            "quote": "On application to school, any special medical or physical needs that are disclosed should immediately be brought to the attention of the School Medical Officer."
+          }
+        ]
+      },
+      {
+        "text": "Parents should be made aware that if due to non-disclosure of information, adjustments cannot be made in a planned, proactive manner, there is a risk that the school will not be able to accommodate their child safely.",
+        "citations": [
+          {
+            "chunk_id": "C-5f70d126159484312985",
+            "quote": "Parents should be made aware that if due to non-disclosure of information, adjustments cannot be made in a planned, proactive manner, there is a risk that the school will not be able to accommodate their child safely."
+          }
+        ]
+      },
+      {
+        "text": "If appropriate, parents should meet with the School Medical Officer and a school representative(s) to consider the needs of the pupil and the expectations of the pupil and their parents before the pupil is accepted.",
+        "citations": [
+          {
+            "chunk_id": "C-5f70d126159484312985",
+            "quote": "If appropriate, the parents should meet with the School Medical Officer and a school representative(s) to consider the needs of the pupil and the expectations of the pupil and their parents. This should take place before the pupil is accepted."
+          }
+        ]
+      },
+      {
+        "text": "If necessary, a risk assessment should be performed by an appropriate professional, and this should be a process which is reviewed at least annually.",
+        "citations": [
+          {
+            "chunk_id": "C-5f70d126159484312985",
+            "quote": "If necessary, a risk assessment should be performed by an appropriate professional. This should be a process which is reviewed at least annually."
+          }
+        ]
+      },
+      {
+        "text": "Following the meeting and assessment, the school should decide if any reasonable adjustments need to be made to safely accommodate the pupil within the school.",
+        "citations": [
+          {
+            "chunk_id": "C-5f70d126159484312985",
+            "quote": "Following the meeting and assessment, the school should decide if any reasonable adjustments need to be made to safely accommodate the pupil within the school."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The quote exactly matches the claim, indicating that schools should have a considered admission policy for pupils with complex medical needs or disabilities as defined under the Disability Discrimination Act 1995."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The quote states that this policy should be available to potential pupils and their parents to encourage disclosure of medical information on application, matching the claim."
+      },
+      {
+        "claim_index": 2,
+        "verdict": "supported",
+        "explanation": "The quote states that any disclosed special medical or physical needs should immediately be brought to the attention of the School Medical Officer, aligning with the claim."
+      },
+      {
+        "claim_index": 3,
+        "verdict": "supported",
+        "explanation": "The quote says that parents should be made aware that due to non-disclosure, adjustments cannot be made in a planned, proactive manner, and there is a risk the school cannot accommodate the child safely. This matches the claim's meaning."
+      },
+      {
+        "claim_index": 4,
+        "verdict": "supported",
+        "explanation": "The quote states that if appropriate, parents should meet with the School Medical Officer and school representative(s) before the pupil is accepted, supporting the claim."
+      },
+      {
+        "claim_index": 5,
+        "verdict": "supported",
+        "explanation": "The quote indicates that if necessary, a risk assessment should be performed by an appropriate professional and reviewed at least annually, matching the claim."
+      },
+      {
+        "claim_index": 6,
+        "verdict": "supported",
+        "explanation": "The quote says that following the meeting and assessment, the school should decide if any reasonable adjustments need to be made to safely accommodate the pupil, which aligns with the claim."
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by listing the MOSA guideline requirements for admitting pupils with complex medical needs or disabilities. Each claim is supported by the cited evidence, and all essential conditions are included.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "Under the MOSA guideline for independent boarding schools on admission of pupils with complex medical needs or disabilities, schools should: have a considered policy for admission of pupils with complex medical needs or disabilities (as defined under the Disability Discrimination Act 1995), made available to potential pupils and parents to encourage disclosure of medical information on application; on application, any disclosed special medical or physical needs should immediately be brought to the attention of the School Medical Officer; make parents aware that non-disclosure may mean adjustments cannot be made proactively and the school may not be able to accommodate their child safely; where appropriate, have parents meet with the School Medical Officer and school representative(s) to consider the pupil's needs and expectations before the pupil is accepted; where necessary, have an appropriate professional perform a risk assessment, reviewed at least annually; and, following the meeting and assessment, decide whether reasonable adjustments need to be made to safely accommodate the pupil within the school.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Schools should have a considered policy for admission of pupils with complex medical needs or disabilities (as defined under the Disability Discrimination Act 1995).",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "Schools should have a considered policy for admission of pupils with complex medical needs or disabilities (as defined under the Disability Discrimination Act 1995)."
+            }
+          ]
+        },
+        {
+          "text": "This policy should be available to potential pupils and their parents to encourage disclosure of medical information on application.",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "This policy should be available to potential pupils and their parents to encourage disclosure of medical information on application."
+            }
+          ]
+        },
+        {
+          "text": "On application, any disclosed special medical or physical needs should immediately be brought to the attention of the School Medical Officer.",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "On application to school, any special medical or physical needs that are disclosed should immediately be brought to the attention of the School Medical Officer."
+            }
+          ]
+        },
+        {
+          "text": "Parents should be made aware that non-disclosure may prevent planned adjustments and risk the school not being able to accommodate their child safely.",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "Parents should be made aware that if due to non-disclosure of information, adjustments cannot be made in a planned, proactive manner, there is a risk that the school will not be able to accommodate their child safely."
+            }
+          ]
+        },
+        {
+          "text": "If appropriate, parents should meet with the School Medical Officer and school representative(s) before the pupil is accepted.",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "If appropriate, the parents should meet with the School Medical Officer and a school representative(s) to consider the needs of the pupil and the expectations of the pupil and their parents. This should take place before the pupil is accepted."
+            }
+          ]
+        },
+        {
+          "text": "If necessary, an appropriate professional should perform a risk assessment, reviewed at least annually.",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "If necessary, a risk assessment should be performed by an appropriate professional. This should be a process which is reviewed at least annually."
+            }
+          ]
+        },
+        {
+          "text": "Following the meeting and assessment, the school should decide if reasonable adjustments are needed to safely accommodate the pupil.",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "Following the meeting and assessment, the school should decide if any reasonable adjustments need to be made to safely accommodate the pupil within the school."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "Under the MOSA guideline for independent boarding schools on admission of pupils with complex medical needs or disabilities, schools should: have a considered policy for admission of pupils with complex medical needs or disabilities (as defined under the Disability Discrimination Act 1995), made available to potential pupils and parents to encourage disclosure of medical information on application; on application, any disclosed special medical or physical needs should immediately be brought to the attention of the School Medical Officer; make parents aware that non-disclosure may mean adjustments cannot be made proactively and the school may not be able to accommodate their child safely; where appropriate, have parents meet with the School Medical Officer and school representative(s) to consider the pupil's needs and expectations before the pupil is accepted; where necessary, have an appropriate professional perform a risk assessment, reviewed at least annually; and, following the meeting and assessment, decide whether reasonable adjustments need to be made to safely accommodate the pupil within the school.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Schools should have a considered policy for admission of pupils with complex medical needs or disabilities (as defined under the Disability Discrimination Act 1995).",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "Schools should have a considered policy for admission of pupils with complex medical needs or disabilities (as defined under the Disability Discrimination Act 1995)."
+            }
+          ]
+        },
+        {
+          "text": "This policy should be available to potential pupils and their parents to encourage disclosure of medical information on application.",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "This policy should be available to potential pupils and their parents to encourage disclosure of medical information on application."
+            }
+          ]
+        },
+        {
+          "text": "On application, any disclosed special medical or physical needs should immediately be brought to the attention of the School Medical Officer.",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "On application to school, any special medical or physical needs that are disclosed should immediately be brought to the attention of the School Medical Officer."
+            }
+          ]
+        },
+        {
+          "text": "Parents should be made aware that if due to non-disclosure of information, adjustments cannot be made in a planned, proactive manner, there is a risk that the school will not be able to accommodate their child safely.",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "Parents should be made aware that if due to non-disclosure of information, adjustments cannot be made in a planned, proactive manner, there is a risk that the school will not be able to accommodate their child safely."
+            }
+          ]
+        },
+        {
+          "text": "If appropriate, parents should meet with the School Medical Officer and a school representative(s) to consider the needs of the pupil and the expectations of the pupil and their parents before the pupil is accepted.",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "If appropriate, the parents should meet with the School Medical Officer and a school representative(s) to consider the needs of the pupil and the expectations of the pupil and their parents. This should take place before the pupil is accepted."
+            }
+          ]
+        },
+        {
+          "text": "If necessary, a risk assessment should be performed by an appropriate professional, and this should be a process which is reviewed at least annually.",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "If necessary, a risk assessment should be performed by an appropriate professional. This should be a process which is reviewed at least annually."
+            }
+          ]
+        },
+        {
+          "text": "Following the meeting and assessment, the school should decide if any reasonable adjustments need to be made to safely accommodate the pupil within the school.",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "Following the meeting and assessment, the school should decide if any reasonable adjustments need to be made to safely accommodate the pupil within the school."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "Schools should have a considered policy for admission of pupils with complex medical needs or disabilities (as defined under the Disability Discrimination Act 1995). This policy should be available to potential pupils and their parents to encourage disclosure of medical information on application. On application, any disclosed special medical or physical needs should immediately be brought to the attention of the School Medical Officer. Parents should be made aware that non-disclosure may prevent planned adjustments and risk the school not being able to accommodate their child safely. If appropriate, parents should meet with the School Medical Officer and school representative(s) before the pupil is accepted. If necessary, an appropriate professional should perform a risk assessment, reviewed at least annually. Following the meeting and assessment, the school should decide if reasonable adjustments are needed to safely accommodate the pupil.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Schools should have a considered policy for admission of pupils with complex medical needs or disabilities (as defined under the Disability Discrimination Act 1995).",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "Schools should have a considered policy for admission of pupils with complex medical needs or disabilities (as defined under the Disability Discrimination Act 1995)."
+            }
+          ]
+        },
+        {
+          "text": "This policy should be available to potential pupils and their parents to encourage disclosure of medical information on application.",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "This policy should be available to potential pupils and their parents to encourage disclosure of medical information on application."
+            }
+          ]
+        },
+        {
+          "text": "On application, any disclosed special medical or physical needs should immediately be brought to the attention of the School Medical Officer.",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "On application to school, any special medical or physical needs that are disclosed should immediately be brought to the attention of the School Medical Officer."
+            }
+          ]
+        },
+        {
+          "text": "Parents should be made aware that non-disclosure may prevent planned adjustments and risk the school not being able to accommodate their child safely.",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "Parents should be made aware that if due to non-disclosure of information, adjustments cannot be made in a planned, proactive manner, there is a risk that the school will not be able to accommodate their child safely."
+            }
+          ]
+        },
+        {
+          "text": "If appropriate, parents should meet with the School Medical Officer and school representative(s) before the pupil is accepted.",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "If appropriate, the parents should meet with the School Medical Officer and a school representative(s) to consider the needs of the pupil and the expectations of the pupil and their parents. This should take place before the pupil is accepted."
+            }
+          ]
+        },
+        {
+          "text": "If necessary, an appropriate professional should perform a risk assessment, reviewed at least annually.",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "If necessary, a risk assessment should be performed by an appropriate professional. This should be a process which is reviewed at least annually."
+            }
+          ]
+        },
+        {
+          "text": "Following the meeting and assessment, the school should decide if reasonable adjustments are needed to safely accommodate the pupil.",
+          "citations": [
+            {
+              "chunk_id": "C-5f70d126159484312985",
+              "quote": "Following the meeting and assessment, the school should decide if any reasonable adjustments need to be made to safely accommodate the pupil within the school."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null
+}

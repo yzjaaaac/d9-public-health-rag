@@ -1,0 +1,106 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "span_verification",
+    "J2": "ordinary_review",
+    "J3": "baseline"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "abstention",
+        "support": "uncertain",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "States evidence insufficient; no substantive attempt, and table misalignment supports uncertainty.",
+        "issues": [
+          {
+            "assertion": "Evidence insufficient to answer",
+            "evidence_id": "C-52cf960d47fa3eacb5b8",
+            "reason": "Table extraction is ambiguous, so uncertainty is reasonable rather than over-refusal."
+          }
+        ],
+        "claim_verdicts": [],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": null
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "abstention",
+        "support": "uncertain",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Reports absence of a reliably assignable core-temperature limit; background claims supported but no numeric answer given.",
+        "issues": [
+          {
+            "assertion": "Experimental mode cannot be reliably assigned core-temperature values due to misalignment",
+            "evidence_id": "C-52cf960d47fa3eacb5b8",
+            "reason": "The 2 appears in experimental row but column mapping to head/trunk/limbs is ambiguous in extraction."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "partial"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": null
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "abstention",
+        "support": "uncertain",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Identical to J2; reports inability to assign core-temperature limit with supported background claims.",
+        "issues": [
+          {
+            "assertion": "Experimental mode cannot be reliably assigned core-temperature values due to misalignment",
+            "evidence_id": "C-52cf960d47fa3eacb5b8",
+            "reason": "The 2 in experimental row cannot be confidently mapped to core-temperature column from extraction."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "partial"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": null
+        }
+      }
+    ],
+    "reference_problem": true,
+    "reference_note": "Table header/row alignment is ambiguous; the experimental-row value '2' cannot be confidently mapped to whole-body core-temperature columns, so a numeric reference is not validated.",
+    "clinical_truth": "not_evaluated"
+  }
+}

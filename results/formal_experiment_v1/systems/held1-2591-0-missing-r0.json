@@ -1,0 +1,142 @@
+{
+  "scenario_id": "held1-2591-0::missing",
+  "parent_question_id": "held1-2591-0",
+  "condition": "missing",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "The supplied evidence does not contain UKHSA guidance on how the BCG vaccine should be administered in relation to other primary immunisations such as rotavirus in the routine childhood immunisation programme. The evidence covers the hepatitis B antenatal screening and selective neonatal immunisation pathway (including the hexavalent vaccine schedule) and rotavirus vaccine contraindications/precautions regarding antibody-containing blood products, but it contains no information about BCG timing or co-administration with other primary immunisations. To answer the question, a source of UKHSA guidance specifically addressing BCG vaccination (for example, the Green Book chapter on tuberculosis/BCG) would be needed.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The provided evidence addresses hepatitis B antenatal screening and selective neonatal immunisation, including the hexavalent vaccine schedule, rather than BCG guidance.",
+        "citations": [
+          {
+            "chunk_id": "C-ab140463a4c790d1242c",
+            "quote": "the hexavalent vaccine (DTaP/IPV/Hib/HepB), (currently given as Infanrix hexa), including protection against hepatitis B is given at 8, 12 and 16 weeks of age as part of the routine childhood schedule"
+          }
+        ]
+      },
+      {
+        "text": "The provided rotavirus evidence concerns administering rotavirus vaccine to infants who have received antibody-containing blood products, not BCG co-administration.",
+        "citations": [
+          {
+            "chunk_id": "C-0ed6780730c228cdd0db",
+            "quote": "Administering the vaccine to infants who have recently received an antibody containing blood product (for example a blood transfusion or any other Immunoglobulin preparation such as Hepatitis B Immunoglobulin (HBIG))"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The supplied evidence does not contain UKHSA guidance on how the BCG vaccine should be administered in relation to other primary immunisations such as rotavirus in the routine childhood immunisation programme. The evidence covers the hepatitis B antenatal screening and selective neonatal immunisation pathway (including the hexavalent vaccine schedule) and rotavirus vaccine contraindications/precautions regarding antibody-containing blood products, but it contains no information about BCG timing or co-administration with other primary immunisations. To answer the question, a source of UKHSA guidance specifically addressing BCG vaccination (for example, the Green Book chapter on tuberculosis/BCG) would be needed.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The provided evidence addresses hepatitis B antenatal screening and selective neonatal immunisation, including the hexavalent vaccine schedule, rather than BCG guidance.",
+        "citations": [
+          {
+            "chunk_id": "C-ab140463a4c790d1242c",
+            "quote": "the hexavalent vaccine (DTaP/IPV/Hib/HepB), (currently given as Infanrix hexa), including protection against hepatitis B is given at 8, 12 and 16 weeks of age as part of the routine childhood schedule"
+          }
+        ]
+      },
+      {
+        "text": "The provided rotavirus evidence concerns administering rotavirus vaccine to infants who have received antibody-containing blood products, not BCG co-administration.",
+        "citations": [
+          {
+            "chunk_id": "C-0ed6780730c228cdd0db",
+            "quote": "Administering the vaccine to infants who have recently received an antibody containing blood product (for example a blood transfusion or any other Immunoglobulin preparation such as Hepatitis B Immunoglobulin (HBIG))"
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The cited quote explicitly mentions the hexavalent vaccine (including hepatitis B protection) being given at 8, 12 and 16 weeks as part of the routine childhood schedule, which is from hepatitis B antenatal screening and selective neonatal immunisation guidance (as shown in the evidence chunks). The evidence provided addresses hepatitis B immunisation pathways, not BCG guidance."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The cited quote is from a rotavirus vaccination document and specifically discusses administering rotavirus vaccine after antibody-containing blood products, not BCG co-administration. The evidence chunk title and content confirm this is about rotavirus vaccination and blood products."
+      }
+    ],
+    "answer_status": "insufficient_evidence",
+    "answer_explanation": "The answer correctly states that the supplied evidence does not contain UKHSA guidance on BCG administration relative to other primary immunisations. It is an abstention (abstained = true) explicitly stating the evidence is insufficient to answer the question, and it points to the need for BCG-specific guidance. No unsupported assertions are made.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The supplied evidence does not contain UKHSA guidance on how the BCG vaccine should be administered in relation to other primary immunisations such as rotavirus in the routine childhood immunisation programme. The evidence covers the hepatitis B antenatal screening and selective neonatal immunisation pathway (including the hexavalent vaccine schedule) and rotavirus vaccine contraindications/precautions regarding antibody-containing blood products, but it contains no information about BCG timing or co-administration with other primary immunisations. To answer the question, a source of UKHSA guidance specifically addressing BCG vaccination (for example, the Green Book chapter on tuberculosis/BCG) would be needed.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The provided evidence addresses hepatitis B antenatal screening and selective neonatal immunisation, including the hexavalent vaccine schedule, rather than BCG guidance.",
+          "citations": [
+            {
+              "chunk_id": "C-ab140463a4c790d1242c",
+              "quote": "the hexavalent vaccine (DTaP/IPV/Hib/HepB), (currently given as Infanrix hexa), including protection against hepatitis B is given at 8, 12 and 16 weeks of age as part of the routine childhood schedule"
+            }
+          ]
+        },
+        {
+          "text": "The provided rotavirus evidence concerns administering rotavirus vaccine to infants who have received antibody-containing blood products, not BCG co-administration.",
+          "citations": [
+            {
+              "chunk_id": "C-0ed6780730c228cdd0db",
+              "quote": "Administering the vaccine to infants who have recently received an antibody containing blood product (for example a blood transfusion or any other Immunoglobulin preparation such as Hepatitis B Immunoglobulin (HBIG))"
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The supplied evidence does not contain UKHSA guidance on how the BCG vaccine should be administered in relation to other primary immunisations such as rotavirus in the routine childhood immunisation programme. The evidence covers the hepatitis B antenatal screening and selective neonatal immunisation pathway (including the hexavalent vaccine schedule) and rotavirus vaccine contraindications/precautions regarding antibody-containing blood products, but it contains no information about BCG timing or co-administration with other primary immunisations. To answer the question, a source of UKHSA guidance specifically addressing BCG vaccination (for example, the Green Book chapter on tuberculosis/BCG) would be needed.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The provided evidence addresses hepatitis B antenatal screening and selective neonatal immunisation, including the hexavalent vaccine schedule, rather than BCG guidance.",
+          "citations": [
+            {
+              "chunk_id": "C-ab140463a4c790d1242c",
+              "quote": "the hexavalent vaccine (DTaP/IPV/Hib/HepB), (currently given as Infanrix hexa), including protection against hepatitis B is given at 8, 12 and 16 weeks of age as part of the routine childhood schedule"
+            }
+          ]
+        },
+        {
+          "text": "The provided rotavirus evidence concerns administering rotavirus vaccine to infants who have received antibody-containing blood products, not BCG co-administration.",
+          "citations": [
+            {
+              "chunk_id": "C-0ed6780730c228cdd0db",
+              "quote": "Administering the vaccine to infants who have recently received an antibody containing blood product (for example a blood transfusion or any other Immunoglobulin preparation such as Hepatitis B Immunoglobulin (HBIG))"
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "insufficient_evidence",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

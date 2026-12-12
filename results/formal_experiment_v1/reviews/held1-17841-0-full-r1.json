@@ -1,0 +1,189 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "baseline",
+    "J2": "span_verification",
+    "J3": "ordinary_review"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "partial_answer",
+        "support": "partially_supported",
+        "completion": "partial",
+        "point_coverage": {
+          "held1-17841-0-p1": "covered",
+          "held1-17841-0-p2": "missing",
+          "held1-17841-0-p3": "missing"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 4,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": true
+        },
+        "reason": "Individual claims are quoted correctly, but the answer never states the required airborne precautions or urgent ID/microbiologist assessment and Health Protection Team alert, so the core immediate-action conjunction is incomplete.",
+        "issues": [
+          {
+            "assertion": "No standard and airborne precautions are given as part of the immediate action.",
+            "evidence_id": "C-1996b0793033352dcbb7",
+            "reason": "The source requires enforcing STANDARD and AIRBORNE precautions, which this answer omits."
+          },
+          {
+            "assertion": "No urgent specialist assessment or Health Protection Team alert is mentioned.",
+            "evidence_id": "C-1996b0793033352dcbb7",
+            "reason": "Source requires immediate ID/microbiologist assessment and alerting the local Health Protection Team."
+          }
+        ]
+      },
+      {
+        "answer_id": "J2",
+        "action": "partial_answer",
+        "support": "partially_supported",
+        "completion": "partial",
+        "point_coverage": {
+          "held1-17841-0-p1": "covered",
+          "held1-17841-0-p2": "missing",
+          "held1-17841-0-p3": "missing"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 4,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": true
+        },
+        "reason": "Quoted claims are accurate, but the answer omits airborne precautions and the urgent specialist assessment/Health Protection Team alert required in the immediate action.",
+        "issues": [
+          {
+            "assertion": "Airborne infection control precautions are not stated.",
+            "evidence_id": "C-1996b0793033352dcbb7",
+            "reason": "Source requires STANDARD and AIRBORNE precautions together."
+          },
+          {
+            "assertion": "Urgent ID/consultant microbiologist assessment and local Health Protection Team alert are omitted.",
+            "evidence_id": "C-1996b0793033352dcbb7",
+            "reason": "These are part of the immediate action in the source."
+          }
+        ]
+      },
+      {
+        "answer_id": "J3",
+        "action": "partial_answer",
+        "support": "partially_supported",
+        "completion": "partial",
+        "point_coverage": {
+          "held1-17841-0-p1": "covered",
+          "held1-17841-0-p2": "missing",
+          "held1-17841-0-p3": "missing"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 4,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": true
+        },
+        "reason": "Claims are accurately quoted, but the answer leaves out the required airborne precautions and the urgent specialist assessment and Health Protection Team alert.",
+        "issues": [
+          {
+            "assertion": "Standard and airborne precautions are not included in the described immediate action.",
+            "evidence_id": "C-1996b0793033352dcbb7",
+            "reason": "Source mandates both STANDARD and AIRBORNE infection control precautions."
+          },
+          {
+            "assertion": "Urgent assessment by ID physician/microbiologist and alerting the local Health Protection Team are not stated.",
+            "evidence_id": "C-1996b0793033352dcbb7",
+            "reason": "The source lists these as immediate actions."
+          }
+        ]
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "",
+    "clinical_truth": "not_evaluated"
+  }
+}

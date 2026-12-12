@@ -1,0 +1,104 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "ordinary_review",
+    "J2": "span_verification",
+    "J3": "baseline"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-4585-1-p1": "covered",
+          "held1-4585-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Both required points are stated and quoted with the essential predication intact; the extra timing claim is separately quoted and framed as a consideration, not suitability.",
+        "issues": [
+          {
+            "assertion": "Suitability applies particularly when muscle has not reinnervated by 3 to 6 months.",
+            "evidence_id": "C-d425aaca97e97ff09c28",
+            "reason": "Source presents 3-6 month non-renervation as a US local-protocol consideration, not part of the suitability characterization; answer frames it as consideration, largely consistent but slightly conflates suitability context."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-4585-1-p1": "covered",
+          "held1-4585-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Mirrors the source's characterization of AFP case-report involvement pattern and suitability for nerve transfer with a complete quoted span.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-4585-1-p1": "covered",
+          "held1-4585-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "States both the case-report predominance pattern and the resulting suitability, with a full supporting quote.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "Reference candidate is consistent with the retrieved chunk; no unresolved connective or age/dose ambiguity.",
+    "clinical_truth": "not_evaluated"
+  }
+}

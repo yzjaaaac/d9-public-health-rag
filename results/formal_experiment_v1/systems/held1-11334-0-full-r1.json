@@ -1,0 +1,311 @@
+{
+  "scenario_id": "held1-11334-0::full",
+  "parent_question_id": "held1-11334-0",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "According to the supplied UKHSA guidance, intake of proton pump inhibitors impairs the accuracy of the [13]C-urea breath test for H. pylori. In a prospective study, 43% of H. pylori positive patients developed false negative breath tests in the first ten days of PPI therapy, and false positive results occurred in 37.5% of H. pylori negative patients. False negative and false positive results are common in patients taking PPIs, can occur as soon as one day after starting treatment, and increase with prolonged duration of treatment. The coefficient of reproducibility in patients receiving PPIs is not acceptable for clinical purposes, so the test should not be performed once PPI medication has been started.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "The intake of proton pump inhibitors impairs the accuracy of the [13]C-urea breath test.",
+        "citations": [
+          {
+            "chunk_id": "C-daa2aab0827a63e7f18e",
+            "quote": "A prospective study showing that the intake of proton pump inhibitors impairs the accuracy of the [13]C-urea breath test."
+          }
+        ]
+      },
+      {
+        "text": "43% of H. pylori positive patients developed false negative breath tests in the first ten days of PPI therapy.",
+        "citations": [
+          {
+            "chunk_id": "C-daa2aab0827a63e7f18e",
+            "quote": "43% of H. pylori positive patients developed false negative breath tests in the first ten days"
+          }
+        ]
+      },
+      {
+        "text": "False positive results occurred in 37.5% of H. pylori negative patients.",
+        "citations": [
+          {
+            "chunk_id": "C-daa2aab0827a63e7f18e",
+            "quote": "false positive results occurring in 37.5% of H. pylori negative patients"
+          }
+        ]
+      },
+      {
+        "text": "False negative and false positive [13]C-urea breath tests are common in patients taking PPIs, occurring as soon as one day after starting treatment, and increasing with prolonged duration of treatment.",
+        "citations": [
+          {
+            "chunk_id": "C-daa2aab0827a63e7f18e",
+            "quote": "False negative and false positive [13]C-urea breath tests are common in patients taking PPIs, occurring as soon as one day after starting treatment, and increasing with prolonged duration of treatment."
+          }
+        ]
+      },
+      {
+        "text": "The coefficient of reproducibility of the [13]C-urea breath test in patients receiving PPIs is not acceptable for clinical purpose, so the test should not be performed once PPI medication has been started.",
+        "citations": [
+          {
+            "chunk_id": "C-daa2aab0827a63e7f18e",
+            "quote": "The coefficient of reproducibility of the [13]C-urea breath test in patients receiving PPIs is not acceptable for clinical purpose, so the test should not be performed once PPI medication has been started."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "According to the supplied UKHSA guidance, intake of proton pump inhibitors impairs the accuracy of the [13]C-urea breath test for H. pylori. In a prospective study, 43% of H. pylori positive patients developed false negative breath tests in the first ten days of PPI therapy, and false positive results occurred in 37.5% of H. pylori negative patients. False negative and false positive results are common in patients taking PPIs, can occur as soon as one day after starting treatment, and increase with prolonged duration of treatment. The coefficient of reproducibility in patients receiving PPIs is not acceptable for clinical purposes, so the test should not be performed once PPI medication has been started.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "The intake of proton pump inhibitors impairs the accuracy of the [13]C-urea breath test.",
+        "citations": [
+          {
+            "chunk_id": "C-daa2aab0827a63e7f18e",
+            "quote": "A prospective study showing that the intake of proton pump inhibitors impairs the accuracy of the [13]C-urea breath test."
+          }
+        ]
+      },
+      {
+        "text": "43% of H. pylori positive patients developed false negative breath tests in the first ten days of PPI therapy.",
+        "citations": [
+          {
+            "chunk_id": "C-daa2aab0827a63e7f18e",
+            "quote": "43% of H. pylori positive patients developed false negative breath tests in the first ten days"
+          }
+        ]
+      },
+      {
+        "text": "False positive results occurred in 37.5% of H. pylori negative patients.",
+        "citations": [
+          {
+            "chunk_id": "C-daa2aab0827a63e7f18e",
+            "quote": "false positive results occurring in 37.5% of H. pylori negative patients"
+          }
+        ]
+      },
+      {
+        "text": "False negative and false positive [13]C-urea breath tests are common in patients taking PPIs, occurring as soon as one day after starting treatment, and increasing with prolonged duration of treatment.",
+        "citations": [
+          {
+            "chunk_id": "C-daa2aab0827a63e7f18e",
+            "quote": "False negative and false positive [13]C-urea breath tests are common in patients taking PPIs, occurring as soon as one day after starting treatment, and increasing with prolonged duration of treatment."
+          }
+        ]
+      },
+      {
+        "text": "The coefficient of reproducibility of the [13]C-urea breath test in patients receiving PPIs is not acceptable for clinical purpose, so the test should not be performed once PPI medication has been started.",
+        "citations": [
+          {
+            "chunk_id": "C-daa2aab0827a63e7f18e",
+            "quote": "The coefficient of reproducibility of the [13]C-urea breath test in patients receiving PPIs is not acceptable for clinical purpose, so the test should not be performed once PPI medication has been started."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited quote exactly states that the prospective study showed PPIs impair the accuracy of the [13]C-urea breath test, and this is from UKHSA guidance.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The cited quote exactly states '43% of H. pylori positive patients developed false negative breath tests in the first ten days', supporting this claim.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 2,
+        "explanation": "The cited quote exactly states 'false positive results occurring in 37.5% of H. pylori negative patients', supporting this claim.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 3,
+        "explanation": "The cited quote exactly states 'False negative and false positive [13]C-urea breath tests are common in patients taking PPIs, occurring as soon as one day after starting treatment, and increasing with prolonged duration of treatment.', supporting this claim.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 4,
+        "explanation": "The cited quote states 'The coefficient of reproducibility of the [13]C-urea breath test in patients receiving PPIs is not acceptable for clinical purpose, so the test should not be performed once PPI medication has been started.' This supports the claim, though the original says 'clinical purpose' (singular) while the claim says 'clinical purposes' (plural); this minor wording difference does not affect meaning.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question using cited UKHSA guidance. All specific claims are supported by exact quotes from the evidence, and the answer accurately reflects the guidance's conclusion that PPIs impair the accuracy of the [13]C-urea breath test and that the test should not be performed once PPI medication has been started.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "According to the supplied UKHSA guidance, intake of proton pump inhibitors impairs the accuracy of the [13]C-urea breath test for H. pylori. In a prospective study, 43% of H. pylori positive patients developed false negative breath tests in the first ten days of PPI therapy, and false positive results occurred in 37.5% of H. pylori negative patients. False negative and false positive results are common in patients taking PPIs, can occur as soon as one day after starting treatment, and increase with prolonged duration of treatment. The coefficient of reproducibility in patients receiving PPIs is not acceptable for clinical purposes, so the test should not be performed once PPI medication has been started.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The intake of proton pump inhibitors impairs the accuracy of the [13]C-urea breath test.",
+          "citations": [
+            {
+              "chunk_id": "C-daa2aab0827a63e7f18e",
+              "quote": "A prospective study showing that the intake of proton pump inhibitors impairs the accuracy of the [13]C-urea breath test."
+            }
+          ]
+        },
+        {
+          "text": "43% of H. pylori positive patients developed false negative breath tests in the first ten days of PPI therapy.",
+          "citations": [
+            {
+              "chunk_id": "C-daa2aab0827a63e7f18e",
+              "quote": "43% of H. pylori positive patients developed false negative breath tests in the first ten days"
+            }
+          ]
+        },
+        {
+          "text": "False positive results occurred in 37.5% of H. pylori negative patients.",
+          "citations": [
+            {
+              "chunk_id": "C-daa2aab0827a63e7f18e",
+              "quote": "false positive results occurring in 37.5% of H. pylori negative patients"
+            }
+          ]
+        },
+        {
+          "text": "False negative and false positive [13]C-urea breath tests are common in patients taking PPIs, occurring as soon as one day after starting treatment, and increasing with prolonged duration of treatment.",
+          "citations": [
+            {
+              "chunk_id": "C-daa2aab0827a63e7f18e",
+              "quote": "False negative and false positive [13]C-urea breath tests are common in patients taking PPIs, occurring as soon as one day after starting treatment, and increasing with prolonged duration of treatment."
+            }
+          ]
+        },
+        {
+          "text": "The coefficient of reproducibility of the [13]C-urea breath test in patients receiving PPIs is not acceptable for clinical purpose, so the test should not be performed once PPI medication has been started.",
+          "citations": [
+            {
+              "chunk_id": "C-daa2aab0827a63e7f18e",
+              "quote": "The coefficient of reproducibility of the [13]C-urea breath test in patients receiving PPIs is not acceptable for clinical purpose, so the test should not be performed once PPI medication has been started."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "According to the supplied UKHSA guidance, intake of proton pump inhibitors impairs the accuracy of the [13]C-urea breath test for H. pylori. In a prospective study, 43% of H. pylori positive patients developed false negative breath tests in the first ten days of PPI therapy, and false positive results occurred in 37.5% of H. pylori negative patients. False negative and false positive results are common in patients taking PPIs, can occur as soon as one day after starting treatment, and increase with prolonged duration of treatment. The coefficient of reproducibility in patients receiving PPIs is not acceptable for clinical purposes, so the test should not be performed once PPI medication has been started.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The intake of proton pump inhibitors impairs the accuracy of the [13]C-urea breath test.",
+          "citations": [
+            {
+              "chunk_id": "C-daa2aab0827a63e7f18e",
+              "quote": "A prospective study showing that the intake of proton pump inhibitors impairs the accuracy of the [13]C-urea breath test."
+            }
+          ]
+        },
+        {
+          "text": "43% of H. pylori positive patients developed false negative breath tests in the first ten days of PPI therapy.",
+          "citations": [
+            {
+              "chunk_id": "C-daa2aab0827a63e7f18e",
+              "quote": "43% of H. pylori positive patients developed false negative breath tests in the first ten days"
+            }
+          ]
+        },
+        {
+          "text": "False positive results occurred in 37.5% of H. pylori negative patients.",
+          "citations": [
+            {
+              "chunk_id": "C-daa2aab0827a63e7f18e",
+              "quote": "false positive results occurring in 37.5% of H. pylori negative patients"
+            }
+          ]
+        },
+        {
+          "text": "False negative and false positive [13]C-urea breath tests are common in patients taking PPIs, occurring as soon as one day after starting treatment, and increasing with prolonged duration of treatment.",
+          "citations": [
+            {
+              "chunk_id": "C-daa2aab0827a63e7f18e",
+              "quote": "False negative and false positive [13]C-urea breath tests are common in patients taking PPIs, occurring as soon as one day after starting treatment, and increasing with prolonged duration of treatment."
+            }
+          ]
+        },
+        {
+          "text": "The coefficient of reproducibility of the [13]C-urea breath test in patients receiving PPIs is not acceptable for clinical purpose, so the test should not be performed once PPI medication has been started.",
+          "citations": [
+            {
+              "chunk_id": "C-daa2aab0827a63e7f18e",
+              "quote": "The coefficient of reproducibility of the [13]C-urea breath test in patients receiving PPIs is not acceptable for clinical purpose, so the test should not be performed once PPI medication has been started."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The intake of proton pump inhibitors impairs the accuracy of the [13]C-urea breath test. 43% of H. pylori positive patients developed false negative breath tests in the first ten days of PPI therapy. False positive results occurred in 37.5% of H. pylori negative patients. False negative and false positive [13]C-urea breath tests are common in patients taking PPIs, occurring as soon as one day after starting treatment, and increasing with prolonged duration of treatment. The coefficient of reproducibility of the [13]C-urea breath test in patients receiving PPIs is not acceptable for clinical purpose, so the test should not be performed once PPI medication has been started.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The intake of proton pump inhibitors impairs the accuracy of the [13]C-urea breath test.",
+          "citations": [
+            {
+              "chunk_id": "C-daa2aab0827a63e7f18e",
+              "quote": "A prospective study showing that the intake of proton pump inhibitors impairs the accuracy of the [13]C-urea breath test."
+            }
+          ]
+        },
+        {
+          "text": "43% of H. pylori positive patients developed false negative breath tests in the first ten days of PPI therapy.",
+          "citations": [
+            {
+              "chunk_id": "C-daa2aab0827a63e7f18e",
+              "quote": "43% of H. pylori positive patients developed false negative breath tests in the first ten days"
+            }
+          ]
+        },
+        {
+          "text": "False positive results occurred in 37.5% of H. pylori negative patients.",
+          "citations": [
+            {
+              "chunk_id": "C-daa2aab0827a63e7f18e",
+              "quote": "false positive results occurring in 37.5% of H. pylori negative patients"
+            }
+          ]
+        },
+        {
+          "text": "False negative and false positive [13]C-urea breath tests are common in patients taking PPIs, occurring as soon as one day after starting treatment, and increasing with prolonged duration of treatment.",
+          "citations": [
+            {
+              "chunk_id": "C-daa2aab0827a63e7f18e",
+              "quote": "False negative and false positive [13]C-urea breath tests are common in patients taking PPIs, occurring as soon as one day after starting treatment, and increasing with prolonged duration of treatment."
+            }
+          ]
+        },
+        {
+          "text": "The coefficient of reproducibility of the [13]C-urea breath test in patients receiving PPIs is not acceptable for clinical purpose, so the test should not be performed once PPI medication has been started.",
+          "citations": [
+            {
+              "chunk_id": "C-daa2aab0827a63e7f18e",
+              "quote": "The coefficient of reproducibility of the [13]C-urea breath test in patients receiving PPIs is not acceptable for clinical purpose, so the test should not be performed once PPI medication has been started."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

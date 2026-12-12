@@ -1,0 +1,158 @@
+{
+  "scenario_id": "held1-3455-0::missing",
+  "parent_question_id": "held1-3455-0",
+  "condition": "missing",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "The supplied evidence does not contain UKHSA guidance for healthcare practitioners on the HBV vaccination status of GBMSM attending specialist sexual health services. The evidence concerns the hepatitis B antenatal screening and selective neonatal immunisation pathway (maternal screening, infant dried blood spot testing and 12-month infant testing) and a regional STI outbreaks management plan that addresses HIV, not HBV vaccination of GBMSM. No relevant recommendation can therefore be provided.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The available hepatitis B guidance concerns antenatal screening and selective neonatal immunisation rather than vaccination of GBMSM in sexual health services.",
+        "citations": [
+          {
+            "chunk_id": "C-465d7d572831c6c19663",
+            "quote": "Guidance on the Hepatitis B Antenatal Screening and Selective Neonatal Immunisation Pathway"
+          },
+          {
+            "chunk_id": "C-b726bdf7fe83e3c4da42",
+            "quote": "Guidance on the hepatitis B antenatal screening and selective neonatal immunisation pathway"
+          }
+        ]
+      },
+      {
+        "text": "The STI outbreaks management plan evidence discusses HIV rather than HBV vaccination of GBMSM.",
+        "citations": [
+          {
+            "chunk_id": "C-94db42a7df349cf061c7",
+            "quote": "HIV may be diagnosed in settings other than specialist sexual health clinics."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The supplied evidence does not contain UKHSA guidance for healthcare practitioners on the HBV vaccination status of GBMSM attending specialist sexual health services. The evidence concerns the hepatitis B antenatal screening and selective neonatal immunisation pathway (maternal screening, infant dried blood spot testing and 12-month infant testing) and a regional STI outbreaks management plan that addresses HIV, not HBV vaccination of GBMSM. No relevant recommendation can therefore be provided.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The available hepatitis B guidance concerns antenatal screening and selective neonatal immunisation rather than vaccination of GBMSM in sexual health services.",
+        "citations": [
+          {
+            "chunk_id": "C-465d7d572831c6c19663",
+            "quote": "Guidance on the Hepatitis B Antenatal Screening and Selective Neonatal Immunisation Pathway"
+          },
+          {
+            "chunk_id": "C-b726bdf7fe83e3c4da42",
+            "quote": "Guidance on the hepatitis B antenatal screening and selective neonatal immunisation pathway"
+          }
+        ]
+      },
+      {
+        "text": "The STI outbreaks management plan evidence discusses HIV rather than HBV vaccination of GBMSM.",
+        "citations": [
+          {
+            "chunk_id": "C-94db42a7df349cf061c7",
+            "quote": "HIV may be diagnosed in settings other than specialist sexual health clinics."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited passages are titled 'Guidance on the Hepatitis B Antenatal Screening and Selective Neonatal Immunisation Pathway' and discuss maternal screening, infant DBS testing, and vaccination of infants born to HBV-positive mothers. They do not address vaccination of GBMSM attending sexual health services. Therefore, the claim that the available evidence concerns antenatal screening and selective neonatal immunisation rather than GBMSM vaccination is supported.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The cited passage is from a regional STI outbreaks management plan and specifically discusses HIV diagnosis, testing, and outbreaks, with no mention of hepatitis B vaccination for GBMSM. Thus, the claim that this evidence discusses HIV rather than HBV vaccination of GBMSM is supported.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "insufficient_evidence",
+    "answer_explanation": "The answer correctly acknowledges that the supplied evidence does not contain guidance on HBV vaccination for GBMSM in sexual health services. It abstains from providing a recommendation, stating no relevant recommendation can be provided. This is appropriate because the retrieved evidence is about antenatal screening, neonatal immunisation, and an HIV-related STI outbreaks plan, none of which answer the question about GBMSM HBV vaccination. The answer is transparent about the lack of relevant evidence, so it is best classified as insufficient evidence rather than unsupported.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The supplied evidence does not contain UKHSA guidance for healthcare practitioners on the HBV vaccination status of GBMSM attending specialist sexual health services. The evidence concerns the hepatitis B antenatal screening and selective neonatal immunisation pathway (maternal screening, infant dried blood spot testing and 12-month infant testing) and a regional STI outbreaks management plan that addresses HIV, not HBV vaccination of GBMSM. No relevant recommendation can therefore be provided.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The available hepatitis B guidance concerns antenatal screening and selective neonatal immunisation rather than vaccination of GBMSM in sexual health services.",
+          "citations": [
+            {
+              "chunk_id": "C-465d7d572831c6c19663",
+              "quote": "Guidance on the Hepatitis B Antenatal Screening and Selective Neonatal Immunisation Pathway"
+            },
+            {
+              "chunk_id": "C-b726bdf7fe83e3c4da42",
+              "quote": "Guidance on the hepatitis B antenatal screening and selective neonatal immunisation pathway"
+            }
+          ]
+        },
+        {
+          "text": "The STI outbreaks management plan evidence discusses HIV rather than HBV vaccination of GBMSM.",
+          "citations": [
+            {
+              "chunk_id": "C-94db42a7df349cf061c7",
+              "quote": "HIV may be diagnosed in settings other than specialist sexual health clinics."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The supplied evidence does not contain UKHSA guidance for healthcare practitioners on the HBV vaccination status of GBMSM attending specialist sexual health services. The evidence concerns the hepatitis B antenatal screening and selective neonatal immunisation pathway (maternal screening, infant dried blood spot testing and 12-month infant testing) and a regional STI outbreaks management plan that addresses HIV, not HBV vaccination of GBMSM. No relevant recommendation can therefore be provided.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The available hepatitis B guidance concerns antenatal screening and selective neonatal immunisation rather than vaccination of GBMSM in sexual health services.",
+          "citations": [
+            {
+              "chunk_id": "C-465d7d572831c6c19663",
+              "quote": "Guidance on the Hepatitis B Antenatal Screening and Selective Neonatal Immunisation Pathway"
+            },
+            {
+              "chunk_id": "C-b726bdf7fe83e3c4da42",
+              "quote": "Guidance on the hepatitis B antenatal screening and selective neonatal immunisation pathway"
+            }
+          ]
+        },
+        {
+          "text": "The STI outbreaks management plan evidence discusses HIV rather than HBV vaccination of GBMSM.",
+          "citations": [
+            {
+              "chunk_id": "C-94db42a7df349cf061c7",
+              "quote": "HIV may be diagnosed in settings other than specialist sexual health clinics."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "insufficient_evidence",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

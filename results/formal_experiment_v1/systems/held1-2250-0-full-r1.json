@@ -1,0 +1,261 @@
+{
+  "scenario_id": "held1-2250-0::full",
+  "parent_question_id": "held1-2250-0",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "UKHSA guidance states that the appropriate PPE for healthcare staff managing a suspected EVD case is: double gloves, fluid repellent disposable gown (or coveralls), full length plastic apron, head cover, fluid repellent footwear, full face shield or goggles, and fluid repellent FFP3 respirator. Safe waste management and decontamination are also required, with full details provided in the ACDP guidance. The guidance also notes that during assessment in secondary care all suspected cases should be isolated in a side room immediately with dedicated en-suite or commode and the number of staff contacts restricted, and that healthcare providers should ensure staff have access to and are trained in donning and doffing of appropriate PPE.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "The appropriate PPE is double gloves, fluid repellent disposable gown (or coveralls), full length plastic apron, head cover, fluid repellent footwear, full face shield or goggles, and fluid repellent FFP3 respirator.",
+        "citations": [
+          {
+            "chunk_id": "C-36ea82f670ada4a9a0bf",
+            "quote": "The appropriate PPE is double gloves, fluid repellent disposable gown (or coveralls), full length plastic apron, head cover, fluid repellent footwear, full face shield or goggles, and fluid repellent FFP3 respirator."
+          }
+        ]
+      },
+      {
+        "text": "Safe waste management and decontamination are also required, with full details provided in the ACDP guidance.",
+        "citations": [
+          {
+            "chunk_id": "C-36ea82f670ada4a9a0bf",
+            "quote": "Safe waste management and decontamination are also required. Full details on PPE and all IPC procedures are provided in the [ACDP guidance]"
+          }
+        ]
+      },
+      {
+        "text": "During assessment in secondary care, all suspected cases should be isolated in a side room immediately with dedicated en-suite or commode and the number of staff contacts restricted.",
+        "citations": [
+          {
+            "chunk_id": "C-36ea82f670ada4a9a0bf",
+            "quote": "During the period of assessment in secondary care, all suspected cases should be isolated in a side room immediately with dedicated en-suite or commode. The number of staff contacts should be restricted."
+          }
+        ]
+      },
+      {
+        "text": "Healthcare providers should ensure staff have access to and are trained in the donning and doffing of appropriate PPE for managing a suspected case.",
+        "citations": [
+          {
+            "chunk_id": "C-36ea82f670ada4a9a0bf",
+            "quote": "Healthcare providers should ensure staff have access to and are trained in the donning and doffing of appropriate PPE for managing a suspected case."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "UKHSA guidance states that the appropriate PPE for healthcare staff managing a suspected EVD case is: double gloves, fluid repellent disposable gown (or coveralls), full length plastic apron, head cover, fluid repellent footwear, full face shield or goggles, and fluid repellent FFP3 respirator. Safe waste management and decontamination are also required, with full details provided in the ACDP guidance. The guidance also notes that during assessment in secondary care all suspected cases should be isolated in a side room immediately with dedicated en-suite or commode and the number of staff contacts restricted, and that healthcare providers should ensure staff have access to and are trained in donning and doffing of appropriate PPE.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "The appropriate PPE is double gloves, fluid repellent disposable gown (or coveralls), full length plastic apron, head cover, fluid repellent footwear, full face shield or goggles, and fluid repellent FFP3 respirator.",
+        "citations": [
+          {
+            "chunk_id": "C-36ea82f670ada4a9a0bf",
+            "quote": "The appropriate PPE is double gloves, fluid repellent disposable gown (or coveralls), full length plastic apron, head cover, fluid repellent footwear, full face shield or goggles, and fluid repellent FFP3 respirator."
+          }
+        ]
+      },
+      {
+        "text": "Safe waste management and decontamination are also required, with full details provided in the ACDP guidance.",
+        "citations": [
+          {
+            "chunk_id": "C-36ea82f670ada4a9a0bf",
+            "quote": "Safe waste management and decontamination are also required. Full details on PPE and all IPC procedures are provided in the [ACDP guidance]"
+          }
+        ]
+      },
+      {
+        "text": "During the period of assessment in secondary care, all suspected cases should be isolated in a side room immediately with dedicated en-suite or commode, and the number of staff contacts should be restricted.",
+        "citations": [
+          {
+            "chunk_id": "C-36ea82f670ada4a9a0bf",
+            "quote": "During the period of assessment in secondary care, all suspected cases should be isolated in a side room immediately with dedicated en-suite or commode. The number of staff contacts should be restricted."
+          }
+        ]
+      },
+      {
+        "text": "Healthcare providers should ensure staff have access to and are trained in the donning and doffing of appropriate PPE for managing a suspected case.",
+        "citations": [
+          {
+            "chunk_id": "C-36ea82f670ada4a9a0bf",
+            "quote": "Healthcare providers should ensure staff have access to and are trained in the donning and doffing of appropriate PPE for managing a suspected case."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The quote directly states the PPE components: double gloves, fluid repellent disposable gown (or coveralls), full length plastic apron, head cover, fluid repellent footwear, full face shield or goggles, and fluid repellent FFP3 respirator. This matches the claim exactly."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The quote states 'Safe waste management and decontamination are also required. Full details on PPE and all IPC procedures are provided in the ACDP guidance.' This directly supports the claim that safe waste management and decontamination are required and details are in ACDP guidance."
+      },
+      {
+        "claim_index": 2,
+        "verdict": "supported",
+        "explanation": "The quote states 'During the period of assessment in secondary care, all suspected cases should be isolated in a side room immediately with dedicated en-suite or commode. The number of staff contacts should be restricted.' This matches the claim exactly."
+      },
+      {
+        "claim_index": 3,
+        "verdict": "supported",
+        "explanation": "The quote states 'Healthcare providers should ensure staff have access to and are trained in the donning and doffing of appropriate PPE for managing a suspected case.' The claim mentions 'for managing a suspected case' and matches the quote essentially verbatim, though the claim adds 'for managing a suspected case' which is present in the quote. The claim is supported."
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by listing the recommended PPE from UKHSA guidance, as supported by the cited chunks. All claims are supported by the evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "UKHSA guidance states that the appropriate PPE for healthcare staff managing a suspected EVD case is: double gloves, fluid repellent disposable gown (or coveralls), full length plastic apron, head cover, fluid repellent footwear, full face shield or goggles, and fluid repellent FFP3 respirator. Safe waste management and decontamination are also required, with full details provided in the ACDP guidance. The guidance also notes that during assessment in secondary care all suspected cases should be isolated in a side room immediately with dedicated en-suite or commode and the number of staff contacts restricted, and that healthcare providers should ensure staff have access to and are trained in donning and doffing of appropriate PPE.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The appropriate PPE is double gloves, fluid repellent disposable gown (or coveralls), full length plastic apron, head cover, fluid repellent footwear, full face shield or goggles, and fluid repellent FFP3 respirator.",
+          "citations": [
+            {
+              "chunk_id": "C-36ea82f670ada4a9a0bf",
+              "quote": "The appropriate PPE is double gloves, fluid repellent disposable gown (or coveralls), full length plastic apron, head cover, fluid repellent footwear, full face shield or goggles, and fluid repellent FFP3 respirator."
+            }
+          ]
+        },
+        {
+          "text": "Safe waste management and decontamination are also required, with full details provided in the ACDP guidance.",
+          "citations": [
+            {
+              "chunk_id": "C-36ea82f670ada4a9a0bf",
+              "quote": "Safe waste management and decontamination are also required. Full details on PPE and all IPC procedures are provided in the [ACDP guidance]"
+            }
+          ]
+        },
+        {
+          "text": "During assessment in secondary care, all suspected cases should be isolated in a side room immediately with dedicated en-suite or commode and the number of staff contacts restricted.",
+          "citations": [
+            {
+              "chunk_id": "C-36ea82f670ada4a9a0bf",
+              "quote": "During the period of assessment in secondary care, all suspected cases should be isolated in a side room immediately with dedicated en-suite or commode. The number of staff contacts should be restricted."
+            }
+          ]
+        },
+        {
+          "text": "Healthcare providers should ensure staff have access to and are trained in the donning and doffing of appropriate PPE for managing a suspected case.",
+          "citations": [
+            {
+              "chunk_id": "C-36ea82f670ada4a9a0bf",
+              "quote": "Healthcare providers should ensure staff have access to and are trained in the donning and doffing of appropriate PPE for managing a suspected case."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "UKHSA guidance states that the appropriate PPE for healthcare staff managing a suspected EVD case is: double gloves, fluid repellent disposable gown (or coveralls), full length plastic apron, head cover, fluid repellent footwear, full face shield or goggles, and fluid repellent FFP3 respirator. Safe waste management and decontamination are also required, with full details provided in the ACDP guidance. The guidance also notes that during assessment in secondary care all suspected cases should be isolated in a side room immediately with dedicated en-suite or commode and the number of staff contacts restricted, and that healthcare providers should ensure staff have access to and are trained in donning and doffing of appropriate PPE.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The appropriate PPE is double gloves, fluid repellent disposable gown (or coveralls), full length plastic apron, head cover, fluid repellent footwear, full face shield or goggles, and fluid repellent FFP3 respirator.",
+          "citations": [
+            {
+              "chunk_id": "C-36ea82f670ada4a9a0bf",
+              "quote": "The appropriate PPE is double gloves, fluid repellent disposable gown (or coveralls), full length plastic apron, head cover, fluid repellent footwear, full face shield or goggles, and fluid repellent FFP3 respirator."
+            }
+          ]
+        },
+        {
+          "text": "Safe waste management and decontamination are also required, with full details provided in the ACDP guidance.",
+          "citations": [
+            {
+              "chunk_id": "C-36ea82f670ada4a9a0bf",
+              "quote": "Safe waste management and decontamination are also required. Full details on PPE and all IPC procedures are provided in the [ACDP guidance]"
+            }
+          ]
+        },
+        {
+          "text": "During the period of assessment in secondary care, all suspected cases should be isolated in a side room immediately with dedicated en-suite or commode, and the number of staff contacts should be restricted.",
+          "citations": [
+            {
+              "chunk_id": "C-36ea82f670ada4a9a0bf",
+              "quote": "During the period of assessment in secondary care, all suspected cases should be isolated in a side room immediately with dedicated en-suite or commode. The number of staff contacts should be restricted."
+            }
+          ]
+        },
+        {
+          "text": "Healthcare providers should ensure staff have access to and are trained in the donning and doffing of appropriate PPE for managing a suspected case.",
+          "citations": [
+            {
+              "chunk_id": "C-36ea82f670ada4a9a0bf",
+              "quote": "Healthcare providers should ensure staff have access to and are trained in the donning and doffing of appropriate PPE for managing a suspected case."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The appropriate PPE is double gloves, fluid repellent disposable gown (or coveralls), full length plastic apron, head cover, fluid repellent footwear, full face shield or goggles, and fluid repellent FFP3 respirator. Safe waste management and decontamination are also required, with full details provided in the ACDP guidance. During assessment in secondary care, all suspected cases should be isolated in a side room immediately with dedicated en-suite or commode and the number of staff contacts restricted. Healthcare providers should ensure staff have access to and are trained in the donning and doffing of appropriate PPE for managing a suspected case.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The appropriate PPE is double gloves, fluid repellent disposable gown (or coveralls), full length plastic apron, head cover, fluid repellent footwear, full face shield or goggles, and fluid repellent FFP3 respirator.",
+          "citations": [
+            {
+              "chunk_id": "C-36ea82f670ada4a9a0bf",
+              "quote": "The appropriate PPE is double gloves, fluid repellent disposable gown (or coveralls), full length plastic apron, head cover, fluid repellent footwear, full face shield or goggles, and fluid repellent FFP3 respirator."
+            }
+          ]
+        },
+        {
+          "text": "Safe waste management and decontamination are also required, with full details provided in the ACDP guidance.",
+          "citations": [
+            {
+              "chunk_id": "C-36ea82f670ada4a9a0bf",
+              "quote": "Safe waste management and decontamination are also required. Full details on PPE and all IPC procedures are provided in the [ACDP guidance]"
+            }
+          ]
+        },
+        {
+          "text": "During assessment in secondary care, all suspected cases should be isolated in a side room immediately with dedicated en-suite or commode and the number of staff contacts restricted.",
+          "citations": [
+            {
+              "chunk_id": "C-36ea82f670ada4a9a0bf",
+              "quote": "During the period of assessment in secondary care, all suspected cases should be isolated in a side room immediately with dedicated en-suite or commode. The number of staff contacts should be restricted."
+            }
+          ]
+        },
+        {
+          "text": "Healthcare providers should ensure staff have access to and are trained in the donning and doffing of appropriate PPE for managing a suspected case.",
+          "citations": [
+            {
+              "chunk_id": "C-36ea82f670ada4a9a0bf",
+              "quote": "Healthcare providers should ensure staff have access to and are trained in the donning and doffing of appropriate PPE for managing a suspected case."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

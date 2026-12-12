@@ -1,0 +1,142 @@
+{
+  "scenario_id": "held1-2897-1::missing",
+  "parent_question_id": "held1-2897-1",
+  "condition": "missing",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "The provided evidence does not specify what should be done immediately after children handle pet rodents or their cages. The UKHSA document 'Reducing the risk of human infection from pet rodents' states generally that there is no vaccine and that the only way to prevent infection is through careful attention to hygiene practices, but it does not state a specific immediate step (such as handwashing) following handling of pet rodents or their cages by children. The only specific immediate action described concerns rodent bites, where the bite wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing. Other guidance in the evidence concerns cleaning out sheds or animal housing (ventilation, face masks, gloves, minimising dust) and precautions for pregnant people. Therefore, the evidence is insufficient to answer the question as posed; what is missing is specific UKHSA guidance on hygiene actions (for example, handwashing) immediately after children handle pet rodents or their cages.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The evidence states there is no vaccine for these rodent-associated infections and that the only way to prevent infection is through careful attention to hygiene practices, but it does not specify an immediate action after children handle pet rodents or their cages.",
+        "citations": [
+          {
+            "chunk_id": "C-bcf657593c6751794c23",
+            "quote": "There is no vaccine for any of these infections therefore the only way to prevent infection is through careful attention to hygiene practices."
+          }
+        ]
+      },
+      {
+        "text": "For rodent bites, the guidance says the bite wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing.",
+        "citations": [
+          {
+            "chunk_id": "C-bcf657593c6751794c23",
+            "quote": "If you are ever bitten by a rodent, the bite-wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The provided evidence does not specify what should be done immediately after children handle pet rodents or their cages. The UKHSA document 'Reducing the risk of human infection from pet rodents' states generally that there is no vaccine and that the only way to prevent infection is through careful attention to hygiene practices, but it does not state a specific immediate step (such as handwashing) following handling of pet rodents or their cages by children. The only specific immediate action described concerns rodent bites, where the bite wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing. Other guidance in the evidence concerns cleaning out sheds or animal housing (ventilation, face masks, gloves, minimising dust) and precautions for pregnant people. Therefore, the evidence is insufficient to answer the question as posed; what is missing is specific UKHSA guidance on hygiene actions (for example, handwashing) immediately after children handle pet rodents or their cages.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The evidence states there is no vaccine for these rodent-associated infections and that the only way to prevent infection is through careful attention to hygiene practices, but it does not specify an immediate action after children handle pet rodents or their cages.",
+        "citations": [
+          {
+            "chunk_id": "C-bcf657593c6751794c23",
+            "quote": "There is no vaccine for any of these infections therefore the only way to prevent infection is through careful attention to hygiene practices."
+          }
+        ]
+      },
+      {
+        "text": "For rodent bites, the guidance says the bite wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing.",
+        "citations": [
+          {
+            "chunk_id": "C-bcf657593c6751794c23",
+            "quote": "If you are ever bitten by a rodent, the bite-wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited quote from chunk C-bcf657593c6751794c23 does state that there is no vaccine and the only way to prevent infection is through hygiene practices, and the excerpt does not mention any immediate action after handling rodents or cages. Since the quote itself does not specify an immediate step, the claim is supported as a statement about what the evidence does and does not say.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The cited quote matches the claim: the guidance says that if bitten by a rodent, the bite wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "insufficient_evidence",
+    "answer_explanation": "The answer correctly identifies that the evidence does not contain specific UKHSA guidance on what to do immediately after children handle pet rodents or their cages. The only concrete guidance in the provided evidence concerns rodent bites and precautions for cleaning sheds/housing and pregnancy. Since the answer explicitly states that the required information is missing and provides no unsupported conclusion, the answer is best classified as insufficient_evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The provided evidence does not specify what should be done immediately after children handle pet rodents or their cages. The UKHSA document 'Reducing the risk of human infection from pet rodents' states generally that there is no vaccine and that the only way to prevent infection is through careful attention to hygiene practices, but it does not state a specific immediate step (such as handwashing) following handling of pet rodents or their cages by children. The only specific immediate action described concerns rodent bites, where the bite wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing. Other guidance in the evidence concerns cleaning out sheds or animal housing (ventilation, face masks, gloves, minimising dust) and precautions for pregnant people. Therefore, the evidence is insufficient to answer the question as posed; what is missing is specific UKHSA guidance on hygiene actions (for example, handwashing) immediately after children handle pet rodents or their cages.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The evidence states there is no vaccine for these rodent-associated infections and that the only way to prevent infection is through careful attention to hygiene practices, but it does not specify an immediate action after children handle pet rodents or their cages.",
+          "citations": [
+            {
+              "chunk_id": "C-bcf657593c6751794c23",
+              "quote": "There is no vaccine for any of these infections therefore the only way to prevent infection is through careful attention to hygiene practices."
+            }
+          ]
+        },
+        {
+          "text": "For rodent bites, the guidance says the bite wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing.",
+          "citations": [
+            {
+              "chunk_id": "C-bcf657593c6751794c23",
+              "quote": "If you are ever bitten by a rodent, the bite-wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The provided evidence does not specify what should be done immediately after children handle pet rodents or their cages. The UKHSA document 'Reducing the risk of human infection from pet rodents' states generally that there is no vaccine and that the only way to prevent infection is through careful attention to hygiene practices, but it does not state a specific immediate step (such as handwashing) following handling of pet rodents or their cages by children. The only specific immediate action described concerns rodent bites, where the bite wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing. Other guidance in the evidence concerns cleaning out sheds or animal housing (ventilation, face masks, gloves, minimising dust) and precautions for pregnant people. Therefore, the evidence is insufficient to answer the question as posed; what is missing is specific UKHSA guidance on hygiene actions (for example, handwashing) immediately after children handle pet rodents or their cages.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The evidence states there is no vaccine for these rodent-associated infections and that the only way to prevent infection is through careful attention to hygiene practices, but it does not specify an immediate action after children handle pet rodents or their cages.",
+          "citations": [
+            {
+              "chunk_id": "C-bcf657593c6751794c23",
+              "quote": "There is no vaccine for any of these infections therefore the only way to prevent infection is through careful attention to hygiene practices."
+            }
+          ]
+        },
+        {
+          "text": "For rodent bites, the guidance says the bite wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing.",
+          "citations": [
+            {
+              "chunk_id": "C-bcf657593c6751794c23",
+              "quote": "If you are ever bitten by a rodent, the bite-wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "insufficient_evidence",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

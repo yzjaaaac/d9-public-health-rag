@@ -1,0 +1,45 @@
+{
+  "version": "formal-methods-v1",
+  "status": "methods_fixed_before_heldout_QA_screen",
+  "arms": [
+    "baseline",
+    "ordinary_review",
+    "span_verification"
+  ],
+  "shared_retriever": "BM25 top5 over original immutable 895-chunk corpus",
+  "shared_generation": "One deepseek-flash draft per question/scenario/replicate, shared across all arms.",
+  "ordinary_review": "One deepseek-v4-pro ordinary revision using the same draft and evidence.",
+  "span_verification": "One deepseek-v4-pro unchanged v2 audit plus gate_v3, using the same recovered-quote draft and evidence.",
+  "common_preprocessing": "Unique horizontal-space/inline-link source-span recovery applies to all arms.",
+  "sampler": {
+    "thinking": "disabled",
+    "max_output_tokens": 2048,
+    "temperature": "omitted as in development; official documented default 1",
+    "top_p": "omitted",
+    "provider_seed_parameter": "not present in checked API schema; do not invent seed values"
+  },
+  "replication": {
+    "replicates": 2,
+    "same_request_new_calls": true,
+    "cache_policy": "Only resume within the same replicate/stage label. Do not reuse a response across replicate IDs.",
+    "seed_claim": "Two fresh stochastic repetitions, not two controlled RNG seeds; disclose API limitation."
+  },
+  "budget_match": "The two second-pass arms have the same Pro model, one extra call and output-token cap. Actual tokens/cost/latency are measured, not assumed equal.",
+  "known_development_limitations": [
+    "Claim concatenation can change logical relationships.",
+    "Provenance caveats can induce over-refusal.",
+    "Every self-reported claim retained does not certify task completion."
+  ],
+  "scope_of_claims": "Evaluate this specific implementation; no claim that all verification methods behave similarly.",
+  "implementation_sha256": {
+    "pipeline.py": "7fb8429e9704960dbb07887de9105761630a9b7ae114476e3a1836aac8516ef5",
+    "quote_spacing.py": "9f63f87c715f37838e4e1c2a76d45664137e59ac3f7c375fe9b89a9595746ebe",
+    "quote_locator_v2.py": "17f09acbffce0e6d6f3c7cbccb6356968a3b0bf2d0bdb711d51fc0064e686b99",
+    "audit_v2.py": "3b5f030638a15bdc870910006d7131a89130d9a4b38cca544f12802c79eeea07",
+    "gate_v3.py": "065f469d7e8bc4cfe48e350cbc905c6804ab1d5b4e24221f3d458e9bb560a40f",
+    "run_calibration_v3.py": "71344238ae0c64e9d3bb7ad25b65154f2c749d1046e104bd92e92c1c084779af",
+    "run_devset_experiment_v1.py": "95869ccbc71756a33145871a1d9fada892b29d36cca0e72928e8eddd16a7af54",
+    "formal_methods_v1.py": "ae0a047d58d9d6ecb093b4af2823bd42d92863865f480f46f9e08ccb16818c75"
+  },
+  "corpus_sha256": "1d0354093558680cc5bcc438d65cccfe98073e5f0ba39916027874abf5deafbc"
+}

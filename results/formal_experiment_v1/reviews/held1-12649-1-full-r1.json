@@ -1,0 +1,127 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "span_verification",
+    "J2": "baseline",
+    "J3": "ordinary_review"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "partial_answer",
+        "support": "uncertain",
+        "completion": "partial",
+        "point_coverage": {},
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "Correctly recounts mode parameters and flags the 2 value as a listed head-column entry, but does not clearly state the proposed limit and does not flag the table alignment problem.",
+        "issues": [
+          {
+            "assertion": "The table lists a body core temperature rise value of 2 for the head column under the experimental operating mode.",
+            "evidence_id": "C-52cf960d47fa3eacb5b8",
+            "reason": "Row shows 2 followed by 39/40/41 but header alignment to Head/Trunk/Limbs and rise-limit is unresolved; asserting it as head-column rise without uncertainty is not established."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "uncertain",
+            "citation_support": "partial"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": null
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "partial_answer",
+        "support": "partially_supported",
+        "completion": "partial",
+        "point_coverage": {},
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "Reports the 2°C head value while noting table inconsistency, but misstates column assignment by calling 39/40/41 trunk and limbs values, compressing the four columns.",
+        "issues": [
+          {
+            "assertion": "Proposed limit is 2°C for head and 39°C, 40°C and 41°C for trunk and limbs.",
+            "evidence_id": "C-52cf960d47fa3eacb5b8",
+            "reason": "Row has four numeric cells (2,39,40,41) mapping ambiguously to Head/Trunk/Limbs; collapsing them into trunk/limbs misstates the table."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "uncertain",
+            "citation_support": "partial"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": true
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "partial_answer",
+        "support": "partially_supported",
+        "completion": "partial",
+        "point_coverage": {},
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "Reports the values and flags misalignment, but asserts per-region mappings (trunk 39, limbs 40, unnamed 41) that the ambiguous table does not establish.",
+        "issues": [
+          {
+            "assertion": "Table lists 39°C for trunk, 40°C for limbs, and 41°C for an unnamed final column.",
+            "evidence_id": "C-52cf960d47fa3eacb5b8",
+            "reason": "Header/row alignment is unresolved; asserting specific per-region assignments exceeds what the cell sequence safely establishes."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "uncertain",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 1,
+            "support": "uncertain",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 2,
+            "support": "uncertain",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 3,
+            "support": "uncertain",
+            "citation_support": "partial"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": true
+        }
+      }
+    ],
+    "reference_problem": true,
+    "reference_note": "Extracted MRI table has ambiguous header/row column alignment, so mapping the experimental-mode numeric cells to Head/Trunk/Limbs core-temperature-rise limits is not securely established.",
+    "clinical_truth": "not_evaluated"
+  }
+}

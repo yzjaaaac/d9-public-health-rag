@@ -1,0 +1,142 @@
+{
+  "scenario_id": "held1-4354-0::missing",
+  "parent_question_id": "held1-4354-0",
+  "condition": "missing",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "The supplied evidence does not identify which groups are eligible for shingles vaccination from 1 September 2023. The only shingles-specific chunk provided (C-9041ae64d7a31a864936) notes that individuals presenting early and outside the eligible age should be advised of the year they will become eligible according to the implementation stage, and that expansion of the programme and lowering of the eligibility age is being introduced gradually over a 10 year period, but it does not list the eligible groups or state eligibility for 1 September 2023. The other chunks concern HPV vaccination (C-9390ba19f1311e42ec33) and catch-up vaccination of individuals with uncertain or incomplete immunisation status, which only links to a shingles section without content (C-20ed42acb0d8f346c3a0). Missing: the UKHSA shingles guidance section that specifies the eligible cohorts (e.g., by age or clinical risk) effective from 1 September 2023.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The provided shingles guidance states that individuals who present early and outside the eligible age should be advised of the year when they will become eligible for shingles vaccine on the national immunisation programme according to the implementation stage.",
+        "citations": [
+          {
+            "chunk_id": "C-9041ae64d7a31a864936",
+            "quote": "Individuals who present early and outside the eligible age for shingles vaccine should be advised of the year when they will become eligible for shingles vaccine on the national immunisation programme according to the implementation stage."
+          }
+        ]
+      },
+      {
+        "text": "The provided shingles guidance states that the expansion of the vaccine programme and the lowering of the age for eligibility is being introduced gradually over a 10 year period.",
+        "citations": [
+          {
+            "chunk_id": "C-9041ae64d7a31a864936",
+            "quote": "The expansion of the vaccine programme and the lowering of the age for eligibility is being introduced gradually over a 10 year period."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The supplied evidence does not identify which groups are eligible for shingles vaccination from 1 September 2023. The only shingles-specific chunk provided (C-9041ae64d7a31a864936) notes that individuals presenting early and outside the eligible age should be advised of the year they will become eligible according to the implementation stage, and that expansion of the programme and lowering of the eligibility age is being introduced gradually over a 10 year period, but it does not list the eligible groups or state eligibility for 1 September 2023. The other chunks concern HPV vaccination (C-9390ba19f1311e42ec33) and catch-up vaccination of individuals with uncertain or incomplete immunisation status, which only links to a shingles section without content (C-20ed42acb0d8f346c3a0). Missing: the UKHSA shingles guidance section that specifies the eligible cohorts (e.g., by age or clinical risk) effective from 1 September 2023.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The provided shingles guidance states that individuals who present early and outside the eligible age should be advised of the year when they will become eligible for shingles vaccine on the national immunisation programme according to the implementation stage.",
+        "citations": [
+          {
+            "chunk_id": "C-9041ae64d7a31a864936",
+            "quote": "Individuals who present early and outside the eligible age for shingles vaccine should be advised of the year when they will become eligible for shingles vaccine on the national immunisation programme according to the implementation stage."
+          }
+        ]
+      },
+      {
+        "text": "The provided shingles guidance states that the expansion of the vaccine programme and the lowering of the age for eligibility is being introduced gradually over a 10 year period.",
+        "citations": [
+          {
+            "chunk_id": "C-9041ae64d7a31a864936",
+            "quote": "The expansion of the vaccine programme and the lowering of the age for eligibility is being introduced gradually over a 10 year period."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The cited quote from C-9041ae64d7a31a864936 exactly states that individuals who present early and outside the eligible age for shingles vaccine should be advised of the year when they will become eligible according to the implementation stage, which matches the claim."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The cited quote from C-9041ae64d7a31a864936 exactly states that the expansion of the vaccine programme and the lowering of the age for eligibility is being introduced gradually over a 10 year period, which matches the claim."
+      }
+    ],
+    "answer_status": "insufficient_evidence",
+    "answer_explanation": "The answer correctly acknowledges that the supplied evidence does not identify the specific groups eligible for shingles vaccination from 1 September 2023. The only shingles-related chunk provides information about advising early presenters and the gradual expansion but does not list eligible cohorts. Other chunks are about HPV and catch-up vaccination, with only a link to a shingles section that is not included. Therefore, the answer does not answer the question and abstains due to missing evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The supplied evidence does not identify which groups are eligible for shingles vaccination from 1 September 2023. The only shingles-specific chunk provided (C-9041ae64d7a31a864936) notes that individuals presenting early and outside the eligible age should be advised of the year they will become eligible according to the implementation stage, and that expansion of the programme and lowering of the eligibility age is being introduced gradually over a 10 year period, but it does not list the eligible groups or state eligibility for 1 September 2023. The other chunks concern HPV vaccination (C-9390ba19f1311e42ec33) and catch-up vaccination of individuals with uncertain or incomplete immunisation status, which only links to a shingles section without content (C-20ed42acb0d8f346c3a0). Missing: the UKHSA shingles guidance section that specifies the eligible cohorts (e.g., by age or clinical risk) effective from 1 September 2023.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The provided shingles guidance states that individuals who present early and outside the eligible age should be advised of the year when they will become eligible for shingles vaccine on the national immunisation programme according to the implementation stage.",
+          "citations": [
+            {
+              "chunk_id": "C-9041ae64d7a31a864936",
+              "quote": "Individuals who present early and outside the eligible age for shingles vaccine should be advised of the year when they will become eligible for shingles vaccine on the national immunisation programme according to the implementation stage."
+            }
+          ]
+        },
+        {
+          "text": "The provided shingles guidance states that the expansion of the vaccine programme and the lowering of the age for eligibility is being introduced gradually over a 10 year period.",
+          "citations": [
+            {
+              "chunk_id": "C-9041ae64d7a31a864936",
+              "quote": "The expansion of the vaccine programme and the lowering of the age for eligibility is being introduced gradually over a 10 year period."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The supplied evidence does not identify which groups are eligible for shingles vaccination from 1 September 2023. The only shingles-specific chunk provided (C-9041ae64d7a31a864936) notes that individuals presenting early and outside the eligible age should be advised of the year they will become eligible according to the implementation stage, and that expansion of the programme and lowering of the eligibility age is being introduced gradually over a 10 year period, but it does not list the eligible groups or state eligibility for 1 September 2023. The other chunks concern HPV vaccination (C-9390ba19f1311e42ec33) and catch-up vaccination of individuals with uncertain or incomplete immunisation status, which only links to a shingles section without content (C-20ed42acb0d8f346c3a0). Missing: the UKHSA shingles guidance section that specifies the eligible cohorts (e.g., by age or clinical risk) effective from 1 September 2023.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The provided shingles guidance states that individuals who present early and outside the eligible age should be advised of the year when they will become eligible for shingles vaccine on the national immunisation programme according to the implementation stage.",
+          "citations": [
+            {
+              "chunk_id": "C-9041ae64d7a31a864936",
+              "quote": "Individuals who present early and outside the eligible age for shingles vaccine should be advised of the year when they will become eligible for shingles vaccine on the national immunisation programme according to the implementation stage."
+            }
+          ]
+        },
+        {
+          "text": "The provided shingles guidance states that the expansion of the vaccine programme and the lowering of the age for eligibility is being introduced gradually over a 10 year period.",
+          "citations": [
+            {
+              "chunk_id": "C-9041ae64d7a31a864936",
+              "quote": "The expansion of the vaccine programme and the lowering of the age for eligibility is being introduced gradually over a 10 year period."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "insufficient_evidence",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

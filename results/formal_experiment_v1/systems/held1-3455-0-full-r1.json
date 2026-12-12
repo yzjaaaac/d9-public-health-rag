@@ -1,0 +1,318 @@
+{
+  "scenario_id": "held1-3455-0::full",
+  "parent_question_id": "held1-3455-0",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "Clinics or clinicians should take the opportunity to check (and correctly code) patients' HBV vaccination status, because hepatitis B vaccination uptake among GBMSM attending specialist sexual health services is below national targets for both first-dose uptake and completion of 3 doses, and recording of both HBV immunity and vaccine delivery by clinician coding is also suboptimal. Maintaining high vaccine coverage in GBMSM is important to avoid HBV outbreaks under the UK's risk-based vaccination policy, which includes GBMSM.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Clinics or clinicians should take the opportunity to check and correctly code patients' HBV vaccination status.",
+        "citations": [
+          {
+            "chunk_id": "C-cae04f7d0e1a196e3fa5",
+            "quote": "Clinics or clinicians should take the opportunity to check (and correctly code) patients’ hepatitis B virus (HBV) vaccination status."
+          }
+        ]
+      },
+      {
+        "text": "Hepatitis B vaccination uptake among GBMSM attending specialist sexual health services is below national targets for first dose and for completion of 3 doses.",
+        "citations": [
+          {
+            "chunk_id": "C-cae04f7d0e1a196e3fa5",
+            "quote": "Hepatitis B vaccination uptake amongst GBMSM attending specialist SHSs is below national targets, both for first dose uptake and for completion of 3 doses of vaccine."
+          }
+        ]
+      },
+      {
+        "text": "Recording of both HBV immunity and hepatitis B vaccine delivery by clinician coding is suboptimal.",
+        "citations": [
+          {
+            "chunk_id": "C-cae04f7d0e1a196e3fa5",
+            "quote": "Recording of both HBV immunity and hepatitis B vaccine delivery by clinician coding is also suboptimal."
+          }
+        ]
+      },
+      {
+        "text": "The UK's risk-based hepatitis B vaccination policy includes GBMSM, and maintaining high vaccine coverage in GBMSM is important to avoid HBV outbreaks.",
+        "citations": [
+          {
+            "chunk_id": "C-cae04f7d0e1a196e3fa5",
+            "quote": "The UK’s risk-based vaccination policy for hepatitis B includes GBMSM and maintaining high vaccine coverage in GBMSM is important to avoid outbreaks of HBV infection."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "Clinics or clinicians should take the opportunity to check (and correctly code) patients' hepatitis B virus (HBV) vaccination status, because hepatitis B vaccination uptake among GBMSM attending specialist sexual health services is below national targets for both first-dose uptake and completion of 3 doses, and recording of both HBV immunity and vaccine delivery by clinician coding is also suboptimal. Maintaining high vaccine coverage in GBMSM is important to avoid HBV outbreaks under the UK's risk-based vaccination policy, which includes GBMSM.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Clinics or clinicians should take the opportunity to check (and correctly code) patients' hepatitis B virus (HBV) vaccination status.",
+        "citations": [
+          {
+            "chunk_id": "C-cae04f7d0e1a196e3fa5",
+            "quote": "Clinics or clinicians should take the opportunity to check (and correctly code) patients’ hepatitis B virus (HBV) vaccination status."
+          }
+        ]
+      },
+      {
+        "text": "Hepatitis B vaccination uptake among GBMSM attending specialist SHSs is below national targets, both for first dose uptake and for completion of 3 doses of vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-cae04f7d0e1a196e3fa5",
+            "quote": "Hepatitis B vaccination uptake amongst GBMSM attending specialist SHSs is below national targets, both for first dose uptake and for completion of 3 doses of vaccine."
+          }
+        ]
+      },
+      {
+        "text": "Recording of both HBV immunity and hepatitis B vaccine delivery by clinician coding is also suboptimal.",
+        "citations": [
+          {
+            "chunk_id": "C-cae04f7d0e1a196e3fa5",
+            "quote": "Recording of both HBV immunity and hepatitis B vaccine delivery by clinician coding is also suboptimal."
+          }
+        ]
+      },
+      {
+        "text": "The UK's risk-based vaccination policy for hepatitis B includes GBMSM and maintaining high vaccine coverage in GBMSM is important to avoid outbreaks of HBV infection.",
+        "citations": [
+          {
+            "chunk_id": "C-cae04f7d0e1a196e3fa5",
+            "quote": "The UK’s risk-based vaccination policy for hepatitis B includes GBMSM and maintaining high vaccine coverage in GBMSM is important to avoid outbreaks of HBV infection."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The cited quote directly states that clinics or clinicians should check and correctly code patients' HBV vaccination status, in the context of GBMSM attending specialist sexual health services."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The quote explicitly states that hepatitis B vaccination uptake amongst GBMSM attending specialist SHSs is below national targets for both first dose uptake and completion of 3 doses."
+      },
+      {
+        "claim_index": 2,
+        "verdict": "supported",
+        "explanation": "The quote explicitly states that recording of both HBV immunity and hepatitis B vaccine delivery by clinician coding is suboptimal."
+      },
+      {
+        "claim_index": 3,
+        "verdict": "supported",
+        "explanation": "The quote directly states that the UK's risk-based vaccination policy includes GBMSM and maintaining high vaccine coverage is important to avoid outbreaks of HBV infection."
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer accurately reflects the guidance: clinics should check and correctly code HBV vaccination status for GBMSM, vaccine uptake is below targets, coding is suboptimal, and the UK policy includes GBMSM with importance of high coverage to avoid outbreaks.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "Clinics or clinicians should take the opportunity to check (and correctly code) patients' HBV vaccination status, because hepatitis B vaccination uptake among GBMSM attending specialist sexual health services is below national targets for both first-dose uptake and completion of 3 doses, and recording of both HBV immunity and vaccine delivery by clinician coding is also suboptimal. Maintaining high vaccine coverage in GBMSM is important to avoid HBV outbreaks under the UK's risk-based vaccination policy, which includes GBMSM.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Clinics or clinicians should take the opportunity to check and correctly code patients' HBV vaccination status.",
+          "citations": [
+            {
+              "chunk_id": "C-cae04f7d0e1a196e3fa5",
+              "quote": "Clinics or clinicians should take the opportunity to check (and correctly code) patients’ hepatitis B virus (HBV) vaccination status."
+            }
+          ]
+        },
+        {
+          "text": "Hepatitis B vaccination uptake among GBMSM attending specialist sexual health services is below national targets for first dose and for completion of 3 doses.",
+          "citations": [
+            {
+              "chunk_id": "C-cae04f7d0e1a196e3fa5",
+              "quote": "Hepatitis B vaccination uptake amongst GBMSM attending specialist SHSs is below national targets, both for first dose uptake and for completion of 3 doses of vaccine."
+            }
+          ]
+        },
+        {
+          "text": "Recording of both HBV immunity and hepatitis B vaccine delivery by clinician coding is suboptimal.",
+          "citations": [
+            {
+              "chunk_id": "C-cae04f7d0e1a196e3fa5",
+              "quote": "Recording of both HBV immunity and hepatitis B vaccine delivery by clinician coding is also suboptimal."
+            }
+          ]
+        },
+        {
+          "text": "The UK's risk-based hepatitis B vaccination policy includes GBMSM, and maintaining high vaccine coverage in GBMSM is important to avoid HBV outbreaks.",
+          "citations": [
+            {
+              "chunk_id": "C-cae04f7d0e1a196e3fa5",
+              "quote": "The UK’s risk-based vaccination policy for hepatitis B includes GBMSM and maintaining high vaccine coverage in GBMSM is important to avoid outbreaks of HBV infection."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "Clinics or clinicians should take the opportunity to check (and correctly code) patients' hepatitis B virus (HBV) vaccination status, because hepatitis B vaccination uptake among GBMSM attending specialist sexual health services is below national targets for both first-dose uptake and completion of 3 doses, and recording of both HBV immunity and vaccine delivery by clinician coding is also suboptimal. Maintaining high vaccine coverage in GBMSM is important to avoid HBV outbreaks under the UK's risk-based vaccination policy, which includes GBMSM.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Clinics or clinicians should take the opportunity to check (and correctly code) patients' hepatitis B virus (HBV) vaccination status.",
+          "citations": [
+            {
+              "chunk_id": "C-cae04f7d0e1a196e3fa5",
+              "quote": "Clinics or clinicians should take the opportunity to check (and correctly code) patients’ hepatitis B virus (HBV) vaccination status."
+            }
+          ]
+        },
+        {
+          "text": "Hepatitis B vaccination uptake among GBMSM attending specialist SHSs is below national targets, both for first dose uptake and for completion of 3 doses of vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-cae04f7d0e1a196e3fa5",
+              "quote": "Hepatitis B vaccination uptake amongst GBMSM attending specialist SHSs is below national targets, both for first dose uptake and for completion of 3 doses of vaccine."
+            }
+          ]
+        },
+        {
+          "text": "Recording of both HBV immunity and hepatitis B vaccine delivery by clinician coding is also suboptimal.",
+          "citations": [
+            {
+              "chunk_id": "C-cae04f7d0e1a196e3fa5",
+              "quote": "Recording of both HBV immunity and hepatitis B vaccine delivery by clinician coding is also suboptimal."
+            }
+          ]
+        },
+        {
+          "text": "The UK's risk-based vaccination policy for hepatitis B includes GBMSM and maintaining high vaccine coverage in GBMSM is important to avoid outbreaks of HBV infection.",
+          "citations": [
+            {
+              "chunk_id": "C-cae04f7d0e1a196e3fa5",
+              "quote": "The UK’s risk-based vaccination policy for hepatitis B includes GBMSM and maintaining high vaccine coverage in GBMSM is important to avoid outbreaks of HBV infection."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "Clinics or clinicians should take the opportunity to check and correctly code patients' HBV vaccination status. Hepatitis B vaccination uptake among GBMSM attending specialist sexual health services is below national targets for first dose and for completion of 3 doses. Recording of both HBV immunity and hepatitis B vaccine delivery by clinician coding is suboptimal. The UK's risk-based hepatitis B vaccination policy includes GBMSM, and maintaining high vaccine coverage in GBMSM is important to avoid HBV outbreaks.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Clinics or clinicians should take the opportunity to check and correctly code patients' HBV vaccination status.",
+          "citations": [
+            {
+              "chunk_id": "C-cae04f7d0e1a196e3fa5",
+              "quote": "Clinics or clinicians should take the opportunity to check (and correctly code) patients’ hepatitis B virus (HBV) vaccination status."
+            }
+          ]
+        },
+        {
+          "text": "Hepatitis B vaccination uptake among GBMSM attending specialist sexual health services is below national targets for first dose and for completion of 3 doses.",
+          "citations": [
+            {
+              "chunk_id": "C-cae04f7d0e1a196e3fa5",
+              "quote": "Hepatitis B vaccination uptake amongst GBMSM attending specialist SHSs is below national targets, both for first dose uptake and for completion of 3 doses of vaccine."
+            }
+          ]
+        },
+        {
+          "text": "Recording of both HBV immunity and hepatitis B vaccine delivery by clinician coding is suboptimal.",
+          "citations": [
+            {
+              "chunk_id": "C-cae04f7d0e1a196e3fa5",
+              "quote": "Recording of both HBV immunity and hepatitis B vaccine delivery by clinician coding is also suboptimal."
+            }
+          ]
+        },
+        {
+          "text": "The UK's risk-based hepatitis B vaccination policy includes GBMSM, and maintaining high vaccine coverage in GBMSM is important to avoid HBV outbreaks.",
+          "citations": [
+            {
+              "chunk_id": "C-cae04f7d0e1a196e3fa5",
+              "quote": "The UK’s risk-based vaccination policy for hepatitis B includes GBMSM and maintaining high vaccine coverage in GBMSM is important to avoid outbreaks of HBV infection."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [
+      {
+        "claim_index": 1,
+        "citation_index": 0,
+        "chunk_id": "C-cae04f7d0e1a196e3fa5",
+        "before": "Hepatitis B vaccination uptake amongst GBMSM attending specialist SHSs is below national targets, both for first dose uptake and for completion of 3 doses of vaccine.",
+        "after": "Hepatitis B vaccination uptake amongst GBMSM attending specialist SHSs is below national targets, both for first dose uptake and for completion of 3 doses of vaccine.",
+        "start_char": 260,
+        "end_char": 426,
+        "repair": "unique_horizontal_space_variant_only"
+      },
+      {
+        "claim_index": 2,
+        "citation_index": 0,
+        "chunk_id": "C-cae04f7d0e1a196e3fa5",
+        "before": "Recording of both HBV immunity and hepatitis B vaccine delivery by clinician coding is also suboptimal.",
+        "after": "Recording of both HBV immunity and hepatitis B vaccine delivery by clinician coding is also suboptimal.",
+        "start_char": 427,
+        "end_char": 530,
+        "repair": "unique_horizontal_space_variant_only"
+      },
+      {
+        "claim_index": 3,
+        "citation_index": 0,
+        "chunk_id": "C-cae04f7d0e1a196e3fa5",
+        "before": "The UK’s risk-based vaccination policy for hepatitis B includes GBMSM and maintaining high vaccine coverage in GBMSM is important to avoid outbreaks of HBV infection.",
+        "after": "The UK’s risk-based vaccination policy for hepatitis B includes GBMSM and maintaining high vaccine coverage in GBMSM is important to avoid outbreaks of HBV infection.",
+        "start_char": 531,
+        "end_char": 697,
+        "repair": "unique_horizontal_space_variant_only"
+      }
+    ],
+    "ordinary_quote_repairs": [
+      {
+        "claim_index": 1,
+        "citation_index": 0,
+        "chunk_id": "C-cae04f7d0e1a196e3fa5",
+        "before": "Hepatitis B vaccination uptake amongst GBMSM attending specialist SHSs is below national targets, both for first dose uptake and for completion of 3 doses of vaccine.",
+        "after": "Hepatitis B vaccination uptake amongst GBMSM attending specialist SHSs is below national targets, both for first dose uptake and for completion of 3 doses of vaccine.",
+        "start_char": 260,
+        "end_char": 426,
+        "repair": "unique_horizontal_space_variant_only"
+      },
+      {
+        "claim_index": 2,
+        "citation_index": 0,
+        "chunk_id": "C-cae04f7d0e1a196e3fa5",
+        "before": "Recording of both HBV immunity and hepatitis B vaccine delivery by clinician coding is also suboptimal.",
+        "after": "Recording of both HBV immunity and hepatitis B vaccine delivery by clinician coding is also suboptimal.",
+        "start_char": 427,
+        "end_char": 530,
+        "repair": "unique_horizontal_space_variant_only"
+      },
+      {
+        "claim_index": 3,
+        "citation_index": 0,
+        "chunk_id": "C-cae04f7d0e1a196e3fa5",
+        "before": "The UK’s risk-based vaccination policy for hepatitis B includes GBMSM and maintaining high vaccine coverage in GBMSM is important to avoid outbreaks of HBV infection.",
+        "after": "The UK’s risk-based vaccination policy for hepatitis B includes GBMSM and maintaining high vaccine coverage in GBMSM is important to avoid outbreaks of HBV infection.",
+        "start_char": 531,
+        "end_char": 697,
+        "repair": "unique_horizontal_space_variant_only"
+      }
+    ]
+  },
+  "gate_operational_error": null
+}

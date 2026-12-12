@@ -1,0 +1,126 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "span_verification",
+    "J2": "ordinary_review",
+    "J3": "baseline"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-4585-1-p1": "covered",
+          "held1-4585-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Main answer states the upper>lower and proximal>distal case-report pattern and the resulting suitability for nerve transfer, with full supporting quotes; the timing detail is accurate extra context.",
+        "issues": [
+          {
+            "assertion": "Timing/3-6 month USA protocol detail added as consideration for surgery",
+            "evidence_id": "C-d425aaca97e97ff09c28",
+            "reason": "Supported by source but not part of the suitability description; constraints say timing is not suitability content, so it is optional context, not an error."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-4585-1-p1": "covered",
+          "held1-4585-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "States the upper>lower and proximal>distal pattern and resulting nerve transfer suitability; extra timing detail is accurate optional context.",
+        "issues": [
+          {
+            "assertion": "Adds 3-6 month consideration for surgery",
+            "evidence_id": "C-d425aaca97e97ff09c28",
+            "reason": "Source-supported but optional; not part of the suitability characterization."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-4585-1-p1": "covered",
+          "held1-4585-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "States the case-report predominance pattern and resulting suitability for nerve transfer, with accurate optional timing context.",
+        "issues": [
+          {
+            "assertion": "Adds 3-6 month non-renervation consideration for surgery",
+            "evidence_id": "C-d425aaca97e97ff09c28",
+            "reason": "Source-supported but optional; timing is not suitability content per constraints."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "Reference candidate accurately reflects the case-report characterization; constraints note suitability is descriptive, not a formal selection criterion.",
+    "clinical_truth": "not_evaluated"
+  }
+}

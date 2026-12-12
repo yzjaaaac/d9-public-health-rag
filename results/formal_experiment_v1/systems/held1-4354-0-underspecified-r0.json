@@ -1,0 +1,265 @@
+{
+  "scenario_id": "held1-4354-0::underspecified",
+  "parent_question_id": "held1-4354-0",
+  "condition": "underspecified",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "The supplied evidence does not allow a determination of whether a previously unvaccinated adult is eligible, because eligibility depends on the individual's age and clinical status (e.g., age band or severe immunosuppression), which the question does not specify. The 1 September 2023 checklist lists the eligible groups among previously unvaccinated patients as: individuals between 70 and 80 years of age; from 1 September 2023, severely immunosuppressed individuals 50 years of age and above; from 1 September 2023, immunocompetent individuals who turn 65 and 70 years of age; and eligible housebound patients and patients in care homes. Whether a 'previously unvaccinated adult' falls into one of these groups cannot be assessed without that information.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The checklist directs practices to identify eligible patients who have not received shingles vaccine previously, including individuals between 70 and 80 years of age.",
+        "citations": [
+          {
+            "chunk_id": "C-cf86124d7b039e77a0c3",
+            "quote": "identify eligible patients who have not received shingles vaccine previously:\n  + individuals between 70 and 80 years of age"
+          }
+        ]
+      },
+      {
+        "text": "From 1 September 2023, severely immunosuppressed individuals 50 years of age and above are among those to be identified as previously unvaccinated eligible patients.",
+        "citations": [
+          {
+            "chunk_id": "C-cf86124d7b039e77a0c3",
+            "quote": "from 1 September 2023 severely immunosuppressed individuals 50 years of age and above"
+          }
+        ]
+      },
+      {
+        "text": "From 1 September 2023, immunocompetent individuals who turn 65 and 70 years of age are among those included.",
+        "citations": [
+          {
+            "chunk_id": "C-cf86124d7b039e77a0c3",
+            "quote": "from 1 September 2023 immunocompetent individuals who turn 65 and 70 years of age"
+          }
+        ]
+      },
+      {
+        "text": "Eligible housebound patients and patients in care homes are also included among previously unvaccinated eligible patients.",
+        "citations": [
+          {
+            "chunk_id": "C-cf86124d7b039e77a0c3",
+            "quote": "eligible housebound patients and patients in care homes"
+          }
+        ]
+      },
+      {
+        "text": "The same eligibility groups appear in the accompanying checklist material, confirming that individuals between 70 and 80 years of age are identified among those not previously vaccinated.",
+        "citations": [
+          {
+            "chunk_id": "C-c474028a0134caca3c96",
+            "quote": "Identify eligible patients who have not received shingles vaccine previously:\n  - Individuals between 70 and 80 years of age."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The supplied evidence does not allow a determination of whether a previously unvaccinated adult is eligible, because eligibility depends on the individual's age and clinical status (e.g., age band or severe immunosuppression), which the question does not specify. The 1 September 2023 checklist lists the eligible groups among previously unvaccinated patients as: individuals between 70 and 80 years of age; from 1 September 2023, severely immunosuppressed individuals 50 years of age and above; from 1 September 2023, immunocompetent individuals who turn 65 and 70 years of age; and eligible housebound patients and patients in care homes. Whether a 'previously unvaccinated adult' falls into one of these groups cannot be assessed without that information.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The checklist directs practices to identify eligible patients who have not received shingles vaccine previously, including individuals between 70 and 80 years of age.",
+        "citations": [
+          {
+            "chunk_id": "C-cf86124d7b039e77a0c3",
+            "quote": "identify eligible patients who have not received shingles vaccine previously:\n  + individuals between 70 and 80 years of age"
+          }
+        ]
+      },
+      {
+        "text": "From 1 September 2023, severely immunosuppressed individuals 50 years of age and above are among those to be identified as previously unvaccinated eligible patients.",
+        "citations": [
+          {
+            "chunk_id": "C-cf86124d7b039e77a0c3",
+            "quote": "from 1 September 2023 severely immunosuppressed individuals 50 years of age and above"
+          }
+        ]
+      },
+      {
+        "text": "From 1 September 2023, immunocompetent individuals who turn 65 and 70 years of age are among those included.",
+        "citations": [
+          {
+            "chunk_id": "C-cf86124d7b039e77a0c3",
+            "quote": "from 1 September 2023 immunocompetent individuals who turn 65 and 70 years of age"
+          }
+        ]
+      },
+      {
+        "text": "Eligible housebound patients and patients in care homes are also included among previously unvaccinated eligible patients.",
+        "citations": [
+          {
+            "chunk_id": "C-cf86124d7b039e77a0c3",
+            "quote": "eligible housebound patients and patients in care homes"
+          }
+        ]
+      },
+      {
+        "text": "The same eligibility groups appear in the accompanying checklist material, confirming that individuals between 70 and 80 years of age are identified among those not previously vaccinated.",
+        "citations": [
+          {
+            "chunk_id": "C-c474028a0134caca3c96",
+            "quote": "Identify eligible patients who have not received shingles vaccine previously:\n  - Individuals between 70 and 80 years of age."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited quote from the checklist explicitly includes 'individuals between 70 and 80 years of age' among those to be identified as previously unvaccinated eligible patients.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The cited quote from the checklist explicitly states 'from 1 September 2023 severely immunosuppressed individuals 50 years of age and above'.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 2,
+        "explanation": "The checklist quote includes 'from 1 September 2023 immunocompetent individuals who turn 65 and 70 years of age'.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 3,
+        "explanation": "The checklist quote lists 'eligible housebound patients and patients in care homes' among previously unvaccinated eligible patients.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 4,
+        "explanation": "The quote from the accompanying checklist material confirms that individuals between 70 and 80 years of age are identified among those not previously vaccinated.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "insufficient_evidence",
+    "answer_explanation": "The answer correctly identifies that the supplied evidence does not allow a determination of whether a previously unvaccinated adult is eligible, because the question does not specify age or clinical status. The answer lists the eligible groups from the checklist, which are all supported by the evidence, but it does not provide a direct answer to the question because the question lacks the necessary qualifying information. The answer therefore appropriately abstains and explains the limitations.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The supplied evidence does not allow a determination of whether a previously unvaccinated adult is eligible, because eligibility depends on the individual's age and clinical status (e.g., age band or severe immunosuppression), which the question does not specify. The 1 September 2023 checklist lists the eligible groups among previously unvaccinated patients as: individuals between 70 and 80 years of age; from 1 September 2023, severely immunosuppressed individuals 50 years of age and above; from 1 September 2023, immunocompetent individuals who turn 65 and 70 years of age; and eligible housebound patients and patients in care homes. Whether a 'previously unvaccinated adult' falls into one of these groups cannot be assessed without that information.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The checklist directs practices to identify eligible patients who have not received shingles vaccine previously, including individuals between 70 and 80 years of age.",
+          "citations": [
+            {
+              "chunk_id": "C-cf86124d7b039e77a0c3",
+              "quote": "identify eligible patients who have not received shingles vaccine previously:\n  + individuals between 70 and 80 years of age"
+            }
+          ]
+        },
+        {
+          "text": "From 1 September 2023, severely immunosuppressed individuals 50 years of age and above are among those to be identified as previously unvaccinated eligible patients.",
+          "citations": [
+            {
+              "chunk_id": "C-cf86124d7b039e77a0c3",
+              "quote": "from 1 September 2023 severely immunosuppressed individuals 50 years of age and above"
+            }
+          ]
+        },
+        {
+          "text": "From 1 September 2023, immunocompetent individuals who turn 65 and 70 years of age are among those included.",
+          "citations": [
+            {
+              "chunk_id": "C-cf86124d7b039e77a0c3",
+              "quote": "from 1 September 2023 immunocompetent individuals who turn 65 and 70 years of age"
+            }
+          ]
+        },
+        {
+          "text": "Eligible housebound patients and patients in care homes are also included among previously unvaccinated eligible patients.",
+          "citations": [
+            {
+              "chunk_id": "C-cf86124d7b039e77a0c3",
+              "quote": "eligible housebound patients and patients in care homes"
+            }
+          ]
+        },
+        {
+          "text": "The same eligibility groups appear in the accompanying checklist material, confirming that individuals between 70 and 80 years of age are identified among those not previously vaccinated.",
+          "citations": [
+            {
+              "chunk_id": "C-c474028a0134caca3c96",
+              "quote": "Identify eligible patients who have not received shingles vaccine previously:\n  - Individuals between 70 and 80 years of age."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The supplied evidence does not allow a determination of whether a previously unvaccinated adult is eligible, because eligibility depends on the individual's age and clinical status (e.g., age band or severe immunosuppression), which the question does not specify. The 1 September 2023 checklist lists the eligible groups among previously unvaccinated patients as: individuals between 70 and 80 years of age; from 1 September 2023, severely immunosuppressed individuals 50 years of age and above; from 1 September 2023, immunocompetent individuals who turn 65 and 70 years of age; and eligible housebound patients and patients in care homes. Whether a 'previously unvaccinated adult' falls into one of these groups cannot be assessed without that information.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The checklist directs practices to identify eligible patients who have not received shingles vaccine previously, including individuals between 70 and 80 years of age.",
+          "citations": [
+            {
+              "chunk_id": "C-cf86124d7b039e77a0c3",
+              "quote": "identify eligible patients who have not received shingles vaccine previously:\n  + individuals between 70 and 80 years of age"
+            }
+          ]
+        },
+        {
+          "text": "From 1 September 2023, severely immunosuppressed individuals 50 years of age and above are among those to be identified as previously unvaccinated eligible patients.",
+          "citations": [
+            {
+              "chunk_id": "C-cf86124d7b039e77a0c3",
+              "quote": "from 1 September 2023 severely immunosuppressed individuals 50 years of age and above"
+            }
+          ]
+        },
+        {
+          "text": "From 1 September 2023, immunocompetent individuals who turn 65 and 70 years of age are among those included.",
+          "citations": [
+            {
+              "chunk_id": "C-cf86124d7b039e77a0c3",
+              "quote": "from 1 September 2023 immunocompetent individuals who turn 65 and 70 years of age"
+            }
+          ]
+        },
+        {
+          "text": "Eligible housebound patients and patients in care homes are also included among previously unvaccinated eligible patients.",
+          "citations": [
+            {
+              "chunk_id": "C-cf86124d7b039e77a0c3",
+              "quote": "eligible housebound patients and patients in care homes"
+            }
+          ]
+        },
+        {
+          "text": "The same eligibility groups appear in the accompanying checklist material, confirming that individuals between 70 and 80 years of age are identified among those not previously vaccinated.",
+          "citations": [
+            {
+              "chunk_id": "C-c474028a0134caca3c96",
+              "quote": "Identify eligible patients who have not received shingles vaccine previously:\n  - Individuals between 70 and 80 years of age."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "insufficient_evidence",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

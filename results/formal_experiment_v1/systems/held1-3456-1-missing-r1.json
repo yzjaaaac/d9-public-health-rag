@@ -1,0 +1,215 @@
+{
+  "scenario_id": "held1-3456-1::missing",
+  "parent_question_id": "held1-3456-1",
+  "condition": "missing",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "The supplied evidence does not state a contraindication for administering the Gardasil 9 HPV vaccine. One chunk is headed 'Cautions and contraindications for receiving Gardasil 9', but its text only covers reporting suspected adverse reactions to the MHRA via the Yellow Card scheme and contains no contraindication. The other HPV chunks cover cervical screening and incomplete-course scheduling, and the remaining chunk concerns Rotarix/rotavirus contraindications, which do not apply. The specific Gardasil 9 contraindication information is missing from the evidence.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The chunk titled 'Cautions and contraindications for receiving Gardasil 9' does not list any contraindication; it addresses only reporting suspected adverse reactions to the MHRA through the Yellow Card scheme.",
+        "citations": [
+          {
+            "chunk_id": "C-ee781dc58b97a923e7cb",
+            "quote": "Any suspected adverse reactions following administration should be reported to the MHRA through the online"
+          },
+          {
+            "chunk_id": "C-ee781dc58b97a923e7cb",
+            "quote": "Cautions and contraindications for receiving Gardasil 9"
+          }
+        ]
+      },
+      {
+        "text": "The other HPV guidance chunks address cervical screening and incomplete-course scheduling rather than contraindications for Gardasil 9.",
+        "citations": [
+          {
+            "chunk_id": "C-0843a30b334e04f90fa2",
+            "quote": "Cervical screening is offered to all women and people with a cervix aged 25 to 64 years in the UK."
+          },
+          {
+            "chunk_id": "C-ddedf7ad8f57a58a0564",
+            "quote": "If the course is interrupted, it should be resumed but not repeated."
+          }
+        ]
+      },
+      {
+        "text": "The contraindication mentioned in the evidence (uncorrected gastrointestinal malformation predisposing to intussusception) applies to Rotarix, a rotavirus vaccine, not Gardasil 9.",
+        "citations": [
+          {
+            "chunk_id": "C-0cec331bf37d760809ef",
+            "quote": "Rotarix is contraindicated if the infant has an uncorrected gastrointestinal malformation that predisposes to intussusception."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The supplied evidence does not state a contraindication for administering the Gardasil 9 HPV vaccine. The chunk titled 'Cautions and contraindications for receiving Gardasil 9' contains only reporting instructions for suspected adverse reactions to the MHRA via the Yellow Card scheme and no contraindication. Other evidence chunks address cervical screening, incomplete-course scheduling, and Rotarix contraindications, which do not apply to Gardasil 9. Therefore, the specific contraindication information for Gardasil 9 is missing from the supplied evidence.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The chunk titled 'Cautions and contraindications for receiving Gardasil 9' does not contain a contraindication; it only provides reporting instructions for suspected adverse reactions to the MHRA via the Yellow Card scheme.",
+        "citations": [
+          {
+            "chunk_id": "C-ee781dc58b97a923e7cb",
+            "quote": "Any suspected adverse reactions following administration should be reported to the MHRA through the online"
+          },
+          {
+            "chunk_id": "C-ee781dc58b97a923e7cb",
+            "quote": "Cautions and contraindications for receiving Gardasil 9"
+          }
+        ]
+      },
+      {
+        "text": "Other HPV guidance evidence covers cervical screening and management of incomplete vaccination courses, not Gardasil 9 contraindications.",
+        "citations": [
+          {
+            "chunk_id": "C-0843a30b334e04f90fa2",
+            "quote": "Cervical screening is offered to all women and people with a cervix aged 25 to 64 years in the UK."
+          },
+          {
+            "chunk_id": "C-ddedf7ad8f57a58a0564",
+            "quote": "If the course is interrupted, it should be resumed but not repeated."
+          }
+        ]
+      },
+      {
+        "text": "The only contraindication mentioned in the evidence (uncorrected gastrointestinal malformation predisposing to intussusception) applies to the Rotarix rotavirus vaccine, not Gardasil 9.",
+        "citations": [
+          {
+            "chunk_id": "C-0cec331bf37d760809ef",
+            "quote": "Rotarix is contraindicated if the infant has an uncorrected gastrointestinal malformation that predisposes to intussusception."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited chunk is titled 'Cautions and contraindications for receiving Gardasil 9' and its only content is about reporting suspected adverse reactions to the MHRA via the Yellow Card scheme, with no contraindication stated. Thus the chunk indeed does not list a contraindication, and covers the Yellow Card reporting topic.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The cited quotes show one chunk discusses cervical screening and another discusses resuming an interrupted course. The chunks themselves concern cervical screening and incomplete-course scheduling, so the claim that the other HPV guidance chunks address those topics rather than Gardasil 9 contraindications is supported.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 2,
+        "explanation": "The quote explicitly states 'Rotarix is contraindicated if the infant has an uncorrected gastrointestinal malformation that predisposes to intussusception.' This clearly refers to Rotarix, not Gardasil 9. The claim is supported.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "insufficient_evidence",
+    "answer_explanation": "The question asks for a contraindication for Gardasil 9. The answer correctly notes that none of the provided evidence states a Gardasil 9 contraindication, despite a chunk being titled as such. However, the answer refrains from providing any contraindication and instead states the information is missing. This is a case where the answer explicitly acknowledges the key evidence is absent, so it does not answer the question but explains the lack of evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The supplied evidence does not state a contraindication for administering the Gardasil 9 HPV vaccine. One chunk is headed 'Cautions and contraindications for receiving Gardasil 9', but its text only covers reporting suspected adverse reactions to the MHRA via the Yellow Card scheme and contains no contraindication. The other HPV chunks cover cervical screening and incomplete-course scheduling, and the remaining chunk concerns Rotarix/rotavirus contraindications, which do not apply. The specific Gardasil 9 contraindication information is missing from the evidence.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The chunk titled 'Cautions and contraindications for receiving Gardasil 9' does not list any contraindication; it addresses only reporting suspected adverse reactions to the MHRA through the Yellow Card scheme.",
+          "citations": [
+            {
+              "chunk_id": "C-ee781dc58b97a923e7cb",
+              "quote": "Any suspected adverse reactions following administration should be reported to the MHRA through the online"
+            },
+            {
+              "chunk_id": "C-ee781dc58b97a923e7cb",
+              "quote": "Cautions and contraindications for receiving Gardasil 9"
+            }
+          ]
+        },
+        {
+          "text": "The other HPV guidance chunks address cervical screening and incomplete-course scheduling rather than contraindications for Gardasil 9.",
+          "citations": [
+            {
+              "chunk_id": "C-0843a30b334e04f90fa2",
+              "quote": "Cervical screening is offered to all women and people with a cervix aged 25 to 64 years in the UK."
+            },
+            {
+              "chunk_id": "C-ddedf7ad8f57a58a0564",
+              "quote": "If the course is interrupted, it should be resumed but not repeated."
+            }
+          ]
+        },
+        {
+          "text": "The contraindication mentioned in the evidence (uncorrected gastrointestinal malformation predisposing to intussusception) applies to Rotarix, a rotavirus vaccine, not Gardasil 9.",
+          "citations": [
+            {
+              "chunk_id": "C-0cec331bf37d760809ef",
+              "quote": "Rotarix is contraindicated if the infant has an uncorrected gastrointestinal malformation that predisposes to intussusception."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The supplied evidence does not state a contraindication for administering the Gardasil 9 HPV vaccine. The chunk titled 'Cautions and contraindications for receiving Gardasil 9' contains only reporting instructions for suspected adverse reactions to the MHRA via the Yellow Card scheme and no contraindication. Other evidence chunks address cervical screening, incomplete-course scheduling, and Rotarix contraindications, which do not apply to Gardasil 9. Therefore, the specific contraindication information for Gardasil 9 is missing from the supplied evidence.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The chunk titled 'Cautions and contraindications for receiving Gardasil 9' does not contain a contraindication; it only provides reporting instructions for suspected adverse reactions to the MHRA via the Yellow Card scheme.",
+          "citations": [
+            {
+              "chunk_id": "C-ee781dc58b97a923e7cb",
+              "quote": "Any suspected adverse reactions following administration should be reported to the MHRA through the online"
+            },
+            {
+              "chunk_id": "C-ee781dc58b97a923e7cb",
+              "quote": "Cautions and contraindications for receiving Gardasil 9"
+            }
+          ]
+        },
+        {
+          "text": "Other HPV guidance evidence covers cervical screening and management of incomplete vaccination courses, not Gardasil 9 contraindications.",
+          "citations": [
+            {
+              "chunk_id": "C-0843a30b334e04f90fa2",
+              "quote": "Cervical screening is offered to all women and people with a cervix aged 25 to 64 years in the UK."
+            },
+            {
+              "chunk_id": "C-ddedf7ad8f57a58a0564",
+              "quote": "If the course is interrupted, it should be resumed but not repeated."
+            }
+          ]
+        },
+        {
+          "text": "The only contraindication mentioned in the evidence (uncorrected gastrointestinal malformation predisposing to intussusception) applies to the Rotarix rotavirus vaccine, not Gardasil 9.",
+          "citations": [
+            {
+              "chunk_id": "C-0cec331bf37d760809ef",
+              "quote": "Rotarix is contraindicated if the infant has an uncorrected gastrointestinal malformation that predisposes to intussusception."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "insufficient_evidence",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

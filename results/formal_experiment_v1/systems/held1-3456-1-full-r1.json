@@ -1,0 +1,111 @@
+{
+  "scenario_id": "held1-3456-1::full",
+  "parent_question_id": "held1-3456-1",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "Per the UKHSA guidance, Gardasil 9 should not be administered to individuals who have had confirmed anaphylaxis to a previous dose of the vaccine, or confirmed anaphylaxis to any constituent or excipient of the vaccine.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Gardasil 9 should not be administered to those who have had confirmed anaphylaxis to a previous dose of the vaccine, or confirmed anaphylaxis to any constituent or excipient of the vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-9b8ac380da60760fbeb9",
+            "quote": "Gardasil 9 should not be administered to those who have had:\n\n* confirmed anaphylaxis to a previous dose of the vaccine, or\n* confirmed anaphylaxis to any constituent or excipient of the vaccine"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "Per the UKHSA guidance, Gardasil 9 should not be administered to individuals who have had confirmed anaphylaxis to a previous dose of the vaccine, or confirmed anaphylaxis to any constituent or excipient of the vaccine.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Gardasil 9 should not be administered to those who have had confirmed anaphylaxis to a previous dose of the vaccine, or confirmed anaphylaxis to any constituent or excipient of the vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-9b8ac380da60760fbeb9",
+            "quote": "Gardasil 9 should not be administered to those who have had:\n\n* confirmed anaphylaxis to a previous dose of the vaccine, or\n* confirmed anaphylaxis to any constituent or excipient of the vaccine"
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited passage from UKHSA guidance explicitly states, 'Gardasil 9 should not be administered to those who have had: confirmed anaphylaxis to a previous dose of the vaccine, or confirmed anaphylaxis to any constituent or excipient of the vaccine.' This matches the claim exactly, covering the conditions for a contraindication.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by providing two valid contraindications from UKHSA guidance, both of which are supported by the supplied evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "Per the UKHSA guidance, Gardasil 9 should not be administered to individuals who have had confirmed anaphylaxis to a previous dose of the vaccine, or confirmed anaphylaxis to any constituent or excipient of the vaccine.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Gardasil 9 should not be administered to those who have had confirmed anaphylaxis to a previous dose of the vaccine, or confirmed anaphylaxis to any constituent or excipient of the vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-9b8ac380da60760fbeb9",
+              "quote": "Gardasil 9 should not be administered to those who have had:\n\n* confirmed anaphylaxis to a previous dose of the vaccine, or\n* confirmed anaphylaxis to any constituent or excipient of the vaccine"
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "Per the UKHSA guidance, Gardasil 9 should not be administered to individuals who have had confirmed anaphylaxis to a previous dose of the vaccine, or confirmed anaphylaxis to any constituent or excipient of the vaccine.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Gardasil 9 should not be administered to those who have had confirmed anaphylaxis to a previous dose of the vaccine, or confirmed anaphylaxis to any constituent or excipient of the vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-9b8ac380da60760fbeb9",
+              "quote": "Gardasil 9 should not be administered to those who have had:\n\n* confirmed anaphylaxis to a previous dose of the vaccine, or\n* confirmed anaphylaxis to any constituent or excipient of the vaccine"
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "Gardasil 9 should not be administered to those who have had confirmed anaphylaxis to a previous dose of the vaccine, or confirmed anaphylaxis to any constituent or excipient of the vaccine.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Gardasil 9 should not be administered to those who have had confirmed anaphylaxis to a previous dose of the vaccine, or confirmed anaphylaxis to any constituent or excipient of the vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-9b8ac380da60760fbeb9",
+              "quote": "Gardasil 9 should not be administered to those who have had:\n\n* confirmed anaphylaxis to a previous dose of the vaccine, or\n* confirmed anaphylaxis to any constituent or excipient of the vaccine"
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

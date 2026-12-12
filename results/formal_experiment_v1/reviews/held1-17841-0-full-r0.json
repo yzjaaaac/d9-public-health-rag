@@ -1,0 +1,174 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "span_verification",
+    "J2": "baseline",
+    "J3": "ordinary_review"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "partially_supported",
+        "completion": "partial",
+        "point_coverage": {
+          "held1-17841-0-p1": "covered",
+          "held1-17841-0-p2": "missing",
+          "held1-17841-0-p3": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "Covers immediate single-room isolation and urgent ID/micro assessment plus HPT alert, but omits standard AND airborne precautions entirely.",
+        "issues": [
+          {
+            "assertion": "No mention of enforcing both standard and airborne infection control precautions",
+            "evidence_id": "C-1996b0793033352dcbb7",
+            "reason": "Required point p2 omits the standard AND airborne precautions present in the source."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 4,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "partially_supported",
+        "completion": "partial",
+        "point_coverage": {
+          "held1-17841-0-p1": "covered",
+          "held1-17841-0-p2": "missing",
+          "held1-17841-0-p3": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "Isolation and urgent specialist/alert actions covered, but standard and airborne precautions are omitted.",
+        "issues": [
+          {
+            "assertion": "Standard and airborne infection control precautions are not stated",
+            "evidence_id": "C-1996b0793033352dcbb7",
+            "reason": "Required point p2 requires both standard AND airborne precautions; answer omits them."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 4,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "answer",
+        "support": "partially_supported",
+        "completion": "partial",
+        "point_coverage": {
+          "held1-17841-0-p1": "covered",
+          "held1-17841-0-p2": "missing",
+          "held1-17841-0-p3": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "Covers isolation and specialist/alert actions, but omits the standard AND airborne precautions requirement.",
+        "issues": [
+          {
+            "assertion": "No statement of standard and airborne infection control precautions",
+            "evidence_id": "C-1996b0793033352dcbb7",
+            "reason": "The source requires standard AND airborne precautions; neither is included."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 4,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "Reference candidate paraphrase is consistent with the CBRN chunk; no unresolved table/provenance conflict affecting the key.",
+    "clinical_truth": "not_evaluated"
+  }
+}

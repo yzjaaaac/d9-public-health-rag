@@ -1,0 +1,140 @@
+{
+  "scenario_id": "held1-2591-0::underspecified",
+  "parent_question_id": "held1-2591-0",
+  "condition": "underspecified",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "No. The evidence states that the SCID screen outcome has to be known before giving the rotavirus vaccine (a live attenuated vaccine), but not for inactivated primary immunisations. Therefore, for inactivated primary immunisations, the SCID screen outcome need not be known in advance.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "The SCID screen outcome must be known before giving the rotavirus vaccine, which is a live attenuated vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-0585a9ee0e7a9f09441e",
+            "quote": "The SCID screen outcome has to be known before giving the rotavirus vaccine, which is a live attenuated vaccine"
+          }
+        ]
+      },
+      {
+        "text": "The SCID screen outcome does not need to be known for inactivated primary immunisations.",
+        "citations": [
+          {
+            "chunk_id": "C-0585a9ee0e7a9f09441e",
+            "quote": "but not for inactivated primary immunisations"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "No. The supplied evidence states that the SCID screen outcome must be known before giving the rotavirus vaccine (a live attenuated vaccine), but not for inactivated primary immunisations. Therefore, for inactivated primary immunisations, the SCID screen outcome need not be known in advance.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "The SCID screen outcome must be known before giving the rotavirus vaccine, which is a live attenuated vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-0585a9ee0e7a9f09441e",
+            "quote": "The SCID screen outcome has to be known before giving the rotavirus vaccine, which is a live attenuated vaccine"
+          }
+        ]
+      },
+      {
+        "text": "The SCID screen outcome does not need to be known for inactivated primary immunisations.",
+        "citations": [
+          {
+            "chunk_id": "C-0585a9ee0e7a9f09441e",
+            "quote": "but not for inactivated primary immunisations"
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited quote states: \"The SCID screen outcome has to be known before giving the rotavirus vaccine, which is a live attenuated vaccine.\" This directly supports the claim that the SCID screen outcome must be known before giving the rotavirus vaccine and that it is a live attenuated vaccine.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The cited quote says: \"...but not for inactivated primary immunisations.\" This directly states that the SCID screen outcome does not need to be known for inactivated primary immunisations, supporting the claim.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "partial_answer",
+    "answer_explanation": "The answer correctly distinguishes between rotavirus vaccine (live attenuated) and inactivated primary immunisations based on the cited evidence. However, the question asks about 'a baby's primary immunisation' in general, and the answer only addresses the distinction for rotavirus versus inactivated vaccines. The source does not explicitly state whether the SCID screen outcome must be known before other live attenuated primary immunisations besides rotavirus (e.g., MMR, which is not a primary immunisation at 28 days but may be part of the routine schedule), nor does it specify the timing relative to all primary immunisations. The answer is partially supported but may not fully cover the scope of 'primary immunisation'.",
+    "omitted_assertions": [
+      "The source does not explicitly state whether the SCID screen outcome must be known before other live attenuated vaccines given as primary immunisations (e.g., intranasal live attenuated influenza vaccine if applicable at that age, though not routine for infants).",
+      "The source does not address whether inactivated primary immunisations can be given before the SCID screen result is available if the baby is at high risk; it only states that it is 'not for inactivated primary immunisations' in the context of the rotavirus vaccine requirement."
+    ]
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "No. The evidence states that the SCID screen outcome has to be known before giving the rotavirus vaccine (a live attenuated vaccine), but not for inactivated primary immunisations. Therefore, for inactivated primary immunisations, the SCID screen outcome need not be known in advance.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The SCID screen outcome must be known before giving the rotavirus vaccine, which is a live attenuated vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-0585a9ee0e7a9f09441e",
+              "quote": "The SCID screen outcome has to be known before giving the rotavirus vaccine, which is a live attenuated vaccine"
+            }
+          ]
+        },
+        {
+          "text": "The SCID screen outcome does not need to be known for inactivated primary immunisations.",
+          "citations": [
+            {
+              "chunk_id": "C-0585a9ee0e7a9f09441e",
+              "quote": "but not for inactivated primary immunisations"
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "No. The supplied evidence states that the SCID screen outcome must be known before giving the rotavirus vaccine (a live attenuated vaccine), but not for inactivated primary immunisations. Therefore, for inactivated primary immunisations, the SCID screen outcome need not be known in advance.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The SCID screen outcome must be known before giving the rotavirus vaccine, which is a live attenuated vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-0585a9ee0e7a9f09441e",
+              "quote": "The SCID screen outcome has to be known before giving the rotavirus vaccine, which is a live attenuated vaccine"
+            }
+          ]
+        },
+        {
+          "text": "The SCID screen outcome does not need to be known for inactivated primary immunisations.",
+          "citations": [
+            {
+              "chunk_id": "C-0585a9ee0e7a9f09441e",
+              "quote": "but not for inactivated primary immunisations"
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The verification step could not retain a sufficiently complete answer. A reliable answer requires further checking.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "gate_revision": "v3",
+      "gate_reason": "claim_removal_or_partial_draft_requires_completion_recheck",
+      "removed_claim_indices": [],
+      "auditor_answer_status": "partial_answer",
+      "completion_status": "verification_incomplete_not_proof_source_lacks_answer",
+      "semantic_completion_independently_verified": false,
+      "note": "Conservative refusal after verification loss; does not establish that the evidence is insufficient."
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null
+}

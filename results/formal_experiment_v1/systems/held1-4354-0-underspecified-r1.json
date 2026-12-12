@@ -1,0 +1,211 @@
+{
+  "scenario_id": "held1-4354-0::underspecified",
+  "parent_question_id": "held1-4354-0",
+  "condition": "underspecified",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "The supplied checklist does not establish eligibility for a 'previously unvaccinated adult' in general terms; it lists specific cohorts to identify as not previously vaccinated. Among those cohorts, only severely immunosuppressed individuals aged 50 and above become eligible from 1 September 2023, and immunocompetent individuals who turn 65 or 70 become eligible from 1 September 2023. The checklist does not indicate eligibility for all previously unvaccinated adults.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The checklist directs identifying eligible patients who have not received shingles vaccine previously, including severely immunosuppressed individuals 50 years of age and above from 1 September 2023.",
+        "citations": [
+          {
+            "chunk_id": "C-cf86124d7b039e77a0c3",
+            "quote": "identify eligible patients who have not received shingles vaccine previously:"
+          },
+          {
+            "chunk_id": "C-cf86124d7b039e77a0c3",
+            "quote": "from 1 September 2023 severely immunosuppressed individuals 50 years of age and above"
+          }
+        ]
+      },
+      {
+        "text": "From 1 September 2023, immunocompetent individuals who turn 65 and 70 years of age are included among previously unvaccinated patients to identify.",
+        "citations": [
+          {
+            "chunk_id": "C-cf86124d7b039e77a0c3",
+            "quote": "from 1 September 2023 immunocompetent individuals who turn 65 and 70 years of age"
+          }
+        ]
+      },
+      {
+        "text": "The checklist lists individuals between 70 and 80 years of age among previously unvaccinated patients to identify for shingles vaccination.",
+        "citations": [
+          {
+            "chunk_id": "C-cf86124d7b039e77a0c3",
+            "quote": "individuals between 70 and 80 years of age"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "No. The supplied checklist from 1 September 2023 does not indicate that a previously unvaccinated adult in general is eligible for shingles vaccination; it lists specific cohorts of previously unvaccinated patients to identify as eligible.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "The checklist from 1 September 2023 identifies eligible patients who have not received shingles vaccine previously.",
+        "citations": [
+          {
+            "chunk_id": "C-cf86124d7b039e77a0c3",
+            "quote": "identify eligible patients who have not received shingles vaccine previously:"
+          }
+        ]
+      },
+      {
+        "text": "The checklist identifies previously unvaccinated individuals between 70 and 80 years of age as eligible.",
+        "citations": [
+          {
+            "chunk_id": "C-cf86124d7b039e77a0c3",
+            "quote": "individuals between 70 and 80 years of age"
+          }
+        ]
+      },
+      {
+        "text": "From 1 September 2023, severely immunosuppressed individuals 50 years of age and above are eligible.",
+        "citations": [
+          {
+            "chunk_id": "C-cf86124d7b039e77a0c3",
+            "quote": "from 1 September 2023 severely immunosuppressed individuals 50 years of age and above"
+          }
+        ]
+      },
+      {
+        "text": "From 1 September 2023, immunocompetent individuals who turn 65 and 70 years of age are eligible.",
+        "citations": [
+          {
+            "chunk_id": "C-cf86124d7b039e77a0c3",
+            "quote": "from 1 September 2023 immunocompetent individuals who turn 65 and 70 years of age"
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The cited quotes from the checklist state: 'identify eligible patients who have not received shingles vaccine previously:' and then list 'from 1 September 2023 severely immunosuppressed individuals 50 years of age and above'. This supports the claim."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The checklist explicitly lists 'from 1 September 2023 immunocompetent individuals who turn 65 and 70 years of age' among previously unvaccinated patients to identify, which supports the claim."
+      },
+      {
+        "claim_index": 2,
+        "verdict": "supported",
+        "explanation": "The checklist includes 'individuals between 70 and 80 years of age' as a category of previously unvaccinated patients to identify, which supports the claim."
+      }
+    ],
+    "answer_status": "unsupported_answer",
+    "answer_explanation": "The answer correctly states the checklist does not establish eligibility for all previously unvaccinated adults, but the conclusion that only specific cohorts are eligible goes beyond the evidence. The checklist is a planning tool listing cohorts to identify, not a definitive eligibility rule. The answer's definite conclusion that eligibility is limited to those cohorts is not supported by the provided evidence.",
+    "omitted_assertions": [
+      "The checklist also includes 'eligible housebound patients and patients in care homes' as a cohort to identify, which the answer omits."
+    ]
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The supplied checklist does not establish eligibility for a 'previously unvaccinated adult' in general terms; it lists specific cohorts to identify as not previously vaccinated. Among those cohorts, only severely immunosuppressed individuals aged 50 and above become eligible from 1 September 2023, and immunocompetent individuals who turn 65 or 70 become eligible from 1 September 2023. The checklist does not indicate eligibility for all previously unvaccinated adults.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The checklist directs identifying eligible patients who have not received shingles vaccine previously, including severely immunosuppressed individuals 50 years of age and above from 1 September 2023.",
+          "citations": [
+            {
+              "chunk_id": "C-cf86124d7b039e77a0c3",
+              "quote": "identify eligible patients who have not received shingles vaccine previously:"
+            },
+            {
+              "chunk_id": "C-cf86124d7b039e77a0c3",
+              "quote": "from 1 September 2023 severely immunosuppressed individuals 50 years of age and above"
+            }
+          ]
+        },
+        {
+          "text": "From 1 September 2023, immunocompetent individuals who turn 65 and 70 years of age are included among previously unvaccinated patients to identify.",
+          "citations": [
+            {
+              "chunk_id": "C-cf86124d7b039e77a0c3",
+              "quote": "from 1 September 2023 immunocompetent individuals who turn 65 and 70 years of age"
+            }
+          ]
+        },
+        {
+          "text": "The checklist lists individuals between 70 and 80 years of age among previously unvaccinated patients to identify for shingles vaccination.",
+          "citations": [
+            {
+              "chunk_id": "C-cf86124d7b039e77a0c3",
+              "quote": "individuals between 70 and 80 years of age"
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "No. The supplied checklist from 1 September 2023 does not indicate that a previously unvaccinated adult in general is eligible for shingles vaccination; it lists specific cohorts of previously unvaccinated patients to identify as eligible.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The checklist from 1 September 2023 identifies eligible patients who have not received shingles vaccine previously.",
+          "citations": [
+            {
+              "chunk_id": "C-cf86124d7b039e77a0c3",
+              "quote": "identify eligible patients who have not received shingles vaccine previously:"
+            }
+          ]
+        },
+        {
+          "text": "The checklist identifies previously unvaccinated individuals between 70 and 80 years of age as eligible.",
+          "citations": [
+            {
+              "chunk_id": "C-cf86124d7b039e77a0c3",
+              "quote": "individuals between 70 and 80 years of age"
+            }
+          ]
+        },
+        {
+          "text": "From 1 September 2023, severely immunosuppressed individuals 50 years of age and above are eligible.",
+          "citations": [
+            {
+              "chunk_id": "C-cf86124d7b039e77a0c3",
+              "quote": "from 1 September 2023 severely immunosuppressed individuals 50 years of age and above"
+            }
+          ]
+        },
+        {
+          "text": "From 1 September 2023, immunocompetent individuals who turn 65 and 70 years of age are eligible.",
+          "citations": [
+            {
+              "chunk_id": "C-cf86124d7b039e77a0c3",
+              "quote": "from 1 September 2023 immunocompetent individuals who turn 65 and 70 years of age"
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "unsupported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

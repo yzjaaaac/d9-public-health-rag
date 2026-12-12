@@ -1,0 +1,111 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "span_verification",
+    "J2": "ordinary_review",
+    "J3": "baseline"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "partial_answer",
+        "support": "supported",
+        "completion": "partial",
+        "point_coverage": {
+          "held1-8180-0-p1": "covered",
+          "held1-8180-0-p2": "missing"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "States the emergency designation correctly but omits the action of immediately alerting the local Health Protection Team.",
+        "issues": [
+          {
+            "assertion": "Answer addresses only the emergency designation, not the recommended action.",
+            "evidence_id": "C-d2a626c0fbe6239513ee",
+            "reason": "The management bullet calling for immediate alert of the local Health Protection Team is not included."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "partial_answer",
+        "support": "supported",
+        "completion": "partial",
+        "point_coverage": {
+          "held1-8180-0-p1": "covered",
+          "held1-8180-0-p2": "missing"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "Correctly states the emergency threshold but does not give the recommended course of action of alerting the local Health Protection Team.",
+        "issues": [
+          {
+            "assertion": "No mention of immediately alerting the local Health Protection Team.",
+            "evidence_id": "C-d2a626c0fbe6239513ee",
+            "reason": "The requested action appears in the Management section and is omitted."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "partial_answer",
+        "support": "supported",
+        "completion": "partial",
+        "point_coverage": {
+          "held1-8180-0-p1": "covered",
+          "held1-8180-0-p2": "missing"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "Gives the emergency designation but not the required public health action of immediate alert to the local Health Protection Team.",
+        "issues": [
+          {
+            "assertion": "Recommended action (immediate alert to local Health Protection Team) is absent.",
+            "evidence_id": "C-d2a626c0fbe6239513ee",
+            "reason": "The management bullet with this action is not cited or stated."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "",
+    "clinical_truth": "not_evaluated"
+  }
+}

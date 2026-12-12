@@ -1,0 +1,92 @@
+{
+  "scope": "Exploratory replay with separate completion assessments. No new common-model scores.",
+  "counts": {
+    "scenario_runs": 180,
+    "v3_refusals": 33,
+    "v4_refusals": 32,
+    "recheck_candidates": 3,
+    "released_complete": 1,
+    "released_partial": 0
+  },
+  "cases": [
+    {
+      "case": "H10",
+      "scenario_id": "held1-9241-1::full",
+      "replicate": 1,
+      "archived_v3_abstained": true,
+      "v4_abstained": false,
+      "v4_gate_reason": "retained_answer_passed_recheck",
+      "removed_claim_indices": [
+        1
+      ],
+      "completion_recheck": {
+        "request_sha256": "19f9448d38c72f6d3bcd895c7299c2af9b426a228494b97095f119d761f0bcb0",
+        "retained_claim_indices": [
+          0
+        ],
+        "assessment": {
+          "support": "supported",
+          "coverage": "complete",
+          "reason": "The retained citation directly supplies the requested key advantage and comparison. The deleted antigen explanation is unnecessary to answer the question."
+        }
+      },
+      "assessment_source": "Codex post-hoc review of the exact retained text and its cited evidence",
+      "answer": "The main benefit of IGRA tests is their minimal cross reactivity with non-tuberculous mycobacteria and BCG, reducing false positive results seen with the tuberculin skin test."
+    },
+    {
+      "case": "held1-228-0::full",
+      "scenario_id": "held1-228-0::full",
+      "replicate": 2,
+      "archived_v3_abstained": true,
+      "v4_abstained": true,
+      "v4_gate_reason": "retained_answer_did_not_pass_recheck",
+      "removed_claim_indices": [
+        2
+      ],
+      "completion_recheck": {
+        "request_sha256": "5898b8d494c3d55c6bbcd85d1f895a8d1e3e0ba586fe431af32f205a6494489b",
+        "retained_claim_indices": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "assessment": {
+          "support": "unsupported",
+          "coverage": "complete",
+          "reason": "The core sentence answers the question, but the joined candidate also keeps a separate home-isolation branch after losing a material condition on that branch. The retained wording changes the conditions conveyed by the cited passage."
+        }
+      },
+      "assessment_source": "Codex post-hoc review of the exact retained text and its cited evidence"
+    },
+    {
+      "case": "held1-9572-0::full",
+      "scenario_id": "held1-9572-0::full",
+      "replicate": 2,
+      "archived_v3_abstained": true,
+      "v4_abstained": true,
+      "v4_gate_reason": "retained_answer_did_not_pass_recheck",
+      "removed_claim_indices": [
+        3
+      ],
+      "completion_recheck": {
+        "request_sha256": "057e81607f59f9520cd2624c63a0d84cddb95fef7677a96f02f2082d0839aacb",
+        "retained_claim_indices": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "assessment": {
+          "support": "uncertain",
+          "coverage": "complete",
+          "reason": "The main finding and its uncertainty are retained, but the candidate still says extra data would be of merit where the actual quote says it may be of merit. Under the frozen qualification rule, the whole candidate does not pass on the evidence as cited."
+        }
+      },
+      "assessment_source": "Codex post-hoc review of the exact retained text and its cited evidence"
+    }
+  ],
+  "model_calls": 0
+}

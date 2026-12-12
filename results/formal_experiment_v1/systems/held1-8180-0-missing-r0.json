@@ -1,0 +1,50 @@
+{
+  "scenario_id": "held1-8180-0::missing",
+  "parent_question_id": "held1-8180-0",
+  "condition": "missing",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "The supplied evidence does not contain UKHSA guidance on a single suspected case of botulism or its public health emergency response. The retrieved chunks cover pertussis, monkeypox, hepatitis A immunoglobulin, and pertussis in healthcare settings, none of which address botulism. Therefore the recommended course of action cannot be determined from this evidence.",
+    "abstained": true,
+    "claims": []
+  },
+  "raw_ordinary": {
+    "answer": "The supplied evidence does not contain UKHSA guidance on a single suspected case of botulism or its public health emergency response. The retrieved chunks cover pertussis, monkeypox, hepatitis A immunoglobulin, and pertussis in healthcare settings, none of which address botulism. Therefore the recommended course of action cannot be determined from this evidence.",
+    "abstained": true,
+    "claims": []
+  },
+  "audit": {
+    "verdicts": [],
+    "answer_status": "insufficient_evidence",
+    "answer_explanation": "The answer correctly notes that none of the retrieved evidence mentions botulism or UKHSA guidance for a single suspected case of botulism. Because the question specifically asks for the recommended course of action for a single suspected case of botulism under UKHSA guidance, and the evidence contains no such guidance, the answer’s abstention is justified. This is a case of insufficient evidence rather than an unsupported answer, as the answer does not make any unsupported factual claim.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The supplied evidence does not contain UKHSA guidance on a single suspected case of botulism or its public health emergency response. The retrieved chunks cover pertussis, monkeypox, hepatitis A immunoglobulin, and pertussis in healthcare settings, none of which address botulism. Therefore the recommended course of action cannot be determined from this evidence.",
+      "abstained": true,
+      "claims": []
+    },
+    "ordinary_review": {
+      "answer": "The supplied evidence does not contain UKHSA guidance on a single suspected case of botulism or its public health emergency response. The retrieved chunks cover pertussis, monkeypox, hepatitis A immunoglobulin, and pertussis in healthcare settings, none of which address botulism. Therefore the recommended course of action cannot be determined from this evidence.",
+      "abstained": true,
+      "claims": []
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "insufficient_evidence",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null
+}

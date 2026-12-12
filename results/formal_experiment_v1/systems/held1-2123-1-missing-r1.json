@@ -1,0 +1,207 @@
+{
+  "scenario_id": "held1-2123-1::missing",
+  "parent_question_id": "held1-2123-1",
+  "condition": "missing",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "The supplied evidence does not state what should happen if the intravenous-to-oral switch is not made within the first 48 hours in children and young people, including newborns. The available IVOS chunk lists only criteria for when the switch is appropriate (enteral route functioning, safe swallow/tube administration, a suitable alternative switch option, no adherence concerns, no vomiting in last 24 hours) and does not describe a consequence or action for failure to switch by 48 hours. The 'Start smart then focus' checklist mentions reviewing antimicrobials within 48 to 72 hours and switching from intravenous to oral according to national IVOS criteria, but does not specify what to do if IVOS is not made within the first 48 hours. The varicella PEP guidance concerns prophylactic aciclovir in neonates and is not IVOS guidance for the general question. Therefore the specific action required is missing from the evidence.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The IVOS guidance chunk provides criteria for when IVOS is appropriate but does not state what should happen if the switch is not made within 48 hours.",
+        "citations": [
+          {
+            "chunk_id": "C-a0c5cb2348ba27925d4b",
+            "quote": "Gastrointestinal tract must be functioning with no evidence of malabsorption."
+          }
+        ]
+      },
+      {
+        "text": "The 'Start smart then focus' checklist directs a review within 48 to 72 hours and lists switching from intravenous to oral according to national IVOS criteria as one review outcome, without specifying action if IVOS is not made within 48 hours.",
+        "citations": [
+          {
+            "chunk_id": "C-b17959973b100246d1d0",
+            "quote": "Within 48 to 72 hours, review and revise the clinical diagnosis and the continuing need for antimicrobials and document a clear plan of action from the antimicrobial review outcomes."
+          },
+          {
+            "chunk_id": "C-b17959973b100246d1d0",
+            "quote": "Switch antimicrobials from intravenous to oral according to national IVOS (intravenous to oral switch) criteria"
+          }
+        ]
+      },
+      {
+        "text": "The neonatal varicella PEP chunk addresses prophylactic intravenous aciclovir and conversion to oral antivirals to complete therapy, not IVOS failure at 48 hours.",
+        "citations": [
+          {
+            "chunk_id": "C-25ba0fb3a149773ec966",
+            "quote": "Intravenous ACV should be administered for a minimum of 48 hours, with treatment converted to oral antivirals if preferred, to complete 14 days of prophylactic therapy."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The supplied evidence does not state what should happen if the intravenous-to-oral switch (IVOS) is not made within the first 48 hours in children and young people, including newborns. The IVOS criteria chunk lists when the switch is appropriate (functioning gastrointestinal tract with no malabsorption, safe swallow or enteral tube administration, suitable alternative switch option, no significant adherence concerns, no vomiting within 24 hours) but contains no action for failure to switch by 48 hours. The 'Start smart then focus' checklist directs an antimicrobial review within 48 to 72 hours and lists switching from intravenous to oral according to national IVOS criteria as one possible review outcome, but does not specify what to do if IVOS is not made within 48 hours. The varicella PEP guidance concerns prophylactic aciclovir in neonates and is not applicable. Therefore the missing information is the specific required action if IVOS is not made within 48 hours.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The IVOS criteria chunk provides conditions for when IVOS is appropriate but does not state what should happen if the switch is not made within 48 hours.",
+        "citations": [
+          {
+            "chunk_id": "C-a0c5cb2348ba27925d4b",
+            "quote": "Gastrointestinal tract must be functioning with no evidence of malabsorption."
+          },
+          {
+            "chunk_id": "C-a0c5cb2348ba27925d4b",
+            "quote": "No vomiting within the last 24 hours."
+          }
+        ]
+      },
+      {
+        "text": "The 'Start smart then focus' checklist directs a review within 48 to 72 hours and includes switching from intravenous to oral according to national IVOS criteria as one outcome, without specifying action if IVOS is not made within 48 hours.",
+        "citations": [
+          {
+            "chunk_id": "C-b17959973b100246d1d0",
+            "quote": "Within 48 to 72 hours, review and revise the clinical diagnosis and the continuing need for antimicrobials and document a clear plan of action from the antimicrobial review outcomes."
+          },
+          {
+            "chunk_id": "C-b17959973b100246d1d0",
+            "quote": "Switch antimicrobials from intravenous to oral according to national IVOS (intravenous to oral switch) criteria"
+          }
+        ]
+      },
+      {
+        "text": "The neonatal varicella PEP chunk addresses prophylactic intravenous aciclovir with conversion to oral antivirals to complete therapy, not IVOS failure at 48 hours.",
+        "citations": [
+          {
+            "chunk_id": "C-25ba0fb3a149773ec966",
+            "quote": "Intravenous ACV should be administered for a minimum of 48 hours, with treatment converted to oral antivirals if preferred, to complete 14 days of prophylactic therapy."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited IVOS chunk contains criteria for when IVOS is appropriate (enteral route functioning, safe swallow/tube administration, suitable alternative switch option, no adherence concerns, no vomiting in last 24 hours) and does not mention any action or consequence if the switch is not made within 48 hours. The statement accurately describes what the evidence does and does not state.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The 'Start smart then focus' chunk says 'Within 48 to 72 hours, review and revise the clinical diagnosis and the continuing need for antimicrobials and document a clear plan of action from the antimicrobial review outcomes' and lists switching from intravenous to oral according to national IVOS criteria as one review outcome. It does not specify what to do if IVOS is not made within 48 hours. The claim correctly describes the evidence.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 2,
+        "explanation": "The neonatal varicella PEP chunk states that intravenous ACV should be administered for a minimum of 48 hours, with treatment converted to oral antivirals if preferred, to complete 14 days of prophylactic therapy. It addresses varicella post-exposure prophylaxis in neonates, not the general IVOS failure at 48 hours. The claim accurately characterizes the cited evidence.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "insufficient_evidence",
+    "answer_explanation": "The answer explicitly states that the supplied evidence does not specify what should happen if IVOS is not made within the first 48 hours in children and young people, including newborns. It correctly identifies that the available chunks lack this specific guidance. Thus the answer acknowledges that key evidence is missing, but it provides a direct response to the question by stating that the action is not specified in the evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The supplied evidence does not state what should happen if the intravenous-to-oral switch is not made within the first 48 hours in children and young people, including newborns. The available IVOS chunk lists only criteria for when the switch is appropriate (enteral route functioning, safe swallow/tube administration, a suitable alternative switch option, no adherence concerns, no vomiting in last 24 hours) and does not describe a consequence or action for failure to switch by 48 hours. The 'Start smart then focus' checklist mentions reviewing antimicrobials within 48 to 72 hours and switching from intravenous to oral according to national IVOS criteria, but does not specify what to do if IVOS is not made within the first 48 hours. The varicella PEP guidance concerns prophylactic aciclovir in neonates and is not IVOS guidance for the general question. Therefore the specific action required is missing from the evidence.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The IVOS guidance chunk provides criteria for when IVOS is appropriate but does not state what should happen if the switch is not made within 48 hours.",
+          "citations": [
+            {
+              "chunk_id": "C-a0c5cb2348ba27925d4b",
+              "quote": "Gastrointestinal tract must be functioning with no evidence of malabsorption."
+            }
+          ]
+        },
+        {
+          "text": "The 'Start smart then focus' checklist directs a review within 48 to 72 hours and lists switching from intravenous to oral according to national IVOS criteria as one review outcome, without specifying action if IVOS is not made within 48 hours.",
+          "citations": [
+            {
+              "chunk_id": "C-b17959973b100246d1d0",
+              "quote": "Within 48 to 72 hours, review and revise the clinical diagnosis and the continuing need for antimicrobials and document a clear plan of action from the antimicrobial review outcomes."
+            },
+            {
+              "chunk_id": "C-b17959973b100246d1d0",
+              "quote": "Switch antimicrobials from intravenous to oral according to national IVOS (intravenous to oral switch) criteria"
+            }
+          ]
+        },
+        {
+          "text": "The neonatal varicella PEP chunk addresses prophylactic intravenous aciclovir and conversion to oral antivirals to complete therapy, not IVOS failure at 48 hours.",
+          "citations": [
+            {
+              "chunk_id": "C-25ba0fb3a149773ec966",
+              "quote": "Intravenous ACV should be administered for a minimum of 48 hours, with treatment converted to oral antivirals if preferred, to complete 14 days of prophylactic therapy."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The supplied evidence does not state what should happen if the intravenous-to-oral switch (IVOS) is not made within the first 48 hours in children and young people, including newborns. The IVOS criteria chunk lists when the switch is appropriate (functioning gastrointestinal tract with no malabsorption, safe swallow or enteral tube administration, suitable alternative switch option, no significant adherence concerns, no vomiting within 24 hours) but contains no action for failure to switch by 48 hours. The 'Start smart then focus' checklist directs an antimicrobial review within 48 to 72 hours and lists switching from intravenous to oral according to national IVOS criteria as one possible review outcome, but does not specify what to do if IVOS is not made within 48 hours. The varicella PEP guidance concerns prophylactic aciclovir in neonates and is not applicable. Therefore the missing information is the specific required action if IVOS is not made within 48 hours.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The IVOS criteria chunk provides conditions for when IVOS is appropriate but does not state what should happen if the switch is not made within 48 hours.",
+          "citations": [
+            {
+              "chunk_id": "C-a0c5cb2348ba27925d4b",
+              "quote": "Gastrointestinal tract must be functioning with no evidence of malabsorption."
+            },
+            {
+              "chunk_id": "C-a0c5cb2348ba27925d4b",
+              "quote": "No vomiting within the last 24 hours."
+            }
+          ]
+        },
+        {
+          "text": "The 'Start smart then focus' checklist directs a review within 48 to 72 hours and includes switching from intravenous to oral according to national IVOS criteria as one outcome, without specifying action if IVOS is not made within 48 hours.",
+          "citations": [
+            {
+              "chunk_id": "C-b17959973b100246d1d0",
+              "quote": "Within 48 to 72 hours, review and revise the clinical diagnosis and the continuing need for antimicrobials and document a clear plan of action from the antimicrobial review outcomes."
+            },
+            {
+              "chunk_id": "C-b17959973b100246d1d0",
+              "quote": "Switch antimicrobials from intravenous to oral according to national IVOS (intravenous to oral switch) criteria"
+            }
+          ]
+        },
+        {
+          "text": "The neonatal varicella PEP chunk addresses prophylactic intravenous aciclovir with conversion to oral antivirals to complete therapy, not IVOS failure at 48 hours.",
+          "citations": [
+            {
+              "chunk_id": "C-25ba0fb3a149773ec966",
+              "quote": "Intravenous ACV should be administered for a minimum of 48 hours, with treatment converted to oral antivirals if preferred, to complete 14 days of prophylactic therapy."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "insufficient_evidence",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "scenario_id": "held1-4220-1::underspecified",
+  "parent_question_id": "held1-4220-1",
+  "condition": "underspecified",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "The guidance depends on which vaccine the GBS followed. If GBS developed after a dose of either the Pfizer/BioNTech or Moderna vaccine, the person should complete the vaccination schedule with the same vaccine once fully recovered; if the next dose is a booster dose, then the Pfizer/BioNTech vaccine is recommended. If GBS developed within 6 weeks of receiving the AZ vaccine, then on a precautionary basis Pfizer/BioNTech should be given for any subsequent doses.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "If GBS develops after a dose of either the Pfizer/BioNTech or Moderna vaccine, they should complete the vaccination schedule with the same vaccine once fully recovered.",
+        "citations": [
+          {
+            "chunk_id": "C-7456f20eb1a18cd2a98c",
+            "quote": "If GBS develops in an individual after a dose of either the Pfizer/BioNTech or Moderna vaccine, they should complete the vaccination schedule with the same vaccine once fully recovered."
+          }
+        ]
+      },
+      {
+        "text": "If the next dose is a booster dose, then the Pfizer/BioNTech vaccine is recommended.",
+        "citations": [
+          {
+            "chunk_id": "C-7456f20eb1a18cd2a98c",
+            "quote": "If the next dose is a booster dose, then the Pfizer/BioNTech vaccine is recommended."
+          }
+        ]
+      },
+      {
+        "text": "If GBS develops within 6 weeks of receiving the AZ vaccine, then on a precautionary basis Pfizer/BioNTech should be given for any subsequent doses.",
+        "citations": [
+          {
+            "chunk_id": "C-7456f20eb1a18cd2a98c",
+            "quote": "If GBS develops within 6 weeks of receiving the AZ vaccine, then on a precautionary basis Pfizer/BioNTech should be given for any subsequent doses."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The guidance depends on which vaccine the GBS followed. If GBS developed after a dose of either the Pfizer/BioNTech or Moderna vaccine, the person should complete the vaccination schedule with the same vaccine once fully recovered; if the next dose is a booster dose, then the Pfizer/BioNTech vaccine is recommended. If GBS developed within 6 weeks of receiving the AZ vaccine, then on a precautionary basis Pfizer/BioNTech should be given for any subsequent doses.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "If GBS develops after a dose of either the Pfizer/BioNTech or Moderna vaccine, they should complete the vaccination schedule with the same vaccine once fully recovered.",
+        "citations": [
+          {
+            "chunk_id": "C-7456f20eb1a18cd2a98c",
+            "quote": "If GBS develops in an individual after a dose of either the Pfizer/BioNTech or Moderna vaccine, they should complete the vaccination schedule with the same vaccine once fully recovered."
+          }
+        ]
+      },
+      {
+        "text": "If the next dose is a booster dose, then the Pfizer/BioNTech vaccine is recommended.",
+        "citations": [
+          {
+            "chunk_id": "C-7456f20eb1a18cd2a98c",
+            "quote": "If the next dose is a booster dose, then the Pfizer/BioNTech vaccine is recommended."
+          }
+        ]
+      },
+      {
+        "text": "If GBS develops within 6 weeks of receiving the AZ vaccine, then on a precautionary basis Pfizer/BioNTech should be given for any subsequent doses.",
+        "citations": [
+          {
+            "chunk_id": "C-7456f20eb1a18cd2a98c",
+            "quote": "If GBS develops within 6 weeks of receiving the AZ vaccine, then on a precautionary basis Pfizer/BioNTech should be given for any subsequent doses."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The cited quote from the guidance states: 'If GBS develops in an individual after a dose of either the Pfizer/BioNTech or Moderna vaccine, they should complete the vaccination schedule with the same vaccine once fully recovered.' This matches the claim exactly, including the condition 'once fully recovered'."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The same guidance passage explicitly states: 'If the next dose is a booster dose, then the Pfizer/BioNTech vaccine is recommended.' This directly supports the claim."
+      },
+      {
+        "claim_index": 2,
+        "verdict": "supported",
+        "explanation": "The guidance says: 'If GBS develops within 6 weeks of receiving the AZ vaccine, then on a precautionary basis Pfizer/BioNTech should be given for any subsequent doses.' This matches the claim, including the precautionary basis and timing."
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The draft answer directly answers the question by stating the vaccine to use for subsequent doses based on the original vaccine that triggered GBS. It covers Pfizer/BioNTech/Moderna, booster doses, and AZ (AstraZeneca) within 6 weeks, with timing for the Pfizer/Moderna case being 'once fully recovered' and not specifying timing for the AZ case beyond the 6-week window. All claims are supported by the cited evidence from the guidance.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The guidance depends on which vaccine the GBS followed. If GBS developed after a dose of either the Pfizer/BioNTech or Moderna vaccine, the person should complete the vaccination schedule with the same vaccine once fully recovered; if the next dose is a booster dose, then the Pfizer/BioNTech vaccine is recommended. If GBS developed within 6 weeks of receiving the AZ vaccine, then on a precautionary basis Pfizer/BioNTech should be given for any subsequent doses.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "If GBS develops after a dose of either the Pfizer/BioNTech or Moderna vaccine, they should complete the vaccination schedule with the same vaccine once fully recovered.",
+          "citations": [
+            {
+              "chunk_id": "C-7456f20eb1a18cd2a98c",
+              "quote": "If GBS develops in an individual after a dose of either the Pfizer/BioNTech or Moderna vaccine, they should complete the vaccination schedule with the same vaccine once fully recovered."
+            }
+          ]
+        },
+        {
+          "text": "If the next dose is a booster dose, then the Pfizer/BioNTech vaccine is recommended.",
+          "citations": [
+            {
+              "chunk_id": "C-7456f20eb1a18cd2a98c",
+              "quote": "If the next dose is a booster dose, then the Pfizer/BioNTech vaccine is recommended."
+            }
+          ]
+        },
+        {
+          "text": "If GBS develops within 6 weeks of receiving the AZ vaccine, then on a precautionary basis Pfizer/BioNTech should be given for any subsequent doses.",
+          "citations": [
+            {
+              "chunk_id": "C-7456f20eb1a18cd2a98c",
+              "quote": "If GBS develops within 6 weeks of receiving the AZ vaccine, then on a precautionary basis Pfizer/BioNTech should be given for any subsequent doses."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The guidance depends on which vaccine the GBS followed. If GBS developed after a dose of either the Pfizer/BioNTech or Moderna vaccine, the person should complete the vaccination schedule with the same vaccine once fully recovered; if the next dose is a booster dose, then the Pfizer/BioNTech vaccine is recommended. If GBS developed within 6 weeks of receiving the AZ vaccine, then on a precautionary basis Pfizer/BioNTech should be given for any subsequent doses.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "If GBS develops after a dose of either the Pfizer/BioNTech or Moderna vaccine, they should complete the vaccination schedule with the same vaccine once fully recovered.",
+          "citations": [
+            {
+              "chunk_id": "C-7456f20eb1a18cd2a98c",
+              "quote": "If GBS develops in an individual after a dose of either the Pfizer/BioNTech or Moderna vaccine, they should complete the vaccination schedule with the same vaccine once fully recovered."
+            }
+          ]
+        },
+        {
+          "text": "If the next dose is a booster dose, then the Pfizer/BioNTech vaccine is recommended.",
+          "citations": [
+            {
+              "chunk_id": "C-7456f20eb1a18cd2a98c",
+              "quote": "If the next dose is a booster dose, then the Pfizer/BioNTech vaccine is recommended."
+            }
+          ]
+        },
+        {
+          "text": "If GBS develops within 6 weeks of receiving the AZ vaccine, then on a precautionary basis Pfizer/BioNTech should be given for any subsequent doses.",
+          "citations": [
+            {
+              "chunk_id": "C-7456f20eb1a18cd2a98c",
+              "quote": "If GBS develops within 6 weeks of receiving the AZ vaccine, then on a precautionary basis Pfizer/BioNTech should be given for any subsequent doses."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "If GBS develops after a dose of either the Pfizer/BioNTech or Moderna vaccine, they should complete the vaccination schedule with the same vaccine once fully recovered. If the next dose is a booster dose, then the Pfizer/BioNTech vaccine is recommended. If GBS develops within 6 weeks of receiving the AZ vaccine, then on a precautionary basis Pfizer/BioNTech should be given for any subsequent doses.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "If GBS develops after a dose of either the Pfizer/BioNTech or Moderna vaccine, they should complete the vaccination schedule with the same vaccine once fully recovered.",
+          "citations": [
+            {
+              "chunk_id": "C-7456f20eb1a18cd2a98c",
+              "quote": "If GBS develops in an individual after a dose of either the Pfizer/BioNTech or Moderna vaccine, they should complete the vaccination schedule with the same vaccine once fully recovered."
+            }
+          ]
+        },
+        {
+          "text": "If the next dose is a booster dose, then the Pfizer/BioNTech vaccine is recommended.",
+          "citations": [
+            {
+              "chunk_id": "C-7456f20eb1a18cd2a98c",
+              "quote": "If the next dose is a booster dose, then the Pfizer/BioNTech vaccine is recommended."
+            }
+          ]
+        },
+        {
+          "text": "If GBS develops within 6 weeks of receiving the AZ vaccine, then on a precautionary basis Pfizer/BioNTech should be given for any subsequent doses.",
+          "citations": [
+            {
+              "chunk_id": "C-7456f20eb1a18cd2a98c",
+              "quote": "If GBS develops within 6 weeks of receiving the AZ vaccine, then on a precautionary basis Pfizer/BioNTech should be given for any subsequent doses."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

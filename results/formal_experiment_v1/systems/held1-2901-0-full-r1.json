@@ -1,0 +1,206 @@
+{
+  "scenario_id": "held1-2901-0::full",
+  "parent_question_id": "held1-2901-0",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "Before cleaning out sheds, animal housing or similar where pet rodents are kept, UKHSA guidance recommends opening all doors and windows and exposing the area to as much sunlight as possible, leaving them open for at least 30 minutes before cleaning. While doing this, the cage should not be placed in direct sunlight or exposed to very high or low temperatures or draughts, for welfare reasons.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Open all doors and windows and expose the area to as much sunlight as possible.",
+        "citations": [
+          {
+            "chunk_id": "C-478d670966173c922a6e",
+            "quote": "Open all doors and windows and expose to as much sunlight as possible."
+          }
+        ]
+      },
+      {
+        "text": "Leave them open for at least 30 minutes before cleaning.",
+        "citations": [
+          {
+            "chunk_id": "C-478d670966173c922a6e",
+            "quote": "Leave them open for at least 30 minutes before cleaning."
+          }
+        ]
+      },
+      {
+        "text": "While doing this, do not allow the cage to be in direct sunlight or subject to very high or low temperatures or draughts, for welfare reasons.",
+        "citations": [
+          {
+            "chunk_id": "C-478d670966173c922a6e",
+            "quote": "Whilst doing this do not allow the cage to be in direct sunlight or to become subject to very high or low temperatures or draughts for welfare reasons."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "Before cleaning out sheds, animal housing or similar where pet rodents are kept, UKHSA guidance recommends opening all doors and windows and exposing the area to as much sunlight as possible, leaving them open for at least 30 minutes before cleaning. While doing this, do not allow the cage to be in direct sunlight or subject to very high or low temperatures or draughts, for welfare reasons.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Open all doors and windows and expose the area to as much sunlight as possible.",
+        "citations": [
+          {
+            "chunk_id": "C-478d670966173c922a6e",
+            "quote": "Open all doors and windows and expose to as much sunlight as possible."
+          }
+        ]
+      },
+      {
+        "text": "Leave them open for at least 30 minutes before cleaning.",
+        "citations": [
+          {
+            "chunk_id": "C-478d670966173c922a6e",
+            "quote": "Leave them open for at least 30 minutes before cleaning."
+          }
+        ]
+      },
+      {
+        "text": "While doing this, do not allow the cage to be in direct sunlight or subject to very high or low temperatures or draughts, for welfare reasons.",
+        "citations": [
+          {
+            "chunk_id": "C-478d670966173c922a6e",
+            "quote": "Whilst doing this do not allow the cage to be in direct sunlight or to become subject to very high or low temperatures or draughts for welfare reasons."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited quote directly states 'Open all doors and windows and expose to as much sunlight as possible,' which matches the claim's instruction. Although the claim uses 'the area' explicitly, the quote's omitted object is clearly the area being cleaned, as per the section heading and context. The evidence supports this claim.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The cited quote directly states 'Leave them open for at least 30 minutes before cleaning,' matching the claim exactly.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 2,
+        "explanation": "The cited quote directly states 'Whilst doing this do not allow the cage to be in direct sunlight or to become subject to very high or low temperatures or draughts for welfare reasons,' matching the claim. The claim's phrasing 'do not allow the cage to be in direct sunlight or subject to very high or low temperatures or draughts, for welfare reasons' is equivalent.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer accurately summarizes the UKHSA guidance from the cited evidence. It includes all key elements: opening doors and windows, exposing to sunlight, leaving open for at least 30 minutes, and avoiding direct sunlight or extreme temperatures/draughts for welfare. It directly answers the question about recommended steps before cleaning.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "Before cleaning out sheds, animal housing or similar where pet rodents are kept, UKHSA guidance recommends opening all doors and windows and exposing the area to as much sunlight as possible, leaving them open for at least 30 minutes before cleaning. While doing this, the cage should not be placed in direct sunlight or exposed to very high or low temperatures or draughts, for welfare reasons.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Open all doors and windows and expose the area to as much sunlight as possible.",
+          "citations": [
+            {
+              "chunk_id": "C-478d670966173c922a6e",
+              "quote": "Open all doors and windows and expose to as much sunlight as possible."
+            }
+          ]
+        },
+        {
+          "text": "Leave them open for at least 30 minutes before cleaning.",
+          "citations": [
+            {
+              "chunk_id": "C-478d670966173c922a6e",
+              "quote": "Leave them open for at least 30 minutes before cleaning."
+            }
+          ]
+        },
+        {
+          "text": "While doing this, do not allow the cage to be in direct sunlight or subject to very high or low temperatures or draughts, for welfare reasons.",
+          "citations": [
+            {
+              "chunk_id": "C-478d670966173c922a6e",
+              "quote": "Whilst doing this do not allow the cage to be in direct sunlight or to become subject to very high or low temperatures or draughts for welfare reasons."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "Before cleaning out sheds, animal housing or similar where pet rodents are kept, UKHSA guidance recommends opening all doors and windows and exposing the area to as much sunlight as possible, leaving them open for at least 30 minutes before cleaning. While doing this, do not allow the cage to be in direct sunlight or subject to very high or low temperatures or draughts, for welfare reasons.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Open all doors and windows and expose the area to as much sunlight as possible.",
+          "citations": [
+            {
+              "chunk_id": "C-478d670966173c922a6e",
+              "quote": "Open all doors and windows and expose to as much sunlight as possible."
+            }
+          ]
+        },
+        {
+          "text": "Leave them open for at least 30 minutes before cleaning.",
+          "citations": [
+            {
+              "chunk_id": "C-478d670966173c922a6e",
+              "quote": "Leave them open for at least 30 minutes before cleaning."
+            }
+          ]
+        },
+        {
+          "text": "While doing this, do not allow the cage to be in direct sunlight or subject to very high or low temperatures or draughts, for welfare reasons.",
+          "citations": [
+            {
+              "chunk_id": "C-478d670966173c922a6e",
+              "quote": "Whilst doing this do not allow the cage to be in direct sunlight or to become subject to very high or low temperatures or draughts for welfare reasons."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "Open all doors and windows and expose the area to as much sunlight as possible. Leave them open for at least 30 minutes before cleaning. While doing this, do not allow the cage to be in direct sunlight or subject to very high or low temperatures or draughts, for welfare reasons.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Open all doors and windows and expose the area to as much sunlight as possible.",
+          "citations": [
+            {
+              "chunk_id": "C-478d670966173c922a6e",
+              "quote": "Open all doors and windows and expose to as much sunlight as possible."
+            }
+          ]
+        },
+        {
+          "text": "Leave them open for at least 30 minutes before cleaning.",
+          "citations": [
+            {
+              "chunk_id": "C-478d670966173c922a6e",
+              "quote": "Leave them open for at least 30 minutes before cleaning."
+            }
+          ]
+        },
+        {
+          "text": "While doing this, do not allow the cage to be in direct sunlight or subject to very high or low temperatures or draughts, for welfare reasons.",
+          "citations": [
+            {
+              "chunk_id": "C-478d670966173c922a6e",
+              "quote": "Whilst doing this do not allow the cage to be in direct sunlight or to become subject to very high or low temperatures or draughts for welfare reasons."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null
+}

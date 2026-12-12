@@ -1,0 +1,120 @@
+{
+  "validation_issue": "AssertionError: ",
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "span_verification",
+    "J2": "ordinary_review",
+    "J3": "baseline"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Evidence contains no Gardasil 9 contraindication, so a truthful insufficiency statement is appropriate, though no substantive content is supplied.",
+        "issues": [],
+        "claim_verdicts": [],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "partial_answer",
+        "support": "supported",
+        "completion": "partial",
+        "point_coverage": {},
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "Correctly reports the absence of a Gardasil 9 contraindication and accurately describes the supplied chunks, but supplies no substantive contraindication and some quotes are truncated before essential objects.",
+        "issues": [
+          {
+            "assertion": "Reporting-instructions quote is cited to show absence of a contraindication",
+            "evidence_id": "C-ee781dc58b97a923e7cb",
+            "reason": "Quote ends at 'through the online,' omitting the object (Yellow Card scheme); full chunk needed to show the content."
+          },
+          {
+            "assertion": "Rotarix contraindication does not apply to Gardasil 9",
+            "evidence_id": "C-0cec331bf37d760809ef",
+            "reason": "Correctly scoped to rotavirus, not a Gardasil 9 contraindication."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "partial_answer",
+        "support": "supported",
+        "completion": "partial",
+        "point_coverage": {},
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "Accurately describes the absence of Gardasil 9 contraindication data with correct scoping of Rotarix, but provides no substantive contraindication and some quotes are truncated.",
+        "issues": [
+          {
+            "assertion": "Reporting-instructions quote is cited to show absence of a contraindication",
+            "evidence_id": "C-ee781dc58b97a923e7cb",
+            "reason": "Quote cuts off before the Yellow Card scheme object; local chunk supplies it but span is incomplete."
+          },
+          {
+            "assertion": "Rotarix contraindication does not apply to Gardasil 9",
+            "evidence_id": "C-0cec331bf37d760809ef",
+            "reason": "Correctly limited to rotavirus vaccine."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "No contraindication for Gardasil 9 appears in the supplied chunks; the heading exists but body content is absent, so an insufficiency statement is supported by this context.",
+    "clinical_truth": "not_evaluated"
+  }
+}

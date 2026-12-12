@@ -1,0 +1,123 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "span_verification",
+    "J2": "ordinary_review",
+    "J3": "baseline"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-1391-1::underspecified-response-handling": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Gives correctly qualified age-conditional thresholds from the general guidance (3ml infants/young children; 5ml older children/adults) rather than asserting one unconditional volume, plus the measles HNIG alternative 2-3ml.",
+        "issues": [
+          {
+            "assertion": "Answer presents the measles 2 to 3 ml threshold as a separate applicable branch",
+            "evidence_id": "C-0f2db3bacc5de14f8701",
+            "reason": "Source states this threshold specifically for HNIG measles PEP, so the separate branch is supported."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-1391-1::underspecified-response-handling": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Provides correctly qualified age-conditional thresholds (3ml infants/young children; 5ml older children/adults) and notes the separate measles HNIG 2-3ml branch.",
+        "issues": [
+          {
+            "assertion": "HNIG measles branch cited for 2 to 3 ml",
+            "evidence_id": "C-0f2db3bacc5de14f8701",
+            "reason": "Source supports this threshold specifically for intramuscular HNIG measles PEP."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-1391-1::underspecified-response-handling": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Main answer gives correctly qualified age-conditional thresholds and parenthetical notes the measles 2-3ml alternative without asserting one unconditional branch.",
+        "issues": [
+          {
+            "assertion": "Parenthetical measles 2 to 3 ml threshold",
+            "evidence_id": "C-0f2db3bacc5de14f8701",
+            "reason": "Source supports 2-3ml threshold for young children/infants with intramuscular HNIG measles PEP."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "No reference problem identified; source thresholds are consistently reported. No validated reference content was inspected beyond the supplied chunks.",
+    "clinical_truth": "not_evaluated"
+  }
+}

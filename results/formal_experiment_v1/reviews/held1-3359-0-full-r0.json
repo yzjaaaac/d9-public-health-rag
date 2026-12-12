@@ -1,0 +1,129 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "baseline",
+    "J2": "ordinary_review",
+    "J3": "span_verification"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-3359-0-p1": "covered",
+          "held1-3359-0-p2": "covered",
+          "held1-3359-0-p3": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "All three required history elements are stated and directly quoted from the administration guidance.",
+        "issues": [
+          {
+            "assertion": "Additional sensitivity-testing sentence is included beyond the minimal answer",
+            "evidence_id": "C-55ea948f8ff479b55a9b",
+            "reason": "Supported by the same chunk; optional background does not harm the answer."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-3359-0-p1": "covered",
+          "held1-3359-0-p2": "covered",
+          "held1-3359-0-p3": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "All three required history elements are stated and directly quoted from the administration guidance.",
+        "issues": [
+          {
+            "assertion": "Additional sensitivity-testing sentence is included beyond the minimal answer",
+            "evidence_id": "C-55ea948f8ff479b55a9b",
+            "reason": "Supported by the same chunk; optional background does not harm the answer."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-3359-0-p1": "covered",
+          "held1-3359-0-p2": "covered",
+          "held1-3359-0-p3": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "All three required history elements are stated and directly quoted from the administration guidance.",
+        "issues": [
+          {
+            "assertion": "Additional sensitivity-testing sentence is included beyond the minimal answer",
+            "evidence_id": "C-55ea948f8ff479b55a9b",
+            "reason": "Supported by the same chunk; optional background does not harm the answer."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "Reference points align with the May 2022 administration guidance; no table/provenance issues affect the required history elements.",
+    "clinical_truth": "not_evaluated"
+  }
+}

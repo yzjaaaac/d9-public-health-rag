@@ -1,0 +1,88 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "span_verification",
+    "J2": "ordinary_review",
+    "J3": "baseline"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "abstention",
+        "support": "uncertain",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Accurately states insufficiency; retrieval lacks GBMSM vaccination-status guidance, so abstention is appropriate.",
+        "issues": [],
+        "claim_verdicts": [],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Correctly identifies the evidence gap and accurately describes chunk contents; appropriate abstention.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "partial"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Correctly reports absence of GBMSM guidance and accurately characterises the retrieved chunks; appropriate abstention.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "partial"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "No required_points specified; retrieved chunks genuinely lack GBMSM vaccination-status guidance, so insufficiency labels hold.",
+    "clinical_truth": "not_evaluated"
+  }
+}

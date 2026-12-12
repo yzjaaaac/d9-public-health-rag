@@ -1,0 +1,137 @@
+{
+  "scenario_id": "held1-12649-1::full",
+  "parent_question_id": "held1-12649-1",
+  "condition": "full",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "The evidence does not state a proposed limit for the rise in body core temperature during MRI procedures in the experimental operating mode. The table of proposed limits in the supplied evidence contains rows that are misaligned, so the values listed under \"Rise in Body Core Temperature (°C)\" for the experimental operating mode cannot be reliably assigned; no separate textual statement of the core-temperature limit for the experimental operating mode is included in the evidence.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The evidence contains a summary table of proposed limits for static, switched gradient, and radiofrequency fields during MRI procedures, with a column for rise in body core temperature with head, trunk, and limb sub-columns.",
+        "citations": [
+          {
+            "chunk_id": "C-52cf960d47fa3eacb5b8",
+            "quote": "Summary of Proposed Limits for Static, Switched Gradient and Radiofrequency Fields During MRI Procedures for Patients and Volunteers"
+          }
+        ]
+      },
+      {
+        "text": "An experimental operating mode is listed in the table with a static field of greater than 8 T and 120% median perception threshold for switched gradient fields.",
+        "citations": [
+          {
+            "chunk_id": "C-52cf960d47fa3eacb5b8",
+            "quote": "Experimental Operating Mode  | >8               | 120% median perception threshold"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The evidence does not state a proposed limit for the rise in body core temperature during MRI procedures in the experimental operating mode. The table of proposed limits in the supplied evidence contains rows that are misaligned, so the values listed under \"Rise in Body Core Temperature (°C)\" for the experimental operating mode cannot be reliably assigned; no separate textual statement of the core-temperature limit for the experimental operating mode is included in the evidence.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The evidence contains a summary table of proposed limits for static, switched gradient, and radiofrequency fields during MRI procedures, with a column for rise in body core temperature with head, trunk, and limb sub-columns.",
+        "citations": [
+          {
+            "chunk_id": "C-52cf960d47fa3eacb5b8",
+            "quote": "Summary of Proposed Limits for Static, Switched Gradient and Radiofrequency Fields During MRI Procedures for Patients and Volunteers"
+          }
+        ]
+      },
+      {
+        "text": "An experimental operating mode is listed in the table with a static field of greater than 8 T and 120% median perception threshold for switched gradient fields.",
+        "citations": [
+          {
+            "chunk_id": "C-52cf960d47fa3eacb5b8",
+            "quote": "Experimental Operating Mode  | >8               | 120% median perception threshold"
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The cited table is titled 'Summary of Proposed Limits for Static, Switched Gradient and Radiofrequency Fields During MRI Procedures for Patients and Volunteers' and includes a 'Rise in Body Core Temperature (°C)' column with sub-columns for Head, Trunk, and Limbs."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The cited table row shows 'Experimental Operating Mode | >8 | 120% median perception threshold'."
+      }
+    ],
+    "answer_status": "insufficient_evidence",
+    "answer_explanation": "The answer directly addresses the question by stating that the evidence does not clearly provide the proposed core temperature limit for the experimental operating mode. It notes misalignment in the table and absence of a separate textual statement. This is consistent with the evidence, where the table rows appear misaligned and the source is not UKHSA guidance, so the answer appropriately refrains from giving a definite value.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The evidence does not state a proposed limit for the rise in body core temperature during MRI procedures in the experimental operating mode. The table of proposed limits in the supplied evidence contains rows that are misaligned, so the values listed under \"Rise in Body Core Temperature (°C)\" for the experimental operating mode cannot be reliably assigned; no separate textual statement of the core-temperature limit for the experimental operating mode is included in the evidence.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The evidence contains a summary table of proposed limits for static, switched gradient, and radiofrequency fields during MRI procedures, with a column for rise in body core temperature with head, trunk, and limb sub-columns.",
+          "citations": [
+            {
+              "chunk_id": "C-52cf960d47fa3eacb5b8",
+              "quote": "Summary of Proposed Limits for Static, Switched Gradient and Radiofrequency Fields During MRI Procedures for Patients and Volunteers"
+            }
+          ]
+        },
+        {
+          "text": "An experimental operating mode is listed in the table with a static field of greater than 8 T and 120% median perception threshold for switched gradient fields.",
+          "citations": [
+            {
+              "chunk_id": "C-52cf960d47fa3eacb5b8",
+              "quote": "Experimental Operating Mode  | >8               | 120% median perception threshold"
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The evidence does not state a proposed limit for the rise in body core temperature during MRI procedures in the experimental operating mode. The table of proposed limits in the supplied evidence contains rows that are misaligned, so the values listed under \"Rise in Body Core Temperature (°C)\" for the experimental operating mode cannot be reliably assigned; no separate textual statement of the core-temperature limit for the experimental operating mode is included in the evidence.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The evidence contains a summary table of proposed limits for static, switched gradient, and radiofrequency fields during MRI procedures, with a column for rise in body core temperature with head, trunk, and limb sub-columns.",
+          "citations": [
+            {
+              "chunk_id": "C-52cf960d47fa3eacb5b8",
+              "quote": "Summary of Proposed Limits for Static, Switched Gradient and Radiofrequency Fields During MRI Procedures for Patients and Volunteers"
+            }
+          ]
+        },
+        {
+          "text": "An experimental operating mode is listed in the table with a static field of greater than 8 T and 120% median perception threshold for switched gradient fields.",
+          "citations": [
+            {
+              "chunk_id": "C-52cf960d47fa3eacb5b8",
+              "quote": "Experimental Operating Mode  | >8               | 120% median perception threshold"
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "insufficient_evidence",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null
+}

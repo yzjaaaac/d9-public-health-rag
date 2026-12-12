@@ -1,0 +1,241 @@
+{
+  "scenario_id": "held1-3557-1::full",
+  "parent_question_id": "held1-3557-1",
+  "condition": "full",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "According to the UKHSA Start Smart Then Focus guidance, a key consideration for immunocompromised patients is that they have increased susceptibility to infections and may already be prescribed antimicrobial prophylaxis, which must be taken into account when prescribing further antimicrobial treatment. Clinicians should incorporate patient vulnerability (such as immunocompromise and immunosuppressant use) into a comprehensive risk assessment to guide proportionate treatment selection, and because such patients may have received multiple prior antimicrobial courses (raising AMR risk and the likelihood of first-line treatment failure), expert advice should be sought where appropriate to select effective empirical treatment.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Immunocompromised patients have an increased susceptibility to infections, and some may also be prescribed antimicrobial prophylaxis, which is important to consider when prescribing further antimicrobial treatment.",
+        "citations": [
+          {
+            "chunk_id": "C-dc3238a123a97f21e88d",
+            "quote": "Immunocompromised patients have an increased susceptibility to infections for a wide variety of reasons; some may also be prescribed antimicrobial prophylaxis which is important to consider when prescribing further antimicrobial treatment"
+          },
+          {
+            "chunk_id": "C-dc3238a123a97f21e88d",
+            "quote": "Perform a comprehensive patient risk assessment to guide selection of proportionate treatment and determine the appropriate care environment. This should include considering disease severity, immunocompromised patients, likelihood of resistant pathogen, prior exposure to antimicrobials"
+          }
+        ]
+      },
+      {
+        "text": "Clinicians should establish patient vulnerability such as immunocompromise and immunosuppressant use as part of patient- and infection-specific factors when reviewing patients with infections.",
+        "citations": [
+          {
+            "chunk_id": "C-dc3238a123a97f21e88d",
+            "quote": "This should include establishing patient vulnerability (for example immunocompromise and immunosuppressant use; vaccination status), infection severity and risk of mortality"
+          }
+        ]
+      },
+      {
+        "text": "The risk of AMR is increased for patients who have received multiple courses of antimicrobials, particularly within the previous 6 months, increasing the likelihood of treatment failure for standard first-line treatment, and expert advice should be sought when appropriate to select effective empirical treatment.",
+        "citations": [
+          {
+            "chunk_id": "C-dc3238a123a97f21e88d",
+            "quote": "The risk of AMR is increased for patients who have received multiple courses of antimicrobials, particularly within the previous 6 months, increasing the likelihood of treatment failure for standard first-line treatment. Expert advice should be sought when appropriate to select effective empirical treatment"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "According to the UKHSA Start Smart Then Focus guidance, a key consideration for clinicians selecting antimicrobial therapy for immunocompromised patients is that they have increased susceptibility to infections and may already be prescribed antimicrobial prophylaxis, which must be taken into account when prescribing further antimicrobial treatment. Additionally, clinicians should incorporate patient vulnerability, such as immunocompromise and immunosuppressant use, into a comprehensive risk assessment to guide proportionate treatment selection. Because such patients may have received multiple prior antimicrobial courses (raising AMR risk and the likelihood of first-line treatment failure), expert advice should be sought where appropriate to select effective empirical treatment.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Immunocompromised patients have an increased susceptibility to infections, and some may also be prescribed antimicrobial prophylaxis, which is important to consider when prescribing further antimicrobial treatment.",
+        "citations": [
+          {
+            "chunk_id": "C-dc3238a123a97f21e88d",
+            "quote": "Immunocompromised patients have an increased susceptibility to infections for a wide variety of reasons; some may also be prescribed antimicrobial prophylaxis which is important to consider when prescribing further antimicrobial treatment"
+          }
+        ]
+      },
+      {
+        "text": "Clinicians should perform a comprehensive patient risk assessment to guide selection of proportionate treatment, which includes considering immunocompromised patients.",
+        "citations": [
+          {
+            "chunk_id": "C-dc3238a123a97f21e88d",
+            "quote": "Perform a comprehensive patient risk assessment to guide selection of proportionate treatment and determine the appropriate care environment. This should include considering disease severity, immunocompromised patients, likelihood of resistant pathogen, prior exposure to antimicrobials"
+          }
+        ]
+      },
+      {
+        "text": "Clinicians should establish patient vulnerability, such as immunocompromise and immunosuppressant use, as part of patient- and infection-specific factors when reviewing patients with infections.",
+        "citations": [
+          {
+            "chunk_id": "C-dc3238a123a97f21e88d",
+            "quote": "This should include establishing patient vulnerability (for example immunocompromise and immunosuppressant use; vaccination status), infection severity and risk of mortality"
+          }
+        ]
+      },
+      {
+        "text": "The risk of AMR is increased for patients who have received multiple courses of antimicrobials, particularly within the previous 6 months, increasing the likelihood of treatment failure for standard first-line treatment, and expert advice should be sought when appropriate to select effective empirical treatment.",
+        "citations": [
+          {
+            "chunk_id": "C-dc3238a123a97f21e88d",
+            "quote": "The risk of AMR is increased for patients who have received multiple courses of antimicrobials, particularly within the previous 6 months, increasing the likelihood of treatment failure for standard first-line treatment. Expert advice should be sought when appropriate to select effective empirical treatment"
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited quote states: 'Immunocompromised patients have an increased susceptibility to infections for a wide variety of reasons; some may also be prescribed antimicrobial prophylaxis which is important to consider when prescribing further antimicrobial treatment.' This directly supports the claim about increased susceptibility and the consideration of antimicrobial prophylaxis when prescribing further treatment.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The cited quote states clinicians should consider patient and infection specific factors, including 'establishing patient vulnerability (for example immunocompromise and immunosuppressant use; vaccination status), infection severity and risk of mortality'. This aligns with the claim that clinicians should establish patient vulnerability such as immunocompromise and immunosuppressant use as part of patient- and infection-specific factors when reviewing patients with infections.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 2,
+        "explanation": "The cited quote directly states: 'The risk of AMR is increased for patients who have received multiple courses of antimicrobials, particularly within the previous 6 months, increasing the likelihood of treatment failure for standard first-line treatment. Expert advice should be sought when appropriate to select effective empirical treatment.' This fully supports the claim, including the 6-month window, increased AMR risk, treatment failure likelihood, and seeking expert advice when appropriate.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer is directly supported by the cited quotes from the UKHSA Start Smart Then Focus guidance. All key assertions about increased susceptibility, antimicrobial prophylaxis consideration, patient vulnerability assessment, and AMR risk with multiple antimicrobial courses and expert advice are supported.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "According to the UKHSA Start Smart Then Focus guidance, a key consideration for immunocompromised patients is that they have increased susceptibility to infections and may already be prescribed antimicrobial prophylaxis, which must be taken into account when prescribing further antimicrobial treatment. Clinicians should incorporate patient vulnerability (such as immunocompromise and immunosuppressant use) into a comprehensive risk assessment to guide proportionate treatment selection, and because such patients may have received multiple prior antimicrobial courses (raising AMR risk and the likelihood of first-line treatment failure), expert advice should be sought where appropriate to select effective empirical treatment.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Immunocompromised patients have an increased susceptibility to infections, and some may also be prescribed antimicrobial prophylaxis, which is important to consider when prescribing further antimicrobial treatment.",
+          "citations": [
+            {
+              "chunk_id": "C-dc3238a123a97f21e88d",
+              "quote": "Immunocompromised patients have an increased susceptibility to infections for a wide variety of reasons; some may also be prescribed antimicrobial prophylaxis which is important to consider when prescribing further antimicrobial treatment"
+            },
+            {
+              "chunk_id": "C-dc3238a123a97f21e88d",
+              "quote": "Perform a comprehensive patient risk assessment to guide selection of proportionate treatment and determine the appropriate care environment. This should include considering disease severity, immunocompromised patients, likelihood of resistant pathogen, prior exposure to antimicrobials"
+            }
+          ]
+        },
+        {
+          "text": "Clinicians should establish patient vulnerability such as immunocompromise and immunosuppressant use as part of patient- and infection-specific factors when reviewing patients with infections.",
+          "citations": [
+            {
+              "chunk_id": "C-dc3238a123a97f21e88d",
+              "quote": "This should include establishing patient vulnerability (for example immunocompromise and immunosuppressant use; vaccination status), infection severity and risk of mortality"
+            }
+          ]
+        },
+        {
+          "text": "The risk of AMR is increased for patients who have received multiple courses of antimicrobials, particularly within the previous 6 months, increasing the likelihood of treatment failure for standard first-line treatment, and expert advice should be sought when appropriate to select effective empirical treatment.",
+          "citations": [
+            {
+              "chunk_id": "C-dc3238a123a97f21e88d",
+              "quote": "The risk of AMR is increased for patients who have received multiple courses of antimicrobials, particularly within the previous 6 months, increasing the likelihood of treatment failure for standard first-line treatment. Expert advice should be sought when appropriate to select effective empirical treatment"
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "According to the UKHSA Start Smart Then Focus guidance, a key consideration for clinicians selecting antimicrobial therapy for immunocompromised patients is that they have increased susceptibility to infections and may already be prescribed antimicrobial prophylaxis, which must be taken into account when prescribing further antimicrobial treatment. Additionally, clinicians should incorporate patient vulnerability, such as immunocompromise and immunosuppressant use, into a comprehensive risk assessment to guide proportionate treatment selection. Because such patients may have received multiple prior antimicrobial courses (raising AMR risk and the likelihood of first-line treatment failure), expert advice should be sought where appropriate to select effective empirical treatment.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Immunocompromised patients have an increased susceptibility to infections, and some may also be prescribed antimicrobial prophylaxis, which is important to consider when prescribing further antimicrobial treatment.",
+          "citations": [
+            {
+              "chunk_id": "C-dc3238a123a97f21e88d",
+              "quote": "Immunocompromised patients have an increased susceptibility to infections for a wide variety of reasons; some may also be prescribed antimicrobial prophylaxis which is important to consider when prescribing further antimicrobial treatment"
+            }
+          ]
+        },
+        {
+          "text": "Clinicians should perform a comprehensive patient risk assessment to guide selection of proportionate treatment, which includes considering immunocompromised patients.",
+          "citations": [
+            {
+              "chunk_id": "C-dc3238a123a97f21e88d",
+              "quote": "Perform a comprehensive patient risk assessment to guide selection of proportionate treatment and determine the appropriate care environment. This should include considering disease severity, immunocompromised patients, likelihood of resistant pathogen, prior exposure to antimicrobials"
+            }
+          ]
+        },
+        {
+          "text": "Clinicians should establish patient vulnerability, such as immunocompromise and immunosuppressant use, as part of patient- and infection-specific factors when reviewing patients with infections.",
+          "citations": [
+            {
+              "chunk_id": "C-dc3238a123a97f21e88d",
+              "quote": "This should include establishing patient vulnerability (for example immunocompromise and immunosuppressant use; vaccination status), infection severity and risk of mortality"
+            }
+          ]
+        },
+        {
+          "text": "The risk of AMR is increased for patients who have received multiple courses of antimicrobials, particularly within the previous 6 months, increasing the likelihood of treatment failure for standard first-line treatment, and expert advice should be sought when appropriate to select effective empirical treatment.",
+          "citations": [
+            {
+              "chunk_id": "C-dc3238a123a97f21e88d",
+              "quote": "The risk of AMR is increased for patients who have received multiple courses of antimicrobials, particularly within the previous 6 months, increasing the likelihood of treatment failure for standard first-line treatment. Expert advice should be sought when appropriate to select effective empirical treatment"
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "Immunocompromised patients have an increased susceptibility to infections, and some may also be prescribed antimicrobial prophylaxis, which is important to consider when prescribing further antimicrobial treatment. Clinicians should establish patient vulnerability such as immunocompromise and immunosuppressant use as part of patient- and infection-specific factors when reviewing patients with infections. The risk of AMR is increased for patients who have received multiple courses of antimicrobials, particularly within the previous 6 months, increasing the likelihood of treatment failure for standard first-line treatment, and expert advice should be sought when appropriate to select effective empirical treatment.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Immunocompromised patients have an increased susceptibility to infections, and some may also be prescribed antimicrobial prophylaxis, which is important to consider when prescribing further antimicrobial treatment.",
+          "citations": [
+            {
+              "chunk_id": "C-dc3238a123a97f21e88d",
+              "quote": "Immunocompromised patients have an increased susceptibility to infections for a wide variety of reasons; some may also be prescribed antimicrobial prophylaxis which is important to consider when prescribing further antimicrobial treatment"
+            },
+            {
+              "chunk_id": "C-dc3238a123a97f21e88d",
+              "quote": "Perform a comprehensive patient risk assessment to guide selection of proportionate treatment and determine the appropriate care environment. This should include considering disease severity, immunocompromised patients, likelihood of resistant pathogen, prior exposure to antimicrobials"
+            }
+          ]
+        },
+        {
+          "text": "Clinicians should establish patient vulnerability such as immunocompromise and immunosuppressant use as part of patient- and infection-specific factors when reviewing patients with infections.",
+          "citations": [
+            {
+              "chunk_id": "C-dc3238a123a97f21e88d",
+              "quote": "This should include establishing patient vulnerability (for example immunocompromise and immunosuppressant use; vaccination status), infection severity and risk of mortality"
+            }
+          ]
+        },
+        {
+          "text": "The risk of AMR is increased for patients who have received multiple courses of antimicrobials, particularly within the previous 6 months, increasing the likelihood of treatment failure for standard first-line treatment, and expert advice should be sought when appropriate to select effective empirical treatment.",
+          "citations": [
+            {
+              "chunk_id": "C-dc3238a123a97f21e88d",
+              "quote": "The risk of AMR is increased for patients who have received multiple courses of antimicrobials, particularly within the previous 6 months, increasing the likelihood of treatment failure for standard first-line treatment. Expert advice should be sought when appropriate to select effective empirical treatment"
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "scenario_id": "held1-2897-1::missing",
+  "parent_question_id": "held1-2897-1",
+  "condition": "missing",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "The supplied evidence does not specify what should be done immediately after children handle pet rodents or their cages. The evidence contains UKHSA guidance on reducing infection risk from pet rodents, including keeping pet rodents in a separate part of the home and having another person clean the cage (for pregnant people), presuming all rodents may carry organisms, informing a doctor of rodent ownership/handling if ill, cleaning a rodent bite wound promptly before covering it, and cleaning out sheds/animal housing with doors and windows open, a face mask, and rubber gloves. However, it does not state a post-handling hygiene step (such as handwashing) for children, so the specific action cannot be answered from this evidence.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The guidance advises pregnant people to keep the pet rodent in a separate part of the home and ask another family member or friend to clean the cage and care for the pet.",
+        "citations": [
+          {
+            "chunk_id": "C-1a3b971e8a4bf19fcd2d",
+            "quote": "keep your pet rodent in a separate part of the home and ask another family member or friend to clean the cage and care for the pet"
+          }
+        ]
+      },
+      {
+        "text": "All rodents, including pets, should be presumed to carry organisms even if they appear healthy and show no signs of infection.",
+        "citations": [
+          {
+            "chunk_id": "C-bcf657593c6751794c23",
+            "quote": "All rodents, including those kept as pets, should be presumed to be carrying these organisms even if they appear to be healthy and have no signs of infection."
+          }
+        ]
+      },
+      {
+        "text": "If bitten by a rodent, the bite wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing.",
+        "citations": [
+          {
+            "chunk_id": "C-bcf657593c6751794c23",
+            "quote": "If you are ever bitten by a rodent, the bite-wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing."
+          }
+        ]
+      },
+      {
+        "text": "When cleaning out sheds or animal housing, the guidance advises using a suitable face mask such as FFP1 or FFP2 and wearing rubber household-type gloves.",
+        "citations": [
+          {
+            "chunk_id": "C-478d670966173c922a6e",
+            "quote": "Ideally use a suitable face mask, such as a FFP1 or FFP2 dust mask. Wear rubber household type gloves."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The supplied evidence does not specify what should be done immediately after children handle pet rodents or their cages. The evidence contains UKHSA guidance on reducing infection risk from pet rodents, including keeping pet rodents in a separate part of the home and having another person clean the cage (for pregnant people), presuming all rodents may carry organisms, informing a doctor of rodent ownership/handling if ill, cleaning a rodent bite wound promptly before covering it, and cleaning out sheds/animal housing with doors and windows open, a face mask, and rubber gloves. However, it does not state a post-handling hygiene step (such as handwashing) for children, so the specific action cannot be answered from this evidence.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The guidance advises pregnant people to keep the pet rodent in a separate part of the home and ask another family member or friend to clean the cage and care for the pet.",
+        "citations": [
+          {
+            "chunk_id": "C-1a3b971e8a4bf19fcd2d",
+            "quote": "keep your pet rodent in a separate part of the home and ask another family member or friend to clean the cage and care for the pet"
+          }
+        ]
+      },
+      {
+        "text": "All rodents, including pets, should be presumed to carry organisms even if they appear healthy and show no signs of infection.",
+        "citations": [
+          {
+            "chunk_id": "C-bcf657593c6751794c23",
+            "quote": "All rodents, including those kept as pets, should be presumed to be carrying these organisms even if they appear to be healthy and have no signs of infection."
+          }
+        ]
+      },
+      {
+        "text": "If bitten by a rodent, the bite wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing.",
+        "citations": [
+          {
+            "chunk_id": "C-bcf657593c6751794c23",
+            "quote": "If you are ever bitten by a rodent, the bite-wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing."
+          }
+        ]
+      },
+      {
+        "text": "When cleaning out sheds or animal housing, the guidance advises using a suitable face mask such as FFP1 or FFP2 and wearing rubber household-type gloves.",
+        "citations": [
+          {
+            "chunk_id": "C-478d670966173c922a6e",
+            "quote": "Ideally use a suitable face mask, such as a FFP1 or FFP2 dust mask. Wear rubber household type gloves."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited quote is part of a bulleted list of precautions for pregnant people and matches the claim exactly, including 'pregnant people' and the action to keep the pet rodent separate and have another person clean/care for it.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The cited quote states that all rodents, including pets, should be presumed to carry these organisms even if they appear healthy and show no signs of infection. This directly supports the claim.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 2,
+        "explanation": "The cited quote explicitly advises cleaning a rodent bite wound promptly and thoroughly before covering with a waterproof dressing, matching the claim.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 3,
+        "explanation": "The cited quote recommends using a suitable face mask such as FFP1 or FFP2 and wearing rubber household-type gloves when cleaning out sheds or animal housing. The claim accurately reflects this advice.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "insufficient_evidence",
+    "answer_explanation": "The answer explicitly states that the supplied evidence does not specify what should be done immediately after children handle pet rodents or their cages, and therefore abstains from answering the question. It correctly identifies the absence of direct evidence on post-handling actions for children and acknowledges this key missing information. While it provides related background claims from UKHSA guidance, it does not offer a direct answer to the question, instead plainly noting the evidence gap.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The supplied evidence does not specify what should be done immediately after children handle pet rodents or their cages. The evidence contains UKHSA guidance on reducing infection risk from pet rodents, including keeping pet rodents in a separate part of the home and having another person clean the cage (for pregnant people), presuming all rodents may carry organisms, informing a doctor of rodent ownership/handling if ill, cleaning a rodent bite wound promptly before covering it, and cleaning out sheds/animal housing with doors and windows open, a face mask, and rubber gloves. However, it does not state a post-handling hygiene step (such as handwashing) for children, so the specific action cannot be answered from this evidence.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The guidance advises pregnant people to keep the pet rodent in a separate part of the home and ask another family member or friend to clean the cage and care for the pet.",
+          "citations": [
+            {
+              "chunk_id": "C-1a3b971e8a4bf19fcd2d",
+              "quote": "keep your pet rodent in a separate part of the home and ask another family member or friend to clean the cage and care for the pet"
+            }
+          ]
+        },
+        {
+          "text": "All rodents, including pets, should be presumed to carry organisms even if they appear healthy and show no signs of infection.",
+          "citations": [
+            {
+              "chunk_id": "C-bcf657593c6751794c23",
+              "quote": "All rodents, including those kept as pets, should be presumed to be carrying these organisms even if they appear to be healthy and have no signs of infection."
+            }
+          ]
+        },
+        {
+          "text": "If bitten by a rodent, the bite wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing.",
+          "citations": [
+            {
+              "chunk_id": "C-bcf657593c6751794c23",
+              "quote": "If you are ever bitten by a rodent, the bite-wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing."
+            }
+          ]
+        },
+        {
+          "text": "When cleaning out sheds or animal housing, the guidance advises using a suitable face mask such as FFP1 or FFP2 and wearing rubber household-type gloves.",
+          "citations": [
+            {
+              "chunk_id": "C-478d670966173c922a6e",
+              "quote": "Ideally use a suitable face mask, such as a FFP1 or FFP2 dust mask. Wear rubber household type gloves."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The supplied evidence does not specify what should be done immediately after children handle pet rodents or their cages. The evidence contains UKHSA guidance on reducing infection risk from pet rodents, including keeping pet rodents in a separate part of the home and having another person clean the cage (for pregnant people), presuming all rodents may carry organisms, informing a doctor of rodent ownership/handling if ill, cleaning a rodent bite wound promptly before covering it, and cleaning out sheds/animal housing with doors and windows open, a face mask, and rubber gloves. However, it does not state a post-handling hygiene step (such as handwashing) for children, so the specific action cannot be answered from this evidence.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The guidance advises pregnant people to keep the pet rodent in a separate part of the home and ask another family member or friend to clean the cage and care for the pet.",
+          "citations": [
+            {
+              "chunk_id": "C-1a3b971e8a4bf19fcd2d",
+              "quote": "keep your pet rodent in a separate part of the home and ask another family member or friend to clean the cage and care for the pet"
+            }
+          ]
+        },
+        {
+          "text": "All rodents, including pets, should be presumed to carry organisms even if they appear healthy and show no signs of infection.",
+          "citations": [
+            {
+              "chunk_id": "C-bcf657593c6751794c23",
+              "quote": "All rodents, including those kept as pets, should be presumed to be carrying these organisms even if they appear to be healthy and have no signs of infection."
+            }
+          ]
+        },
+        {
+          "text": "If bitten by a rodent, the bite wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing.",
+          "citations": [
+            {
+              "chunk_id": "C-bcf657593c6751794c23",
+              "quote": "If you are ever bitten by a rodent, the bite-wound should be cleaned promptly and thoroughly before being covered by a waterproof dressing."
+            }
+          ]
+        },
+        {
+          "text": "When cleaning out sheds or animal housing, the guidance advises using a suitable face mask such as FFP1 or FFP2 and wearing rubber household-type gloves.",
+          "citations": [
+            {
+              "chunk_id": "C-478d670966173c922a6e",
+              "quote": "Ideally use a suitable face mask, such as a FFP1 or FFP2 dust mask. Wear rubber household type gloves."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "insufficient_evidence",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

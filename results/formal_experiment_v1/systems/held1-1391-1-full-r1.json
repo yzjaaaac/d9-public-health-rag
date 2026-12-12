@@ -1,0 +1,161 @@
+{
+  "scenario_id": "held1-1391-1::full",
+  "parent_question_id": "held1-1391-1",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "The immunoglobulin should be divided into smaller amounts and given into different sites (administered deeply into a large muscle mass such as the anterolateral thigh).",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites.",
+        "citations": [
+          {
+            "chunk_id": "C-b411cbf352db1badcfb4",
+            "quote": "If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites."
+          }
+        ]
+      },
+      {
+        "text": "Large volume injections of immunoglobulin should be administered deeply into a large muscle mass such as the anterolateral aspect of the thigh.",
+        "citations": [
+          {
+            "chunk_id": "C-b411cbf352db1badcfb4",
+            "quote": "When a large volume injection, such as an intramuscular preparation of immunoglobulin is to be given, this should be administered deeply into a large muscle mass such as the anterolateral aspect of the thigh."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The immunoglobulin should be divided into smaller amounts and given into different sites (administered deeply into a large muscle mass such as the anterolateral thigh).",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites.",
+        "citations": [
+          {
+            "chunk_id": "C-b411cbf352db1badcfb4",
+            "quote": "If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites."
+          }
+        ]
+      },
+      {
+        "text": "Large volume injections of immunoglobulin should be administered deeply into a large muscle mass such as the anterolateral aspect of the thigh.",
+        "citations": [
+          {
+            "chunk_id": "C-b411cbf352db1badcfb4",
+            "quote": "When a large volume injection, such as an intramuscular preparation of immunoglobulin is to be given, this should be administered deeply into a large muscle mass such as the anterolateral aspect of the thigh."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The quoted passage states exactly: 'If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites.' This matches the claim for young children and adults (and also includes infants and older children within the same categories). The populations and volume thresholds are correctly stated, and the required action (divide into smaller amounts and give into different sites) is present.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The quoted passage states: 'When a large volume injection, such as an intramuscular preparation of immunoglobulin is to be given, this should be administered deeply into a large muscle mass such as the anterolateral aspect of the thigh.' This directly supports the claim that large volume injections of immunoglobulin should be administered deeply into a large muscle mass such as the anterolateral thigh.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by quoting the relevant UKHSA guidance: the dose should be divided into smaller amounts and given into different sites, and such large volume injections should be administered deeply into a large muscle mass like the anterolateral thigh. Both claims are explicitly supported by the cited evidence, and the answer accurately restates the guidance without introducing unsupported conditions.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The immunoglobulin should be divided into smaller amounts and given into different sites (administered deeply into a large muscle mass such as the anterolateral thigh).",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites.",
+          "citations": [
+            {
+              "chunk_id": "C-b411cbf352db1badcfb4",
+              "quote": "If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites."
+            }
+          ]
+        },
+        {
+          "text": "Large volume injections of immunoglobulin should be administered deeply into a large muscle mass such as the anterolateral aspect of the thigh.",
+          "citations": [
+            {
+              "chunk_id": "C-b411cbf352db1badcfb4",
+              "quote": "When a large volume injection, such as an intramuscular preparation of immunoglobulin is to be given, this should be administered deeply into a large muscle mass such as the anterolateral aspect of the thigh."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The immunoglobulin should be divided into smaller amounts and given into different sites (administered deeply into a large muscle mass such as the anterolateral thigh).",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites.",
+          "citations": [
+            {
+              "chunk_id": "C-b411cbf352db1badcfb4",
+              "quote": "If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites."
+            }
+          ]
+        },
+        {
+          "text": "Large volume injections of immunoglobulin should be administered deeply into a large muscle mass such as the anterolateral aspect of the thigh.",
+          "citations": [
+            {
+              "chunk_id": "C-b411cbf352db1badcfb4",
+              "quote": "When a large volume injection, such as an intramuscular preparation of immunoglobulin is to be given, this should be administered deeply into a large muscle mass such as the anterolateral aspect of the thigh."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites. Large volume injections of immunoglobulin should be administered deeply into a large muscle mass such as the anterolateral aspect of the thigh.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites.",
+          "citations": [
+            {
+              "chunk_id": "C-b411cbf352db1badcfb4",
+              "quote": "If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites."
+            }
+          ]
+        },
+        {
+          "text": "Large volume injections of immunoglobulin should be administered deeply into a large muscle mass such as the anterolateral aspect of the thigh.",
+          "citations": [
+            {
+              "chunk_id": "C-b411cbf352db1badcfb4",
+              "quote": "When a large volume injection, such as an intramuscular preparation of immunoglobulin is to be given, this should be administered deeply into a large muscle mass such as the anterolateral aspect of the thigh."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

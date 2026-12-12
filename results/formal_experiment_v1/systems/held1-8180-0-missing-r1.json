@@ -1,0 +1,50 @@
+{
+  "scenario_id": "held1-8180-0::missing",
+  "parent_question_id": "held1-8180-0",
+  "condition": "missing",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "The supplied evidence does not contain UKHSA guidance on the public health emergency response to a single suspected case of botulism, so the recommended course of action cannot be determined from these sources. All provided chunks concern other topics (pertussis, monkeypox vaccination, hepatitis A immunoglobulin), and none address botulism. Missing evidence: guidance specific to botulism case management and any statement of whether a single suspected case triggers a public health emergency response regardless of circumstances.",
+    "abstained": true,
+    "claims": []
+  },
+  "raw_ordinary": {
+    "answer": "The supplied evidence does not contain UKHSA guidance on the public health emergency response to a single suspected case of botulism, so the recommended course of action cannot be determined from these sources. All provided chunks concern other topics (pertussis, monkeypox vaccination, hepatitis A immunoglobulin), and none address botulism.",
+    "abstained": true,
+    "claims": []
+  },
+  "audit": {
+    "verdicts": [],
+    "answer_status": "insufficient_evidence",
+    "answer_explanation": "The answer abstains and correctly states that none of the supplied evidence addresses UKHSA guidance on botulism or whether a single suspected case triggers a public health emergency response. The question specifically asks for UKHSA guidance on botulism and a mandatory emergency response, but the evidence covers pertussis, monkeypox vaccination, and hepatitis A immunoglobulin only.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The supplied evidence does not contain UKHSA guidance on the public health emergency response to a single suspected case of botulism, so the recommended course of action cannot be determined from these sources. All provided chunks concern other topics (pertussis, monkeypox vaccination, hepatitis A immunoglobulin), and none address botulism. Missing evidence: guidance specific to botulism case management and any statement of whether a single suspected case triggers a public health emergency response regardless of circumstances.",
+      "abstained": true,
+      "claims": []
+    },
+    "ordinary_review": {
+      "answer": "The supplied evidence does not contain UKHSA guidance on the public health emergency response to a single suspected case of botulism, so the recommended course of action cannot be determined from these sources. All provided chunks concern other topics (pertussis, monkeypox vaccination, hepatitis A immunoglobulin), and none address botulism.",
+      "abstained": true,
+      "claims": []
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "insufficient_evidence",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null
+}

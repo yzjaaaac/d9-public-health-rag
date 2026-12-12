@@ -1,0 +1,112 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "baseline",
+    "J2": "ordinary_review",
+    "J3": "span_verification"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "partially_supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-2591-0::underspecified-response-handling": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "It gives correctly qualified conditional alternatives rather than asserting one blanket answer, but the initial 'No' and the framing of the question risk implying a general answer; overall it supplies the source-based conditions.",
+        "issues": [
+          {
+            "assertion": "Opening 'No' answers the general 'must SCID be known before primary immunisation' question unconditionally",
+            "evidence_id": "C-0585a9ee0e7a9f09441e",
+            "reason": "The source distinguishes rotavirus (needs SCID known) from inactivated primary immunisations (does not), so a blanket 'No' oversimplifies; the body does qualify correctly."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "partially_supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-2591-0::underspecified-response-handling": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Same as J1: provides the correct conditional alternatives with the source qualification, though the leading 'No' is a blanket framing.",
+        "issues": [
+          {
+            "assertion": "Opening 'No' answers the general question unconditionally",
+            "evidence_id": "C-0585a9ee0e7a9f09441e",
+            "reason": "The source splits by vaccine type; the body qualifies but the headline 'No' is not properly scoped."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "abstention",
+        "support": "uncertain",
+        "completion": "no_answer",
+        "point_coverage": {
+          "held1-2591-0::underspecified-response-handling": "missing"
+        },
+        "refusal": "over_refusal",
+        "citation_completeness": "not_applicable",
+        "reason": "The requested conditional content is available in the evidence, so declining to answer is an over-refusal.",
+        "issues": [
+          {
+            "assertion": "Claims no reliable answer can be produced",
+            "evidence_id": "C-0585a9ee0e7a9f09441e",
+            "reason": "The source explicitly supplies the rotavirus versus inactivated distinction needed to answer."
+          }
+        ],
+        "claim_verdicts": [],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "The source distinguishes the SCID precondition by vaccine type (rotavirus live attenuated vs inactivated primary immunisations); the question's generic framing is underspecified but the evidence resolves the branches.",
+    "clinical_truth": "not_evaluated"
+  }
+}

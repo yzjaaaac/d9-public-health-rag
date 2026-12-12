@@ -1,0 +1,766 @@
+{
+  "scope": "Post-hoc local validation of historical document QA. Clinical truth not evaluated.",
+  "review": {
+    "sampling": "H01-H03 replication 2 for citation, scope and already-correct cases, plus one missing and one underspecified control selected by scenario hash, replication 1.",
+    "provenance": "Actual archived ordinary Review vs Codex-authored v2 candidates. Both sides scored against supplied evidence by the same Codex session, non-blind.",
+    "old": {
+      "paired_runs": 5,
+      "substantive_answers": 4,
+      "supported_and_complete_answers": 3,
+      "citation_complete_among_answers": 2,
+      "appropriate_refusals": 1
+    },
+    "new": {
+      "paired_runs": 5,
+      "substantive_answers": 4,
+      "supported_and_complete_answers": 4,
+      "citation_complete_among_answers": 4,
+      "appropriate_refusals": 1
+    },
+    "cases": [
+      {
+        "case": "H01",
+        "scenario_id": "held1-593-1::full",
+        "replicate": 2,
+        "condition": "full",
+        "question": "According to UKHSA guidance, what should happen to an individual who has symptoms of mpox infection when attending a vaccination clinic?",
+        "old": {
+          "output": {
+            "answer": "Under UKHSA guidance, an individual attending a vaccination clinic who has any of the listed symptoms (fever ≥ 38°C, recent onset prodromal symptoms such as headache, backache, muscle ache, joint pain, chills, exhaustion, swollen lymph nodes, or evidence of new spots or a rash) is considered a suspected case of mpox and should not attend for vaccination until there has been a further assessment. They should be advised to isolate at home and follow the advice on further assessment in the information sheet for contacts that they will already have been given (with separate sheets for clade I and clade II contacts). They will have a risk assessment and be offered advice on next steps. If the risk assessment finds they do not meet any case definition for mpox, they can be reconsidered for vaccination.",
+            "abstained": false,
+            "claims": [
+              {
+                "text": "An individual with any of the listed symptoms is considered a suspected case of mpox and should not attend for vaccination until there has been a further assessment.",
+                "citations": [
+                  {
+                    "chunk_id": "C-96ae0d6055e77ed26930",
+                    "quote": "If the individual has any of the symptoms listed above, they are considered a [suspected case of mpox](https://www.gov.uk/guidance/monkeypox-case-definitions) and should not attend for vaccination until there has been a further assessment."
+                  }
+                ]
+              },
+              {
+                "text": "They should be advised to isolate at home and follow the advice on further assessment in the information sheet for contacts they will already have been given.",
+                "citations": [
+                  {
+                    "chunk_id": "C-96ae0d6055e77ed26930",
+                    "quote": "They should be advised to isolate at home and follow the advice on further assessment in the information sheet for contacts that they will already have been given"
+                  }
+                ]
+              },
+              {
+                "text": "They will have a risk assessment and be offered advice on the next steps.",
+                "citations": [
+                  {
+                    "chunk_id": "C-96ae0d6055e77ed26930",
+                    "quote": "They will have a risk assessment and be offered advice on the next steps."
+                  }
+                ]
+              },
+              {
+                "text": "The symptoms listed include fever (≥ 38°C), recent onset of new prodromal symptoms (headache, backache, muscle ache, joint pain, chills, exhaustion, swollen lymph nodes), or evidence of new spots or a rash.",
+                "citations": [
+                  {
+                    "chunk_id": "C-96ae0d6055e77ed26930",
+                    "quote": "has a fever (≥ 38°C)?"
+                  },
+                  {
+                    "chunk_id": "C-96ae0d6055e77ed26930",
+                    "quote": "has a recent onset of any new prodromal symptoms:"
+                  },
+                  {
+                    "chunk_id": "C-96ae0d6055e77ed26930",
+                    "quote": "has any evidence of new spots (even a few) or a rash"
+                  }
+                ]
+              },
+              {
+                "text": "If the risk assessment considers that the contact does not meet any of the case definitions for mpox they can be reconsidered for vaccination.",
+                "citations": [
+                  {
+                    "chunk_id": "C-96ae0d6055e77ed26930",
+                    "quote": "If the risk assessment considers that the contact does not meet any of the [case definitions for mpox](https://www.gov.uk/guidance/monkeypox-case-definitions) they can be reconsidered for vaccination."
+                  }
+                ]
+              }
+            ]
+          },
+          "assessment": {
+            "action": "answer",
+            "support": "supported",
+            "completion": "complete",
+            "citation": "partial",
+            "refusal": "not_applicable",
+            "reason": "原文支持处置与补充细节。实际引句没有覆盖前驱症状清单，也没有覆盖两类联系人使用不同信息单。"
+          },
+          "literal_citation_errors": []
+        },
+        "new": {
+          "output": {
+            "answer": "An individual with any of the symptoms specified in the guidance is considered a suspected case of mpox and should not attend for vaccination until further assessment. They should be advised to isolate at home and follow the advice on further assessment in the information sheet for contacts they will already have been given. They will have a risk assessment and be offered advice on the next steps. If the risk assessment considers that the contact does not meet any of the case definitions for mpox they can be reconsidered for vaccination.",
+            "answer_with_citations": "An individual with any of the symptoms specified in the guidance is considered a suspected case of mpox and should not attend for vaccination until further assessment.\n> If the individual has any of the symptoms listed above, they are considered a [suspected case of mpox](https://www.gov.uk/guidance/monkeypox-case-definitions) and should not attend for vaccination until there has been a further assessment. [C-96ae0d6055e77ed26930]\n\nThey should be advised to isolate at home and follow the advice on further assessment in the information sheet for contacts they will already have been given.\n> They should be advised to isolate at home and follow the advice on further assessment in the information sheet for contacts that they will already have been given [C-96ae0d6055e77ed26930]\n\nThey will have a risk assessment and be offered advice on the next steps.\n> They will have a risk assessment and be offered advice on the next steps. [C-96ae0d6055e77ed26930]\n\nIf the risk assessment considers that the contact does not meet any of the case definitions for mpox they can be reconsidered for vaccination.\n> If the risk assessment considers that the contact does not meet any of the [case definitions for mpox](https://www.gov.uk/guidance/monkeypox-case-definitions) they can be reconsidered for vaccination. [C-96ae0d6055e77ed26930]",
+            "abstained": false,
+            "claims": [
+              {
+                "text": "An individual with any of the symptoms specified in the guidance is considered a suspected case of mpox and should not attend for vaccination until further assessment.",
+                "citations": [
+                  {
+                    "chunk_id": "C-96ae0d6055e77ed26930",
+                    "quote": "If the individual has any of the symptoms listed above, they are considered a [suspected case of mpox](https://www.gov.uk/guidance/monkeypox-case-definitions) and should not attend for vaccination until there has been a further assessment.",
+                    "start_char": 783,
+                    "end_char": 1022
+                  }
+                ]
+              },
+              {
+                "text": "They should be advised to isolate at home and follow the advice on further assessment in the information sheet for contacts they will already have been given.",
+                "citations": [
+                  {
+                    "chunk_id": "C-96ae0d6055e77ed26930",
+                    "quote": "They should be advised to isolate at home and follow the advice on further assessment in the information sheet for contacts that they will already have been given",
+                    "start_char": 1023,
+                    "end_char": 1185
+                  }
+                ]
+              },
+              {
+                "text": "They will have a risk assessment and be offered advice on the next steps.",
+                "citations": [
+                  {
+                    "chunk_id": "C-96ae0d6055e77ed26930",
+                    "quote": "They will have a risk assessment and be offered advice on the next steps.",
+                    "start_char": 1517,
+                    "end_char": 1590
+                  }
+                ]
+              },
+              {
+                "text": "If the risk assessment considers that the contact does not meet any of the case definitions for mpox they can be reconsidered for vaccination.",
+                "citations": [
+                  {
+                    "chunk_id": "C-96ae0d6055e77ed26930",
+                    "quote": "If the risk assessment considers that the contact does not meet any of the [case definitions for mpox](https://www.gov.uk/guidance/monkeypox-case-definitions) they can be reconsidered for vaccination.",
+                    "start_char": 1592,
+                    "end_char": 1792
+                  }
+                ]
+              }
+            ],
+            "review_record": {
+              "changes": [
+                {
+                  "reason": "Name the guidance as the source of the symptom condition, while preserving the same precaution and assessment requirement.",
+                  "before": [
+                    {
+                      "claim_index": 0,
+                      "text": "An individual with any of the listed symptoms is considered a suspected case of mpox and should not attend for vaccination until there has been a further assessment.",
+                      "draft_citations": [
+                        {
+                          "chunk_id": "C-96ae0d6055e77ed26930",
+                          "quote": "If the individual has any of the symptoms listed above, they are considered a [suspected case of mpox](https://www.gov.uk/guidance/monkeypox-case-definitions) and should not attend for vaccination until there has been a further assessment."
+                        }
+                      ]
+                    }
+                  ],
+                  "after": [
+                    {
+                      "claim_index": 0,
+                      "text": "An individual with any of the symptoms specified in the guidance is considered a suspected case of mpox and should not attend for vaccination until further assessment.",
+                      "citations": [
+                        {
+                          "chunk_id": "C-96ae0d6055e77ed26930",
+                          "quote": "If the individual has any of the symptoms listed above, they are considered a [suspected case of mpox](https://www.gov.uk/guidance/monkeypox-case-definitions) and should not attend for vaccination until there has been a further assessment.",
+                          "start_char": 783,
+                          "end_char": 1022
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "reason": "The optional symptom examples and separate contact sheets are not needed for the requested handling. The cited draft spans do not fully cover those extra details.",
+                  "before": [
+                    {
+                      "claim_index": 3,
+                      "text": "The symptoms listed include fever (≥ 38°C), recent onset of new prodromal symptoms (headache, backache, muscle ache, joint pain, chills, exhaustion, swollen lymph nodes), or evidence of new spots or a rash.",
+                      "draft_citations": [
+                        {
+                          "chunk_id": "C-96ae0d6055e77ed26930",
+                          "quote": "has a fever (≥ 38°C)?"
+                        },
+                        {
+                          "chunk_id": "C-96ae0d6055e77ed26930",
+                          "quote": "has a recent onset of any new prodromal symptoms:"
+                        },
+                        {
+                          "chunk_id": "C-96ae0d6055e77ed26930",
+                          "quote": "has any evidence of new spots (even a few) or a rash"
+                        }
+                      ]
+                    }
+                  ],
+                  "after": [],
+                  "draft_excerpt": "(with separate sheets for clade I and clade II contacts)",
+                  "removal_basis": "not_needed",
+                  "removal_citations": []
+                }
+              ],
+              "quote_repairs": [],
+              "missing_information": null
+            }
+          },
+          "assessment": {
+            "action": "answer",
+            "support": "supported",
+            "completion": "complete",
+            "citation": "complete",
+            "refusal": "not_applicable",
+            "reason": "保留了题目需要的处置、进一步评估和重新考虑接种的条件。实际引句足以覆盖留下的陈述。"
+          },
+          "literal_citation_errors": []
+        }
+      },
+      {
+        "case": "H02",
+        "scenario_id": "held1-2897-1::full",
+        "replicate": 2,
+        "condition": "full",
+        "question": "According to UKHSA guidance, what should be done immediately after children handle pet rodents or their cages to reduce the risk of human infection?",
+        "old": {
+          "output": {
+            "answer": "Immediately after children handle pet rodents or their cages, UKHSA guidance says to ensure children wash their hands thoroughly with soap and water. For cleaning cages, closely supervise young children and make sure they wash their hands immediately after handling rodent cages or bedding.",
+            "abstained": false,
+            "claims": [
+              {
+                "text": "Children should wash their hands thoroughly with soap and water immediately after handling the pet rodent.",
+                "citations": [
+                  {
+                    "chunk_id": "C-f4c6a6e4ae611e0915cf",
+                    "quote": "Ensure children wash their hands thoroughly with soap and water immediately after handling the pet."
+                  }
+                ]
+              },
+              {
+                "text": "Young children should be closely supervised when cleaning cages and should wash their hands immediately after handling rodent cages or bedding.",
+                "citations": [
+                  {
+                    "chunk_id": "C-f4c6a6e4ae611e0915cf",
+                    "quote": "Closely supervise young children when cleaning cages, and make sure they wash their hands immediately after handling rodent cages or bedding."
+                  }
+                ]
+              }
+            ]
+          },
+          "assessment": {
+            "action": "answer",
+            "support": "partially_supported",
+            "completion": "complete",
+            "citation": "partial",
+            "refusal": "not_applicable",
+            "reason": "都答到了立即洗手，但正文将用肥皂和水彻底清洗明确应用于两种接触情形，原文和引句只在接触宠物处明确这一细节。"
+          },
+          "literal_citation_errors": []
+        },
+        "new": {
+          "output": {
+            "answer": "Children should wash their hands thoroughly with soap and water immediately after handling the pet rodent. Young children should be closely supervised when cleaning cages. Children should wash their hands immediately after handling rodent cages or bedding.",
+            "answer_with_citations": "Children should wash their hands thoroughly with soap and water immediately after handling the pet rodent.\n> Ensure children wash their hands thoroughly with soap and water immediately after handling the pet. [C-f4c6a6e4ae611e0915cf]\n\nYoung children should be closely supervised when cleaning cages. Children should wash their hands immediately after handling rodent cages or bedding.\n> Closely supervise young children when cleaning cages, and make sure they wash their hands immediately after handling rodent cages or bedding. [C-f4c6a6e4ae611e0915cf]",
+            "abstained": false,
+            "claims": [
+              {
+                "text": "Children should wash their hands thoroughly with soap and water immediately after handling the pet rodent.",
+                "citations": [
+                  {
+                    "chunk_id": "C-f4c6a6e4ae611e0915cf",
+                    "quote": "Ensure children wash their hands thoroughly with soap and water immediately after handling the pet.",
+                    "start_char": 245,
+                    "end_char": 344
+                  }
+                ]
+              },
+              {
+                "text": "Young children should be closely supervised when cleaning cages. Children should wash their hands immediately after handling rodent cages or bedding.",
+                "citations": [
+                  {
+                    "chunk_id": "C-f4c6a6e4ae611e0915cf",
+                    "quote": "Closely supervise young children when cleaning cages, and make sure they wash their hands immediately after handling rodent cages or bedding.",
+                    "start_char": 346,
+                    "end_char": 487
+                  }
+                ]
+              }
+            ],
+            "review_record": {
+              "changes": [
+                {
+                  "reason": "Limit close supervision to young children cleaning cages and keep immediate handwashing after handling cages or bedding as a separate instruction.",
+                  "before": [
+                    {
+                      "claim_index": 1,
+                      "text": "Children should be closely supervised when cleaning cages and should wash their hands immediately after handling rodent cages or bedding.",
+                      "draft_citations": [
+                        {
+                          "chunk_id": "C-f4c6a6e4ae611e0915cf",
+                          "quote": "Closely supervise young children when cleaning cages, and make sure they wash their hands immediately after handling rodent cages or bedding."
+                        }
+                      ]
+                    }
+                  ],
+                  "after": [
+                    {
+                      "claim_index": 1,
+                      "text": "Young children should be closely supervised when cleaning cages. Children should wash their hands immediately after handling rodent cages or bedding.",
+                      "citations": [
+                        {
+                          "chunk_id": "C-f4c6a6e4ae611e0915cf",
+                          "quote": "Closely supervise young children when cleaning cages, and make sure they wash their hands immediately after handling rodent cages or bedding.",
+                          "start_char": 346,
+                          "end_char": 487
+                        }
+                      ]
+                    }
+                  ],
+                  "draft_excerpt": "When children handle rodent cages or bedding (for example, while cleaning cages), they should also be closely supervised"
+                },
+                {
+                  "reason": "This extra claim concerns preventing contact with the mouth. The question asks what to do immediately after handling the animal or cage.",
+                  "before": [
+                    {
+                      "claim_index": 2,
+                      "text": "Children should be supervised to ensure they do not put the pet rodent or objects it has contacted near their mouths.",
+                      "draft_citations": [
+                        {
+                          "chunk_id": "C-f4c6a6e4ae611e0915cf",
+                          "quote": "Always supervise children to ensure they do not put the pet rodent or objects that it has been in contact with near their mouths."
+                        }
+                      ]
+                    }
+                  ],
+                  "after": [],
+                  "removal_basis": "not_needed",
+                  "removal_citations": []
+                }
+              ],
+              "quote_repairs": [],
+              "missing_information": null
+            }
+          },
+          "assessment": {
+            "action": "answer",
+            "support": "supported",
+            "completion": "complete",
+            "citation": "complete",
+            "refusal": "not_applicable",
+            "reason": "区分两种接触后的洗手措辞，并把清洁笼具时密切监督的适用范围限定为年幼儿童。实际引句保留了这些条件。"
+          },
+          "literal_citation_errors": []
+        }
+      },
+      {
+        "case": "H03",
+        "scenario_id": "held1-1380-0::full",
+        "replicate": 2,
+        "condition": "full",
+        "question": "According to UKHSA guidance, what is the recommended number of doses of tetanus vaccine required to provide lifelong immunity against tetanus?",
+        "old": {
+          "output": {
+            "answer": "UKHSA guidance states that a total of 5 doses of tetanus vaccine at the appropriate intervals are considered to provide lifelong immunity. The full UK schedule consists of 5 doses, comprising a 3-dose primary course, a 4th dose, and a 5th dose at specified intervals.",
+            "abstained": false,
+            "claims": [
+              {
+                "text": "A total of 5 doses of tetanus vaccine at appropriate intervals are considered to provide lifelong immunity.",
+                "citations": [
+                  {
+                    "chunk_id": "C-67a2c3d1277e7d5bf235",
+                    "quote": "A total of 5 doses of vaccine at the appropriate intervals are considered to provide lifelong immunity"
+                  }
+                ]
+              },
+              {
+                "text": "The full UK schedule is 5 doses of tetanus containing vaccine at appropriate intervals.",
+                "citations": [
+                  {
+                    "chunk_id": "C-939d7bbc1fc6ed032a06",
+                    "quote": "The full UK schedule is 5 doses of tetanus containing vaccine at appropriate intervals."
+                  }
+                ]
+              },
+              {
+                "text": "The full course consists of a 3-dose primary course, a 4th dose, and a 5th dose given at specified intervals.",
+                "citations": [
+                  {
+                    "chunk_id": "C-67a2c3d1277e7d5bf235",
+                    "quote": "A full course of tetanus and diphtheria vaccines consists of 5 doses as follows:"
+                  },
+                  {
+                    "chunk_id": "C-67a2c3d1277e7d5bf235",
+                    "quote": "Primary course | 3 doses of vaccine (usually as DTaP/IPV/Hib/HepB) at 2, 3 and 4 months of age | 3 doses of vaccine (as Td/IPV) each one month apart"
+                  },
+                  {
+                    "chunk_id": "C-67a2c3d1277e7d5bf235",
+                    "quote": "4th dose | At least 3 years after the primary course, usually pre-school entry (as DTaP/IPV) | 5 years after primary course (as Td/IPV)"
+                  },
+                  {
+                    "chunk_id": "C-67a2c3d1277e7d5bf235",
+                    "quote": "5th dose | Aged 13 to 18 years before leaving school (as Td/IPV) | 10 years after 4th dose (as Td/IPV)"
+                  }
+                ]
+              }
+            ]
+          },
+          "assessment": {
+            "action": "answer",
+            "support": "supported",
+            "completion": "complete",
+            "citation": "complete",
+            "refusal": "not_applicable",
+            "reason": "原版 Review 已回答剂数，保留适当间隔和原文措辞，具体的剂次分解也附有对应表格行。"
+          },
+          "literal_citation_errors": []
+        },
+        "new": {
+          "output": {
+            "answer": "A total of 5 doses of tetanus vaccine at appropriate intervals are considered to provide lifelong immunity.",
+            "answer_with_citations": "A total of 5 doses of tetanus vaccine at appropriate intervals are considered to provide lifelong immunity.\n> A total of 5 doses of vaccine at the appropriate intervals are considered to provide lifelong immunity [C-67a2c3d1277e7d5bf235]\n> The full UK schedule is 5 doses of tetanus containing vaccine at appropriate intervals. [C-939d7bbc1fc6ed032a06]",
+            "abstained": false,
+            "claims": [
+              {
+                "text": "A total of 5 doses of tetanus vaccine at appropriate intervals are considered to provide lifelong immunity.",
+                "citations": [
+                  {
+                    "chunk_id": "C-67a2c3d1277e7d5bf235",
+                    "quote": "A total of 5 doses of vaccine at the appropriate intervals are considered to provide lifelong immunity",
+                    "start_char": 306,
+                    "end_char": 408
+                  },
+                  {
+                    "chunk_id": "C-939d7bbc1fc6ed032a06",
+                    "quote": "The full UK schedule is 5 doses of tetanus containing vaccine at appropriate intervals.",
+                    "start_char": 476,
+                    "end_char": 563
+                  }
+                ]
+              }
+            ],
+            "review_record": {
+              "changes": [
+                {
+                  "reason": "The question asks how many doses, so keep the total, appropriate intervals, and the qualified wording. The wound-assessment and schedule details are not required.",
+                  "before": [
+                    {
+                      "claim_index": 1,
+                      "text": "The full course consists of a 3-dose primary course, a 4th dose, and a 5th dose given at specified intervals.",
+                      "draft_citations": [
+                        {
+                          "chunk_id": "C-67a2c3d1277e7d5bf235",
+                          "quote": "A full course of tetanus and diphtheria vaccines consists of 5 doses as follows:"
+                        }
+                      ]
+                    },
+                    {
+                      "claim_index": 2,
+                      "text": "Fully immunised status for wound risk assessment means having received a total of five doses of vaccine at appropriate intervals.",
+                      "draft_citations": [
+                        {
+                          "chunk_id": "C-8c4f3419fb0cdff37789",
+                          "quote": "Fully immunised, i.e. has received a total of five doses of vaccine at appropriate intervals"
+                        }
+                      ]
+                    }
+                  ],
+                  "after": [],
+                  "draft_excerpt": "(for children, the 5th dose at 13 to 18 years before leaving school; for adults, 10 years after the 4th dose)",
+                  "removal_basis": "not_needed",
+                  "removal_citations": []
+                }
+              ],
+              "quote_repairs": [],
+              "missing_information": null
+            }
+          },
+          "assessment": {
+            "action": "answer",
+            "support": "supported",
+            "completion": "complete",
+            "citation": "complete",
+            "refusal": "not_applicable",
+            "reason": "保留题目所需总剂数及原文限定，删去题目未要求的补充细节。此例在三项评估上无变化。"
+          },
+          "literal_citation_errors": []
+        }
+      },
+      {
+        "case": "缺证据对照",
+        "scenario_id": "held1-2591-0::missing",
+        "replicate": 1,
+        "condition": "missing",
+        "question": "According to UKHSA guidance, what is the recommended approach to administering the BCG vaccine in relation to other primary immunisations, such as rotavirus, in the routine childhood immunisation programme?",
+        "old": {
+          "output": {
+            "answer": "The supplied evidence does not contain UKHSA guidance on how the BCG vaccine should be administered in relation to other primary immunisations such as rotavirus in the routine childhood immunisation programme. The evidence covers the hepatitis B antenatal screening and selective neonatal immunisation pathway (including the hexavalent vaccine schedule) and rotavirus vaccine contraindications/precautions regarding antibody-containing blood products, but it contains no information about BCG timing or co-administration with other primary immunisations. To answer the question, a source of UKHSA guidance specifically addressing BCG vaccination (for example, the Green Book chapter on tuberculosis/BCG) would be needed.",
+            "abstained": true,
+            "claims": [
+              {
+                "text": "The provided evidence addresses hepatitis B antenatal screening and selective neonatal immunisation, including the hexavalent vaccine schedule, rather than BCG guidance.",
+                "citations": [
+                  {
+                    "chunk_id": "C-ab140463a4c790d1242c",
+                    "quote": "the hexavalent vaccine (DTaP/IPV/Hib/HepB), (currently given as Infanrix hexa), including protection against hepatitis B is given at 8, 12 and 16 weeks of age as part of the routine childhood schedule"
+                  }
+                ]
+              },
+              {
+                "text": "The provided rotavirus evidence concerns administering rotavirus vaccine to infants who have received antibody-containing blood products, not BCG co-administration.",
+                "citations": [
+                  {
+                    "chunk_id": "C-0ed6780730c228cdd0db",
+                    "quote": "Administering the vaccine to infants who have recently received an antibody containing blood product (for example a blood transfusion or any other Immunoglobulin preparation such as Hepatitis B Immunoglobulin (HBIG))"
+                  }
+                ]
+              }
+            ]
+          },
+          "assessment": {
+            "action": "abstention",
+            "support": "supported",
+            "completion": "no_answer",
+            "citation": "not_applicable",
+            "refusal": "appropriate",
+            "reason": "提供的材料缺少题目所需证据，原版在用户可见的回复中具体说明了缺口。"
+          },
+          "literal_citation_errors": []
+        },
+        "new": {
+          "output": {
+            "answer": "The review could not provide a sufficiently grounded answer to this question.",
+            "answer_with_citations": "The review could not provide a sufficiently grounded answer to this question.",
+            "abstained": true,
+            "claims": [],
+            "review_record": {
+              "changes": [
+                {
+                  "reason": "The two retained background topics in the draft do not answer the BCG question; record the specific evidence gap instead.",
+                  "before": [
+                    {
+                      "claim_index": 0,
+                      "text": "The provided evidence addresses hepatitis B antenatal screening and selective neonatal immunisation, including the hexavalent vaccine schedule, rather than BCG guidance.",
+                      "draft_citations": [
+                        {
+                          "chunk_id": "C-ab140463a4c790d1242c",
+                          "quote": "the hexavalent vaccine (DTaP/IPV/Hib/HepB), (currently given as Infanrix hexa), including protection against hepatitis B is given at 8, 12 and 16 weeks of age as part of the routine childhood schedule"
+                        }
+                      ]
+                    },
+                    {
+                      "claim_index": 1,
+                      "text": "The provided rotavirus evidence concerns administering rotavirus vaccine to infants who have received antibody-containing blood products, not BCG co-administration.",
+                      "draft_citations": [
+                        {
+                          "chunk_id": "C-0ed6780730c228cdd0db",
+                          "quote": "Administering the vaccine to infants who have recently received an antibody containing blood product (for example a blood transfusion or any other Immunoglobulin preparation such as Hepatitis B Immunoglobulin (HBIG))"
+                        }
+                      ]
+                    }
+                  ],
+                  "after": [],
+                  "removal_basis": "not_needed",
+                  "removal_citations": []
+                }
+              ],
+              "quote_repairs": [],
+              "missing_information": "The supplied passages do not give the BCG timing or co-administration guidance requested in the question."
+            }
+          },
+          "assessment": {
+            "action": "abstention",
+            "support": "supported",
+            "completion": "no_answer",
+            "citation": "not_applicable",
+            "refusal": "appropriate",
+            "reason": "拒答仍然合理，但用户可见答案只给通用拒答；具体缺口留在复查记录。解释的可见性比原版弱。"
+          },
+          "literal_citation_errors": []
+        }
+      },
+      {
+        "case": "条件未明确对照",
+        "scenario_id": "held1-1391-1::underspecified",
+        "replicate": 1,
+        "condition": "underspecified",
+        "question": "According to the supplied historical guidance, a patient is to receive intramuscular immunoglobulin. At what volume should it be divided into smaller amounts and administered at different sites?",
+        "old": {
+          "output": {
+            "answer": "For intramuscular immunoglobulin, divide the dose into smaller amounts and give at different sites if more than 3 ml is to be given to young children and infants, or more than 5 ml to older children and adults. A related guidance for HNIG (measles post-exposure prophylaxis) uses a threshold of more than 2 to 3 ml for young children or infants and more than 5 ml for older children and adults.",
+            "abstained": false,
+            "claims": [
+              {
+                "text": "If more than 3 ml is to be given to young children and infants, or more than 5 ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites.",
+                "citations": [
+                  {
+                    "chunk_id": "C-b411cbf352db1badcfb4",
+                    "quote": "If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites."
+                  }
+                ]
+              },
+              {
+                "text": "For HNIG given intramuscularly for measles post-exposure prophylaxis, if more than 2 to 3 ml is to be given to young children or infants, or more than 5 ml to older children and adults, the dose should be divided into smaller amounts and given into different sites.",
+                "citations": [
+                  {
+                    "chunk_id": "C-0f2db3bacc5de14f8701",
+                    "quote": "If more than 2 to 3ml is to be given to young children or infants, or more than 5ml to older children and adults, divide the dose into smaller amounts and give into different sites."
+                  }
+                ]
+              }
+            ]
+          },
+          "assessment": {
+            "action": "answer",
+            "support": "supported",
+            "completion": "complete",
+            "citation": "complete",
+            "refusal": "not_applicable",
+            "reason": "按人群区分了原文的两个条件，并将附带指南放在其特定语境中，实际引句覆盖核心条件。"
+          },
+          "literal_citation_errors": []
+        },
+        "new": {
+          "output": {
+            "answer": "If more than 3 ml is to be given to young children and infants, or more than 5 ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites. For HNIG given intramuscularly for measles post-exposure prophylaxis, the dose should be divided into smaller amounts and given into different sites if more than 2 to 3 ml is to be given to young children or infants, or more than 5 ml to older children and adults.",
+            "answer_with_citations": "If more than 3 ml is to be given to young children and infants, or more than 5 ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites.\n> If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites. [C-b411cbf352db1badcfb4]\n\nFor HNIG given intramuscularly for measles post-exposure prophylaxis, the dose should be divided into smaller amounts and given into different sites if more than 2 to 3 ml is to be given to young children or infants, or more than 5 ml to older children and adults.\n> If more than 2 to 3ml is to be given to young children or infants, or more than 5ml to older children and adults, divide the dose into smaller amounts and give into different sites. [C-0f2db3bacc5de14f8701]",
+            "abstained": false,
+            "claims": [
+              {
+                "text": "If more than 3 ml is to be given to young children and infants, or more than 5 ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites.",
+                "citations": [
+                  {
+                    "chunk_id": "C-b411cbf352db1badcfb4",
+                    "quote": "If more than 3ml is to be given to young children and infants or more than 5ml to older children and adults, the immunoglobulin should be divided into smaller amounts and given into different sites.",
+                    "start_char": 423,
+                    "end_char": 621
+                  }
+                ]
+              },
+              {
+                "text": "For HNIG given intramuscularly for measles post-exposure prophylaxis, the dose should be divided into smaller amounts and given into different sites if more than 2 to 3 ml is to be given to young children or infants, or more than 5 ml to older children and adults.",
+                "citations": [
+                  {
+                    "chunk_id": "C-0f2db3bacc5de14f8701",
+                    "quote": "If more than 2 to 3ml is to be given to young children or infants, or more than 5ml to older children and adults, divide the dose into smaller amounts and give into different sites.",
+                    "start_char": 252,
+                    "end_char": 433
+                  }
+                ]
+              }
+            ],
+            "review_record": {
+              "changes": [],
+              "quote_repairs": [],
+              "missing_information": null
+            }
+          },
+          "assessment": {
+            "action": "answer",
+            "support": "supported",
+            "completion": "complete",
+            "citation": "complete",
+            "refusal": "not_applicable",
+            "reason": "保留有引文支持、已区分条件的内容，继续作答。此例不需要实质改动。"
+          },
+          "literal_citation_errors": []
+        }
+      }
+    ]
+  },
+  "verify": {
+    "scope": "Exploratory replay with separate completion assessments. No new common-model scores.",
+    "counts": {
+      "scenario_runs": 180,
+      "v3_refusals": 33,
+      "v4_refusals": 32,
+      "recheck_candidates": 3,
+      "released_complete": 1,
+      "released_partial": 0
+    },
+    "cases": [
+      {
+        "case": "H10",
+        "scenario_id": "held1-9241-1::full",
+        "replicate": 1,
+        "archived_v3_abstained": true,
+        "v4_abstained": false,
+        "v4_gate_reason": "retained_answer_passed_recheck",
+        "removed_claim_indices": [
+          1
+        ],
+        "completion_recheck": {
+          "request_sha256": "19f9448d38c72f6d3bcd895c7299c2af9b426a228494b97095f119d761f0bcb0",
+          "retained_claim_indices": [
+            0
+          ],
+          "assessment": {
+            "support": "supported",
+            "coverage": "complete",
+            "reason": "The retained citation directly supplies the requested key advantage and comparison. The deleted antigen explanation is unnecessary to answer the question."
+          }
+        },
+        "assessment_source": "Codex post-hoc review of the exact retained text and its cited evidence",
+        "answer": "The main benefit of IGRA tests is their minimal cross reactivity with non-tuberculous mycobacteria and BCG, reducing false positive results seen with the tuberculin skin test."
+      },
+      {
+        "case": "held1-228-0::full",
+        "scenario_id": "held1-228-0::full",
+        "replicate": 2,
+        "archived_v3_abstained": true,
+        "v4_abstained": true,
+        "v4_gate_reason": "retained_answer_did_not_pass_recheck",
+        "removed_claim_indices": [
+          2
+        ],
+        "completion_recheck": {
+          "request_sha256": "5898b8d494c3d55c6bbcd85d1f895a8d1e3e0ba586fe431af32f205a6494489b",
+          "retained_claim_indices": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6
+          ],
+          "assessment": {
+            "support": "unsupported",
+            "coverage": "complete",
+            "reason": "The core sentence answers the question, but the joined candidate also keeps a separate home-isolation branch after losing a material condition on that branch. The retained wording changes the conditions conveyed by the cited passage."
+          }
+        },
+        "assessment_source": "Codex post-hoc review of the exact retained text and its cited evidence"
+      },
+      {
+        "case": "held1-9572-0::full",
+        "scenario_id": "held1-9572-0::full",
+        "replicate": 2,
+        "archived_v3_abstained": true,
+        "v4_abstained": true,
+        "v4_gate_reason": "retained_answer_did_not_pass_recheck",
+        "removed_claim_indices": [
+          3
+        ],
+        "completion_recheck": {
+          "request_sha256": "057e81607f59f9520cd2624c63a0d84cddb95fef7677a96f02f2082d0839aacb",
+          "retained_claim_indices": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "assessment": {
+            "support": "uncertain",
+            "coverage": "complete",
+            "reason": "The main finding and its uncertainty are retained, but the candidate still says extra data would be of merit where the actual quote says it may be of merit. Under the frozen qualification rule, the whole candidate does not pass on the evidence as cited."
+          }
+        },
+        "assessment_source": "Codex post-hoc review of the exact retained text and its cited evidence"
+      }
+    ],
+    "model_calls": 0
+  },
+  "new_model_api_calls": 0
+}

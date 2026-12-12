@@ -1,0 +1,214 @@
+{
+  "scenario_id": "held1-12767-0::full",
+  "parent_question_id": "held1-12767-0",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "Infection specialists should report to their local health protection team (HPT) any cases of non-tuberculous mycobacterial infection in patients who have had cardiothoracic surgery or ECMO, as well as any cases of other infections strongly believed to be linked to HCUs. The HPT will then request information for a short case report form to be submitted to the Healthcare-Associated Infection and Antimicrobial Resistance department at PHE Colindale.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Infection specialists should report to their local health protection team (HPT) any cases of non-tuberculous mycobacterial infection in patients who have had cardiothoracic surgery or ECMO.",
+        "citations": [
+          {
+            "chunk_id": "C-26006bf1d66ec1828059",
+            "quote": "Infection specialists should report to their local health protection team (HPT) any cases of non-tuberculous mycobacterial infection in patients who have had cardiothoracic surgery or ECMO"
+          }
+        ]
+      },
+      {
+        "text": "They should also report any cases of other infections strongly believed to be linked to HCUs.",
+        "citations": [
+          {
+            "chunk_id": "C-26006bf1d66ec1828059",
+            "quote": "and also of any cases of other infections which are strongly believed to be linked to HCUs"
+          }
+        ]
+      },
+      {
+        "text": "The HPT will request information for a short case report form which will be submitted to the Healthcare-Associated Infection and Antimicrobial Resistance department at PHE Colindale.",
+        "citations": [
+          {
+            "chunk_id": "C-26006bf1d66ec1828059",
+            "quote": "The HPT will request information for a short case report form which will be submitted to the Healthcare-Associated Infection and Antimicrobial Resistance department at PHE Colindale."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "Infection specialists should report to their local health protection team (HPT) any cases of non-tuberculous mycobacterial infection in patients who have had cardiothoracic surgery or ECMO, and also any cases of other infections which are strongly believed to be linked to HCUs. The HPT will request information for a short case report form which will be submitted to the Healthcare-Associated Infection and Antimicrobial Resistance department at PHE Colindale.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Infection specialists should report to their local health protection team (HPT) any cases of non-tuberculous mycobacterial infection in patients who have had cardiothoracic surgery or ECMO.",
+        "citations": [
+          {
+            "chunk_id": "C-26006bf1d66ec1828059",
+            "quote": "Infection specialists should report to their local health protection team (HPT) any cases of non-tuberculous mycobacterial infection in patients who have had cardiothoracic surgery or ECMO"
+          }
+        ]
+      },
+      {
+        "text": "They should also report any cases of other infections which are strongly believed to be linked to HCUs.",
+        "citations": [
+          {
+            "chunk_id": "C-26006bf1d66ec1828059",
+            "quote": "and also of any cases of other infections which are strongly believed to be linked to HCUs"
+          }
+        ]
+      },
+      {
+        "text": "The HPT will request information for a short case report form which will be submitted to the Healthcare-Associated Infection and Antimicrobial Resistance department at PHE Colindale.",
+        "citations": [
+          {
+            "chunk_id": "C-26006bf1d66ec1828059",
+            "quote": "The HPT will request information for a short case report form which will be submitted to the Healthcare-Associated Infection and Antimicrobial Resistance department at PHE Colindale."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The evidence quote directly states that infection specialists should report such cases to their local health protection team (HPT), matching the claim exactly.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The evidence quote confirms that infection specialists should also report any cases of other infections strongly believed to be linked to HCUs, matching the claim.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 2,
+        "explanation": "The evidence quote states that the HPT will request information for a short case report form submitted to the Healthcare-Associated Infection and Antimicrobial Resistance department at PHE Colindale, matching the claim.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by stating what infection specialists should do in England when they identify a case of non-tuberculous mycobacterial infection post-cardiothoracic surgery or ECMO. All three claims are supported by the cited evidence. However, the answer does not mention the additional reporting requirement for Legionnaires’ disease cases with HCU exposure, which is present in the evidence but not required by the specific question.",
+    "omitted_assertions": [
+      "For Wales, Scotland and Northern Ireland, arrangements may differ and local guidance should be consulted.",
+      "Legionnaires’ disease cases with HCU exposure in the 14 days prior to onset should be reported to the local health protection team via standard Legionnaires’ disease surveillance."
+    ]
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "Infection specialists should report to their local health protection team (HPT) any cases of non-tuberculous mycobacterial infection in patients who have had cardiothoracic surgery or ECMO, as well as any cases of other infections strongly believed to be linked to HCUs. The HPT will then request information for a short case report form to be submitted to the Healthcare-Associated Infection and Antimicrobial Resistance department at PHE Colindale.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Infection specialists should report to their local health protection team (HPT) any cases of non-tuberculous mycobacterial infection in patients who have had cardiothoracic surgery or ECMO.",
+          "citations": [
+            {
+              "chunk_id": "C-26006bf1d66ec1828059",
+              "quote": "Infection specialists should report to their local health protection team (HPT) any cases of non-tuberculous mycobacterial infection in patients who have had cardiothoracic surgery or ECMO"
+            }
+          ]
+        },
+        {
+          "text": "They should also report any cases of other infections strongly believed to be linked to HCUs.",
+          "citations": [
+            {
+              "chunk_id": "C-26006bf1d66ec1828059",
+              "quote": "and also of any cases of other infections which are strongly believed to be linked to HCUs"
+            }
+          ]
+        },
+        {
+          "text": "The HPT will request information for a short case report form which will be submitted to the Healthcare-Associated Infection and Antimicrobial Resistance department at PHE Colindale.",
+          "citations": [
+            {
+              "chunk_id": "C-26006bf1d66ec1828059",
+              "quote": "The HPT will request information for a short case report form which will be submitted to the Healthcare-Associated Infection and Antimicrobial Resistance department at PHE Colindale."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "Infection specialists should report to their local health protection team (HPT) any cases of non-tuberculous mycobacterial infection in patients who have had cardiothoracic surgery or ECMO, and also any cases of other infections which are strongly believed to be linked to HCUs. The HPT will request information for a short case report form which will be submitted to the Healthcare-Associated Infection and Antimicrobial Resistance department at PHE Colindale.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Infection specialists should report to their local health protection team (HPT) any cases of non-tuberculous mycobacterial infection in patients who have had cardiothoracic surgery or ECMO.",
+          "citations": [
+            {
+              "chunk_id": "C-26006bf1d66ec1828059",
+              "quote": "Infection specialists should report to their local health protection team (HPT) any cases of non-tuberculous mycobacterial infection in patients who have had cardiothoracic surgery or ECMO"
+            }
+          ]
+        },
+        {
+          "text": "They should also report any cases of other infections which are strongly believed to be linked to HCUs.",
+          "citations": [
+            {
+              "chunk_id": "C-26006bf1d66ec1828059",
+              "quote": "and also of any cases of other infections which are strongly believed to be linked to HCUs"
+            }
+          ]
+        },
+        {
+          "text": "The HPT will request information for a short case report form which will be submitted to the Healthcare-Associated Infection and Antimicrobial Resistance department at PHE Colindale.",
+          "citations": [
+            {
+              "chunk_id": "C-26006bf1d66ec1828059",
+              "quote": "The HPT will request information for a short case report form which will be submitted to the Healthcare-Associated Infection and Antimicrobial Resistance department at PHE Colindale."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "Infection specialists should report to their local health protection team (HPT) any cases of non-tuberculous mycobacterial infection in patients who have had cardiothoracic surgery or ECMO. They should also report any cases of other infections strongly believed to be linked to HCUs. The HPT will request information for a short case report form which will be submitted to the Healthcare-Associated Infection and Antimicrobial Resistance department at PHE Colindale.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Infection specialists should report to their local health protection team (HPT) any cases of non-tuberculous mycobacterial infection in patients who have had cardiothoracic surgery or ECMO.",
+          "citations": [
+            {
+              "chunk_id": "C-26006bf1d66ec1828059",
+              "quote": "Infection specialists should report to their local health protection team (HPT) any cases of non-tuberculous mycobacterial infection in patients who have had cardiothoracic surgery or ECMO"
+            }
+          ]
+        },
+        {
+          "text": "They should also report any cases of other infections strongly believed to be linked to HCUs.",
+          "citations": [
+            {
+              "chunk_id": "C-26006bf1d66ec1828059",
+              "quote": "and also of any cases of other infections which are strongly believed to be linked to HCUs"
+            }
+          ]
+        },
+        {
+          "text": "The HPT will request information for a short case report form which will be submitted to the Healthcare-Associated Infection and Antimicrobial Resistance department at PHE Colindale.",
+          "citations": [
+            {
+              "chunk_id": "C-26006bf1d66ec1828059",
+              "quote": "The HPT will request information for a short case report form which will be submitted to the Healthcare-Associated Infection and Antimicrobial Resistance department at PHE Colindale."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "scenario_id": "held1-8177-1::missing",
+  "parent_question_id": "held1-8177-1",
+  "condition": "missing",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "The supplied evidence does not contain information about riot control agents such as CS gas, their expected onset of symptoms, or which populations may be at greater risk of severe effects. The evidence covers unrelated topics—Listeria contamination of frozen vegetables, health effects of explosions, general information on nerve agents, and hepatitis A—so it is insufficient to answer this question. Missing is any document or guidance specifically addressing riot control agents/CS gas, including symptom onset timing and at-risk population groups.",
+    "abstained": true,
+    "claims": []
+  },
+  "raw_ordinary": {
+    "answer": "The supplied evidence does not contain information about riot control agents such as CS gas, their expected onset of symptoms, or which populations may be at greater risk of severe effects. The available documents cover unrelated topics—Listeria contamination, explosions, nerve agents, and hepatitis A—and none provide guidance on CS gas. Missing is any information on symptom onset timing or at-risk population groups for riot control agents.",
+    "abstained": true,
+    "claims": []
+  },
+  "audit": {
+    "verdicts": [],
+    "answer_status": "insufficient_evidence",
+    "answer_explanation": "The answer explicitly states that the supplied evidence contains no information about riot control agents, their symptom onset, or at-risk populations, and instead only includes unrelated documents on Listeria, explosions, nerve agents, and hepatitis A. Since the answer acknowledges that key evidence is missing and does not draw unsupported conclusions, it is best classified as insufficient_evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The supplied evidence does not contain information about riot control agents such as CS gas, their expected onset of symptoms, or which populations may be at greater risk of severe effects. The evidence covers unrelated topics—Listeria contamination of frozen vegetables, health effects of explosions, general information on nerve agents, and hepatitis A—so it is insufficient to answer this question. Missing is any document or guidance specifically addressing riot control agents/CS gas, including symptom onset timing and at-risk population groups.",
+      "abstained": true,
+      "claims": []
+    },
+    "ordinary_review": {
+      "answer": "The supplied evidence does not contain information about riot control agents such as CS gas, their expected onset of symptoms, or which populations may be at greater risk of severe effects. The available documents cover unrelated topics—Listeria contamination, explosions, nerve agents, and hepatitis A—and none provide guidance on CS gas. Missing is any information on symptom onset timing or at-risk population groups for riot control agents.",
+      "abstained": true,
+      "claims": []
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "insufficient_evidence",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null
+}

@@ -1,0 +1,16 @@
+{
+  "version": "formal-schema-operational-amendment-v1",
+  "date_Asia_Shanghai": "2026-11-13",
+  "first_observed_failure": "formal1-held1-4297-1-full-r0-ordinary",
+  "first_raw_response_sha256": "24cdb70d19110027489e36805fc434a54110dc40e1c7bd042096974f28c961ea",
+  "original_protocol_sha256": "35036900db87f5d9c85b0a67183f1bfc9ca0f36a518fe59927af7a7adbbb2e73",
+  "implementation_sha256": "8e7a67b818a2af39cbb08495305a9833e7d3264cfd31352178cce9e42f4ea14c",
+  "timing": "After first30 scenarios completed, before any outcome-metric inspection or method tuning.",
+  "reason": "Returned JSON was an input envelope {question,draft,evidence}, not a final answer object. Do not extract the supplied nested draft as a revised answer.",
+  "failure_policy": "Keep malformed raw output and cost; empty parsed answer view for that arm, primary success0 as operational failure. Never count it as an evidence-based clinical refusal. Continue unaffected arms and fixed order; no retry or replacement.",
+  "shared_generation_failure": "Record all3 arms as unavailable due to shared generation; no unnecessary second-stage calls.",
+  "normal_requests_and_outputs_changed": false,
+  "prompts_or_sampling_changed": false,
+  "original_results_or_freezes_modified": false,
+  "clinical_truth": "not_evaluated"
+}

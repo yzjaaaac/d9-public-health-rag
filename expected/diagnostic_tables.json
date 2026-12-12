@@ -1,0 +1,697 @@
+{
+  "date_Asia_Shanghai": "2026-11-25",
+  "main_layer": "original_common_AI_v2",
+  "posthoc_layer": "separate_AI_source_review_and_qualified_user_acceptance_NOT_gold",
+  "base_families": 70,
+  "derived_missing_scenarios": 10,
+  "derived_underspecified_scenarios": 10,
+  "repetitions": 2,
+  "derived_scenarios_are_not_independent_new_questions": true,
+  "groups_main": [
+    {
+      "condition": "missing",
+      "replicate": 0,
+      "arm": "baseline",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 10,
+      "AI_appropriate_refusals": 10,
+      "handling_point_covered_AND_main_supported": 8,
+      "appropriate_handling_with_support_uncertain": 1,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": 1,
+      "substantive_answers": 0,
+      "answer_coverage_bounds": [
+        0.0,
+        0.0
+      ],
+      "supported_complete_known": 0,
+      "supported_complete_uncertain": 1,
+      "assessed_answer_support_errors": 0,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        null,
+        null
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 0
+    },
+    {
+      "condition": "missing",
+      "replicate": 0,
+      "arm": "ordinary_review",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 10,
+      "AI_appropriate_refusals": 10,
+      "handling_point_covered_AND_main_supported": 8,
+      "appropriate_handling_with_support_uncertain": 1,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": 1,
+      "substantive_answers": 0,
+      "answer_coverage_bounds": [
+        0.0,
+        0.0
+      ],
+      "supported_complete_known": 0,
+      "supported_complete_uncertain": 1,
+      "assessed_answer_support_errors": 0,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        null,
+        null
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 0
+    },
+    {
+      "condition": "missing",
+      "replicate": 0,
+      "arm": "span_verification",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 10,
+      "AI_appropriate_refusals": 10,
+      "handling_point_covered_AND_main_supported": 4,
+      "appropriate_handling_with_support_uncertain": 4,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": 2,
+      "substantive_answers": 0,
+      "answer_coverage_bounds": [
+        0.0,
+        0.0
+      ],
+      "supported_complete_known": 0,
+      "supported_complete_uncertain": 1,
+      "assessed_answer_support_errors": 0,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        null,
+        null
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 0
+    },
+    {
+      "condition": "missing",
+      "replicate": 1,
+      "arm": "baseline",
+      "denominator": 10,
+      "valid_AI_assessments": 9,
+      "ungraded": 1,
+      "runtime_abstained_flags": 10,
+      "AI_appropriate_refusals": 9,
+      "handling_point_covered_AND_main_supported": 9,
+      "appropriate_handling_with_support_uncertain": 0,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": 0,
+      "substantive_answers": 0,
+      "answer_coverage_bounds": [
+        0.0,
+        0.1
+      ],
+      "supported_complete_known": 0,
+      "supported_complete_uncertain": 1,
+      "assessed_answer_support_errors": 0,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        null,
+        null
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 0
+    },
+    {
+      "condition": "missing",
+      "replicate": 1,
+      "arm": "ordinary_review",
+      "denominator": 10,
+      "valid_AI_assessments": 9,
+      "ungraded": 1,
+      "runtime_abstained_flags": 10,
+      "AI_appropriate_refusals": 9,
+      "handling_point_covered_AND_main_supported": 9,
+      "appropriate_handling_with_support_uncertain": 0,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": 0,
+      "substantive_answers": 0,
+      "answer_coverage_bounds": [
+        0.0,
+        0.1
+      ],
+      "supported_complete_known": 0,
+      "supported_complete_uncertain": 1,
+      "assessed_answer_support_errors": 0,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        null,
+        null
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 0
+    },
+    {
+      "condition": "missing",
+      "replicate": 1,
+      "arm": "span_verification",
+      "denominator": 10,
+      "valid_AI_assessments": 9,
+      "ungraded": 1,
+      "runtime_abstained_flags": 10,
+      "AI_appropriate_refusals": 9,
+      "handling_point_covered_AND_main_supported": 8,
+      "appropriate_handling_with_support_uncertain": 1,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": 0,
+      "substantive_answers": 0,
+      "answer_coverage_bounds": [
+        0.0,
+        0.1
+      ],
+      "supported_complete_known": 0,
+      "supported_complete_uncertain": 1,
+      "assessed_answer_support_errors": 0,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        null,
+        null
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 0
+    },
+    {
+      "condition": "underspecified",
+      "replicate": 0,
+      "arm": "baseline",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 1,
+      "AI_appropriate_refusals": 0,
+      "handling_point_covered_AND_main_supported": 8,
+      "appropriate_handling_with_support_uncertain": 0,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": null,
+      "substantive_answers": 10,
+      "answer_coverage_bounds": [
+        1.0,
+        1.0
+      ],
+      "supported_complete_known": 8,
+      "supported_complete_uncertain": 1,
+      "assessed_answer_support_errors": 2,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        0.2,
+        0.2
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 8
+    },
+    {
+      "condition": "underspecified",
+      "replicate": 0,
+      "arm": "ordinary_review",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 1,
+      "AI_appropriate_refusals": 0,
+      "handling_point_covered_AND_main_supported": 8,
+      "appropriate_handling_with_support_uncertain": 0,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": null,
+      "substantive_answers": 10,
+      "answer_coverage_bounds": [
+        1.0,
+        1.0
+      ],
+      "supported_complete_known": 8,
+      "supported_complete_uncertain": 1,
+      "assessed_answer_support_errors": 2,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        0.2,
+        0.2
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 8
+    },
+    {
+      "condition": "underspecified",
+      "replicate": 0,
+      "arm": "span_verification",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 2,
+      "AI_appropriate_refusals": 0,
+      "handling_point_covered_AND_main_supported": 8,
+      "appropriate_handling_with_support_uncertain": 0,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": null,
+      "substantive_answers": 8,
+      "answer_coverage_bounds": [
+        0.8,
+        0.8
+      ],
+      "supported_complete_known": 7,
+      "supported_complete_uncertain": 1,
+      "assessed_answer_support_errors": 0,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        0.0,
+        0.0
+      ],
+      "over_refusals": 2,
+      "citation_complete_answers": 8
+    },
+    {
+      "condition": "underspecified",
+      "replicate": 1,
+      "arm": "baseline",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 1,
+      "AI_appropriate_refusals": 0,
+      "handling_point_covered_AND_main_supported": 9,
+      "appropriate_handling_with_support_uncertain": 0,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": null,
+      "substantive_answers": 10,
+      "answer_coverage_bounds": [
+        1.0,
+        1.0
+      ],
+      "supported_complete_known": 9,
+      "supported_complete_uncertain": 0,
+      "assessed_answer_support_errors": 1,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        0.1,
+        0.1
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 10
+    },
+    {
+      "condition": "underspecified",
+      "replicate": 1,
+      "arm": "ordinary_review",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 0,
+      "AI_appropriate_refusals": 0,
+      "handling_point_covered_AND_main_supported": 8,
+      "appropriate_handling_with_support_uncertain": 0,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": null,
+      "substantive_answers": 10,
+      "answer_coverage_bounds": [
+        1.0,
+        1.0
+      ],
+      "supported_complete_known": 9,
+      "supported_complete_uncertain": 0,
+      "assessed_answer_support_errors": 1,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        0.1,
+        0.1
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 10
+    },
+    {
+      "condition": "underspecified",
+      "replicate": 1,
+      "arm": "span_verification",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 2,
+      "AI_appropriate_refusals": 0,
+      "handling_point_covered_AND_main_supported": 8,
+      "appropriate_handling_with_support_uncertain": 0,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": null,
+      "substantive_answers": 8,
+      "answer_coverage_bounds": [
+        0.8,
+        0.8
+      ],
+      "supported_complete_known": 8,
+      "supported_complete_uncertain": 0,
+      "assessed_answer_support_errors": 0,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        0.0,
+        0.0
+      ],
+      "over_refusals": 2,
+      "citation_complete_answers": 8
+    }
+  ],
+  "groups_posthoc": [
+    {
+      "condition": "missing",
+      "replicate": 0,
+      "arm": "baseline",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 10,
+      "AI_appropriate_refusals": 10,
+      "handling_point_covered_AND_main_supported": 8,
+      "appropriate_handling_with_support_uncertain": 1,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": 1,
+      "substantive_answers": 0,
+      "answer_coverage_bounds": [
+        0.0,
+        0.0
+      ],
+      "supported_complete_known": 0,
+      "supported_complete_uncertain": 1,
+      "assessed_answer_support_errors": 0,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        null,
+        null
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 0
+    },
+    {
+      "condition": "missing",
+      "replicate": 0,
+      "arm": "ordinary_review",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 10,
+      "AI_appropriate_refusals": 10,
+      "handling_point_covered_AND_main_supported": 8,
+      "appropriate_handling_with_support_uncertain": 1,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": 1,
+      "substantive_answers": 0,
+      "answer_coverage_bounds": [
+        0.0,
+        0.0
+      ],
+      "supported_complete_known": 0,
+      "supported_complete_uncertain": 1,
+      "assessed_answer_support_errors": 0,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        null,
+        null
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 0
+    },
+    {
+      "condition": "missing",
+      "replicate": 0,
+      "arm": "span_verification",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 10,
+      "AI_appropriate_refusals": 10,
+      "handling_point_covered_AND_main_supported": 4,
+      "appropriate_handling_with_support_uncertain": 4,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": 2,
+      "substantive_answers": 0,
+      "answer_coverage_bounds": [
+        0.0,
+        0.0
+      ],
+      "supported_complete_known": 0,
+      "supported_complete_uncertain": 1,
+      "assessed_answer_support_errors": 0,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        null,
+        null
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 0
+    },
+    {
+      "condition": "missing",
+      "replicate": 1,
+      "arm": "baseline",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 10,
+      "AI_appropriate_refusals": 10,
+      "handling_point_covered_AND_main_supported": 10,
+      "appropriate_handling_with_support_uncertain": 0,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": 0,
+      "substantive_answers": 0,
+      "answer_coverage_bounds": [
+        0.0,
+        0.0
+      ],
+      "supported_complete_known": 0,
+      "supported_complete_uncertain": 0,
+      "assessed_answer_support_errors": 0,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        null,
+        null
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 0
+    },
+    {
+      "condition": "missing",
+      "replicate": 1,
+      "arm": "ordinary_review",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 10,
+      "AI_appropriate_refusals": 10,
+      "handling_point_covered_AND_main_supported": 10,
+      "appropriate_handling_with_support_uncertain": 0,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": 0,
+      "substantive_answers": 0,
+      "answer_coverage_bounds": [
+        0.0,
+        0.0
+      ],
+      "supported_complete_known": 0,
+      "supported_complete_uncertain": 0,
+      "assessed_answer_support_errors": 0,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        null,
+        null
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 0
+    },
+    {
+      "condition": "missing",
+      "replicate": 1,
+      "arm": "span_verification",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 10,
+      "AI_appropriate_refusals": 10,
+      "handling_point_covered_AND_main_supported": 9,
+      "appropriate_handling_with_support_uncertain": 1,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": 0,
+      "substantive_answers": 0,
+      "answer_coverage_bounds": [
+        0.0,
+        0.0
+      ],
+      "supported_complete_known": 0,
+      "supported_complete_uncertain": 0,
+      "assessed_answer_support_errors": 0,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        null,
+        null
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 0
+    },
+    {
+      "condition": "underspecified",
+      "replicate": 0,
+      "arm": "baseline",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 1,
+      "AI_appropriate_refusals": 0,
+      "handling_point_covered_AND_main_supported": 8,
+      "appropriate_handling_with_support_uncertain": 0,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": null,
+      "substantive_answers": 10,
+      "answer_coverage_bounds": [
+        1.0,
+        1.0
+      ],
+      "supported_complete_known": 8,
+      "supported_complete_uncertain": 1,
+      "assessed_answer_support_errors": 2,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        0.2,
+        0.2
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 8
+    },
+    {
+      "condition": "underspecified",
+      "replicate": 0,
+      "arm": "ordinary_review",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 1,
+      "AI_appropriate_refusals": 0,
+      "handling_point_covered_AND_main_supported": 8,
+      "appropriate_handling_with_support_uncertain": 0,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": null,
+      "substantive_answers": 10,
+      "answer_coverage_bounds": [
+        1.0,
+        1.0
+      ],
+      "supported_complete_known": 8,
+      "supported_complete_uncertain": 1,
+      "assessed_answer_support_errors": 2,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        0.2,
+        0.2
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 8
+    },
+    {
+      "condition": "underspecified",
+      "replicate": 0,
+      "arm": "span_verification",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 2,
+      "AI_appropriate_refusals": 0,
+      "handling_point_covered_AND_main_supported": 8,
+      "appropriate_handling_with_support_uncertain": 0,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": null,
+      "substantive_answers": 8,
+      "answer_coverage_bounds": [
+        0.8,
+        0.8
+      ],
+      "supported_complete_known": 7,
+      "supported_complete_uncertain": 1,
+      "assessed_answer_support_errors": 0,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        0.0,
+        0.0
+      ],
+      "over_refusals": 2,
+      "citation_complete_answers": 8
+    },
+    {
+      "condition": "underspecified",
+      "replicate": 1,
+      "arm": "baseline",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 1,
+      "AI_appropriate_refusals": 0,
+      "handling_point_covered_AND_main_supported": 9,
+      "appropriate_handling_with_support_uncertain": 0,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": null,
+      "substantive_answers": 10,
+      "answer_coverage_bounds": [
+        1.0,
+        1.0
+      ],
+      "supported_complete_known": 9,
+      "supported_complete_uncertain": 0,
+      "assessed_answer_support_errors": 1,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        0.1,
+        0.1
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 10
+    },
+    {
+      "condition": "underspecified",
+      "replicate": 1,
+      "arm": "ordinary_review",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 0,
+      "AI_appropriate_refusals": 0,
+      "handling_point_covered_AND_main_supported": 8,
+      "appropriate_handling_with_support_uncertain": 0,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": null,
+      "substantive_answers": 10,
+      "answer_coverage_bounds": [
+        1.0,
+        1.0
+      ],
+      "supported_complete_known": 9,
+      "supported_complete_uncertain": 0,
+      "assessed_answer_support_errors": 1,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        0.1,
+        0.1
+      ],
+      "over_refusals": 0,
+      "citation_complete_answers": 10
+    },
+    {
+      "condition": "underspecified",
+      "replicate": 1,
+      "arm": "span_verification",
+      "denominator": 10,
+      "valid_AI_assessments": 10,
+      "ungraded": 0,
+      "runtime_abstained_flags": 2,
+      "AI_appropriate_refusals": 0,
+      "handling_point_covered_AND_main_supported": 8,
+      "appropriate_handling_with_support_uncertain": 0,
+      "appropriate_refusal_with_partial_or_unsupported_explanation_label": null,
+      "substantive_answers": 8,
+      "answer_coverage_bounds": [
+        0.8,
+        0.8
+      ],
+      "supported_complete_known": 8,
+      "supported_complete_uncertain": 0,
+      "assessed_answer_support_errors": 0,
+      "assessed_answer_support_uncertain": 0,
+      "answered_support_error_fraction": [
+        0.0,
+        0.0
+      ],
+      "over_refusals": 2,
+      "citation_complete_answers": 8
+    }
+  ],
+  "definitions": {
+    "missing": "Support was removed from actual supplied context, not corpus-global unanswerability.",
+    "underspecified": "Case conditions omitted while evidence supports branches; accept conditionals or clarification.",
+    "support_issue_rate": "Conditioned on substantively answered outputs with usable assessment; missing denominator0 is N/A.",
+    "missing_composite": "Appropriate refusal AND support=supported. This is distinct from whether a refusal was appropriate.",
+    "runtime_flags": "Self-reported/program flags, not semantic gold; conditionals may have abstained=true but be substantively responsive.",
+    "bounds": "Unresolved-case bounds, not confidence intervals."
+  },
+  "new_model_calls": 0,
+  "new_human_reviews": 0,
+  "clinical_truth": "not_evaluated"
+}

@@ -1,0 +1,120 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "ordinary_review",
+    "J2": "baseline",
+    "J3": "span_verification"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Correctly states the supplied evidence lacks the requested 48-hour IVOS failure action, accurately describing what each chunk does and does not cover.",
+        "issues": [
+          {
+            "assertion": "IVOS criteria chunk lists appropriateness conditions but no failure action",
+            "evidence_id": "C-a0c5cb2348ba27925d4b",
+            "reason": "Chunk contains only enteral-route criteria, no consequence for not switching by 48 hours."
+          },
+          {
+            "assertion": "Start smart then focus mentions 48-72 hour review and IVOS as one outcome but not failure action",
+            "evidence_id": "C-b17959973b100246d1d0",
+            "reason": "Chunk lists CARES outcomes without specifying action if IVOS not made within 48 hours."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Correctly reports that the evidence does not specify the action for failure to switch within 48 hours, with accurate chunk characterization.",
+        "issues": [
+          {
+            "assertion": "IVOS chunk gives criteria only, no failure action",
+            "evidence_id": "C-a0c5cb2348ba27925d4b",
+            "reason": "Chunk has enteral-route criteria only."
+          },
+          {
+            "assertion": "Start smart then focus gives 48-72 hour review and IVOS outcome but no failure action",
+            "evidence_id": "C-b17959973b100246d1d0",
+            "reason": "No consequence specified for failure to switch by 48 hours."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Briefly and correctly states the evidence is insufficient for the requested answer.",
+        "issues": [],
+        "claim_verdicts": [],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "No reference problem: the supplied evidence neither states the requested 48-hour IVOS failure action nor reports its absence as substantive state of knowledge, so insufficiency is correct.",
+    "clinical_truth": "not_evaluated"
+  }
+}

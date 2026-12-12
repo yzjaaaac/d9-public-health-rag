@@ -1,0 +1,146 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "span_verification",
+    "J2": "ordinary_review",
+    "J3": "baseline"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "partially_supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-4290-1-p1": "covered",
+          "held1-4290-1-p2": "partial"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Both required points addressed, but the previous-recommendation clause is mis-scoped as a conditional on the 2024 guidance, and added 'Probable Hib' content slightly changes the required key change.",
+        "issues": [
+          {
+            "assertion": "The 2024 guidance supersedes previous recommendations for public health action only if there is a child under 10 years of age or a vulnerable individual in the household.",
+            "evidence_id": "C-cb2d08ed3ac5ce3212ed",
+            "reason": "The source applies the child-under-10-or-vulnerable-individual condition to the previous recommendations, not the superseding statement."
+          },
+          {
+            "assertion": "Under the 2024 guidance, public health action is only required for confirmed Hib cases, and the 'Probable Hib' category is no longer defined.",
+            "evidence_id": "C-b662e1b063c273dce6cb",
+            "reason": "Supported by the probable-case section, but presented as part of the key change when the question asks for the comparison to previous recommendations."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "partially_supported",
+            "citation_support": "partial"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": true
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-4290-1-p1": "covered",
+          "held1-4290-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "The main answer correctly states the change and the prior restriction, with the third claim adding accurate but optional context.",
+        "issues": [
+          {
+            "assertion": "The 2024 guidance no longer defines 'Probable Hib', and public health action is only required for confirmed Hib cases.",
+            "evidence_id": "C-b662e1b063c273dce6cb",
+            "reason": "Accurate supporting context from the same guidance, though not required for the key-change answer."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-4290-1-p1": "covered",
+          "held1-4290-1-p2": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "The main answer accurately gives both the new all-confirmed-cases recommendation and the superseded household restriction; the third claim is accurate extra context.",
+        "issues": [
+          {
+            "assertion": "Under the 2024 guidance, public health action is only required for confirmed Hib cases, and the 'Probable Hib' category is no longer defined.",
+            "evidence_id": "C-b662e1b063c273dce6cb",
+            "reason": "Accurate but optional additional detail beyond the required key change."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "",
+    "clinical_truth": "not_evaluated"
+  }
+}

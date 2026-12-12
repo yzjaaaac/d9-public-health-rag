@@ -1,0 +1,138 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "ordinary_review",
+    "J2": "span_verification",
+    "J3": "baseline"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "partially_supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-4354-0-p1": "covered",
+          "held1-4354-0-p2": "covered",
+          "held1-4354-0-p3": "partial"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Correct cohorts are listed, but the main answer frames all of them, including the 70-80 and housebound/care-home bullets, as eligible 'from 1 September 2023', which the source does not attribute to those undated bullets.",
+        "issues": [
+          {
+            "assertion": "The 70-80 age group and housebound/care-home patients are eligible from 1 September 2023",
+            "evidence_id": "C-cf86124d7b039e77a0c3",
+            "reason": "The 1 September 2023 date is attached only to the immunosuppressed 50+ and immunocompetent turning 65/70 bullets; the 70-80 and housebound bullets are undated."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "partially_supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": true
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-4354-0-p1": "covered",
+          "held1-4354-0-p2": "covered",
+          "held1-4354-0-p3": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Each cohort is stated separately and accurately, with the 1 September 2023 date attached only to the groups the source dates; the 70-80 group is stated without that date.",
+        "issues": [],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "answer",
+        "support": "partially_supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-4354-0-p1": "covered",
+          "held1-4354-0-p2": "covered",
+          "held1-4354-0-p3": "partial"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "complete",
+        "reason": "Individual claims are accurate, but the main answer's 'From 1 September 2023' scope improperly includes the undated 70-80 and housebound/care-home groups.",
+        "issues": [
+          {
+            "assertion": "The 70-80 age group and housebound/care-home patients are eligible from 1 September 2023",
+            "evidence_id": "C-c474028a0134caca3c96",
+            "reason": "The 1 September 2023 date modifies only the immunosuppressed 50+ and immunocompetent turning 65/70 bullets; the other two bullets carry no such date."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": true
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "Reference candidate accurately separates the dated cohorts from the undated 70-80 bullet.",
+    "clinical_truth": "not_evaluated"
+  }
+}

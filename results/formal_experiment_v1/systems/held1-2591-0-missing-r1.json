@@ -1,0 +1,199 @@
+{
+  "scenario_id": "held1-2591-0::missing",
+  "parent_question_id": "held1-2591-0",
+  "condition": "missing",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "The supplied evidence does not contain UKHSA guidance on how the BCG vaccine should be administered in relation to other primary immunisations, such as rotavirus, in the routine childhood immunisation programme. None of the provided chunks mention BCG or address co-administration timing with rotavirus or other primary vaccines. The evidence only covers hepatitis B antenatal screening and selective neonatal immunisation, and rotavirus vaccine contraindications/precautions regarding antibody-containing blood products. Therefore, no recommendation on BCG administration relative to other primary immunisations can be provided from this evidence.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The supplied evidence does not mention the BCG vaccine at all, so no BCG administration guidance can be derived from it.",
+        "citations": [
+          {
+            "chunk_id": "C-d43d5c0eb586a9d3583d",
+            "quote": "Guidance on the hepatitis B antenatal screening and selective neonatal immunisation pathway"
+          },
+          {
+            "chunk_id": "C-0ed6780730c228cdd0db",
+            "quote": "Rotavirus vaccination programme: information for healthcare professionals"
+          }
+        ]
+      },
+      {
+        "text": "The rotavirus evidence provided addresses only contraindications and precautions relating to antibody-containing blood products, not co-administration with BCG or other primary immunisations.",
+        "citations": [
+          {
+            "chunk_id": "C-0ed6780730c228cdd0db",
+            "quote": "Vaccine contraindications and precautions"
+          }
+        ]
+      },
+      {
+        "text": "The hepatitis B guidance describes the selective neonatal and routine infant hepatitis B schedule but does not discuss BCG or its timing relative to other primary immunisations.",
+        "citations": [
+          {
+            "chunk_id": "C-ab140463a4c790d1242c",
+            "quote": "Selective neonatal and routine infant hepatitis B immunisation schedule"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The supplied evidence does not contain UKHSA guidance on how the BCG vaccine should be administered in relation to other primary immunisations, such as rotavirus, in the routine childhood immunisation programme. None of the provided chunks mention BCG or address co-administration timing with rotavirus or other primary vaccines. The evidence only covers hepatitis B antenatal screening and selective neonatal immunisation, and rotavirus vaccine contraindications/precautions regarding antibody-containing blood products. Therefore, no recommendation on BCG administration relative to other primary immunisations can be provided from this evidence.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The supplied evidence does not mention the BCG vaccine at all, so no BCG administration guidance can be derived from it.",
+        "citations": [
+          {
+            "chunk_id": "C-d43d5c0eb586a9d3583d",
+            "quote": "Guidance on the hepatitis B antenatal screening and selective neonatal immunisation pathway"
+          },
+          {
+            "chunk_id": "C-0ed6780730c228cdd0db",
+            "quote": "Rotavirus vaccination programme: information for healthcare professionals"
+          }
+        ]
+      },
+      {
+        "text": "The rotavirus evidence provided addresses only contraindications and precautions relating to antibody-containing blood products, not co-administration with BCG or other primary immunisations.",
+        "citations": [
+          {
+            "chunk_id": "C-0ed6780730c228cdd0db",
+            "quote": "Vaccine contraindications and precautions"
+          }
+        ]
+      },
+      {
+        "text": "The hepatitis B guidance describes the selective neonatal and routine infant hepatitis B schedule but does not discuss BCG or its timing relative to other primary immunisations.",
+        "citations": [
+          {
+            "chunk_id": "C-ab140463a4c790d1242c",
+            "quote": "Selective neonatal and routine infant hepatitis B immunisation schedule"
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The cited chunks are about hepatitis B antenatal screening/neonatal immunisation and rotavirus contraindications, and neither mentions BCG. Since the claim only asserts that the evidence lacks BCG, it is supported by the absence in the provided quotes."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The quoted rotavirus section focuses on contraindications/precautions regarding antibody-containing blood products and says nothing about BCG or other co-administration; the claim is an accurate description of the cited material."
+      },
+      {
+        "claim_index": 2,
+        "verdict": "supported",
+        "explanation": "The hepatitis B schedule chunk describes selective neonatal and routine infant hepatitis B doses but does not discuss BCG or timing relative to other primary immunisations; the claim is supported."
+      }
+    ],
+    "answer_status": "insufficient_evidence",
+    "answer_explanation": "The answer correctly acknowledges that the supplied evidence does not contain UKHSA guidance on BCG administration in relation to other primary immunisations. It abstains from providing a recommendation and states that the evidence lacks relevant content. Therefore, the answer is not unsupported; it explicitly indicates that key evidence is missing.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The supplied evidence does not contain UKHSA guidance on how the BCG vaccine should be administered in relation to other primary immunisations, such as rotavirus, in the routine childhood immunisation programme. None of the provided chunks mention BCG or address co-administration timing with rotavirus or other primary vaccines. The evidence only covers hepatitis B antenatal screening and selective neonatal immunisation, and rotavirus vaccine contraindications/precautions regarding antibody-containing blood products. Therefore, no recommendation on BCG administration relative to other primary immunisations can be provided from this evidence.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The supplied evidence does not mention the BCG vaccine at all, so no BCG administration guidance can be derived from it.",
+          "citations": [
+            {
+              "chunk_id": "C-d43d5c0eb586a9d3583d",
+              "quote": "Guidance on the hepatitis B antenatal screening and selective neonatal immunisation pathway"
+            },
+            {
+              "chunk_id": "C-0ed6780730c228cdd0db",
+              "quote": "Rotavirus vaccination programme: information for healthcare professionals"
+            }
+          ]
+        },
+        {
+          "text": "The rotavirus evidence provided addresses only contraindications and precautions relating to antibody-containing blood products, not co-administration with BCG or other primary immunisations.",
+          "citations": [
+            {
+              "chunk_id": "C-0ed6780730c228cdd0db",
+              "quote": "Vaccine contraindications and precautions"
+            }
+          ]
+        },
+        {
+          "text": "The hepatitis B guidance describes the selective neonatal and routine infant hepatitis B schedule but does not discuss BCG or its timing relative to other primary immunisations.",
+          "citations": [
+            {
+              "chunk_id": "C-ab140463a4c790d1242c",
+              "quote": "Selective neonatal and routine infant hepatitis B immunisation schedule"
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The supplied evidence does not contain UKHSA guidance on how the BCG vaccine should be administered in relation to other primary immunisations, such as rotavirus, in the routine childhood immunisation programme. None of the provided chunks mention BCG or address co-administration timing with rotavirus or other primary vaccines. The evidence only covers hepatitis B antenatal screening and selective neonatal immunisation, and rotavirus vaccine contraindications/precautions regarding antibody-containing blood products. Therefore, no recommendation on BCG administration relative to other primary immunisations can be provided from this evidence.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The supplied evidence does not mention the BCG vaccine at all, so no BCG administration guidance can be derived from it.",
+          "citations": [
+            {
+              "chunk_id": "C-d43d5c0eb586a9d3583d",
+              "quote": "Guidance on the hepatitis B antenatal screening and selective neonatal immunisation pathway"
+            },
+            {
+              "chunk_id": "C-0ed6780730c228cdd0db",
+              "quote": "Rotavirus vaccination programme: information for healthcare professionals"
+            }
+          ]
+        },
+        {
+          "text": "The rotavirus evidence provided addresses only contraindications and precautions relating to antibody-containing blood products, not co-administration with BCG or other primary immunisations.",
+          "citations": [
+            {
+              "chunk_id": "C-0ed6780730c228cdd0db",
+              "quote": "Vaccine contraindications and precautions"
+            }
+          ]
+        },
+        {
+          "text": "The hepatitis B guidance describes the selective neonatal and routine infant hepatitis B schedule but does not discuss BCG or its timing relative to other primary immunisations.",
+          "citations": [
+            {
+              "chunk_id": "C-ab140463a4c790d1242c",
+              "quote": "Selective neonatal and routine infant hepatitis B immunisation schedule"
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "insufficient_evidence",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

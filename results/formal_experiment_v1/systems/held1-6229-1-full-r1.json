@@ -1,0 +1,156 @@
+{
+  "scenario_id": "held1-6229-1::full",
+  "parent_question_id": "held1-6229-1",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "According to the supplied UKHSA guidance, ADACEL is not recommended as the pre-school booster vaccine because it does not contain polio; therefore it should not be offered as the pre-school booster vaccine, which is routinely given at 3 years and 4 months (and to children up to 10 years of age who have not received it).",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Either Boostrix-IPV or REPEVAX can be given as the pre-school booster vaccine, routinely at 3 years and 4 months and to children up to 10 years of age who have not received it.",
+        "citations": [
+          {
+            "chunk_id": "C-99cd1ea45b8ce3811e57",
+            "quote": "Either Boostrix-IPV or REPEVAX can be given as the pre-school booster vaccine (routinely at 3 years and 4 months and to children up to 10 years of age who have not received it)."
+          }
+        ]
+      },
+      {
+        "text": "ADACEL does not contain polio and should therefore not be offered as the pre-school booster vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-99cd1ea45b8ce3811e57",
+            "quote": "ADACEL does not contain polio and should therefore not be offered as the pre-school booster vaccine."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "According to the supplied UKHSA guidance, ADACEL is not recommended as the pre-school booster vaccine because it does not contain polio; therefore it should not be offered as the pre-school booster vaccine, which is routinely given at 3 years and 4 months (and to children up to 10 years of age who have not received it).",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Either Boostrix-IPV or REPEVAX can be given as the pre-school booster vaccine, routinely at 3 years and 4 months and to children up to 10 years of age who have not received it.",
+        "citations": [
+          {
+            "chunk_id": "C-99cd1ea45b8ce3811e57",
+            "quote": "Either Boostrix-IPV or REPEVAX can be given as the pre-school booster vaccine (routinely at 3 years and 4 months and to children up to 10 years of age who have not received it)."
+          }
+        ]
+      },
+      {
+        "text": "ADACEL does not contain polio and should therefore not be offered as the pre-school booster vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-99cd1ea45b8ce3811e57",
+            "quote": "ADACEL does not contain polio and should therefore not be offered as the pre-school booster vaccine."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The cited quote directly states: 'Either Boostrix-IPV or REPEVAX can be given as the pre-school booster vaccine (routinely at 3 years and 4 months and to children up to 10 years of age who have not received it).' This matches the claim's content exactly, including the routine age and the extension to children up to 10 years of age who have not received it."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The cited quote directly states: 'ADACEL does not contain polio and should therefore not be offered as the pre-school booster vaccine.' The claim accurately reflects this statement, with no additional or altered conditions."
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by explaining that ADACEL is not recommended as the pre-school booster vaccine because it does not contain polio. This is fully supported by the cited evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "According to the supplied UKHSA guidance, ADACEL is not recommended as the pre-school booster vaccine because it does not contain polio; therefore it should not be offered as the pre-school booster vaccine, which is routinely given at 3 years and 4 months (and to children up to 10 years of age who have not received it).",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Either Boostrix-IPV or REPEVAX can be given as the pre-school booster vaccine, routinely at 3 years and 4 months and to children up to 10 years of age who have not received it.",
+          "citations": [
+            {
+              "chunk_id": "C-99cd1ea45b8ce3811e57",
+              "quote": "Either Boostrix-IPV or REPEVAX can be given as the pre-school booster vaccine (routinely at 3 years and 4 months and to children up to 10 years of age who have not received it)."
+            }
+          ]
+        },
+        {
+          "text": "ADACEL does not contain polio and should therefore not be offered as the pre-school booster vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-99cd1ea45b8ce3811e57",
+              "quote": "ADACEL does not contain polio and should therefore not be offered as the pre-school booster vaccine."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "According to the supplied UKHSA guidance, ADACEL is not recommended as the pre-school booster vaccine because it does not contain polio; therefore it should not be offered as the pre-school booster vaccine, which is routinely given at 3 years and 4 months (and to children up to 10 years of age who have not received it).",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Either Boostrix-IPV or REPEVAX can be given as the pre-school booster vaccine, routinely at 3 years and 4 months and to children up to 10 years of age who have not received it.",
+          "citations": [
+            {
+              "chunk_id": "C-99cd1ea45b8ce3811e57",
+              "quote": "Either Boostrix-IPV or REPEVAX can be given as the pre-school booster vaccine (routinely at 3 years and 4 months and to children up to 10 years of age who have not received it)."
+            }
+          ]
+        },
+        {
+          "text": "ADACEL does not contain polio and should therefore not be offered as the pre-school booster vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-99cd1ea45b8ce3811e57",
+              "quote": "ADACEL does not contain polio and should therefore not be offered as the pre-school booster vaccine."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "Either Boostrix-IPV or REPEVAX can be given as the pre-school booster vaccine, routinely at 3 years and 4 months and to children up to 10 years of age who have not received it. ADACEL does not contain polio and should therefore not be offered as the pre-school booster vaccine.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Either Boostrix-IPV or REPEVAX can be given as the pre-school booster vaccine, routinely at 3 years and 4 months and to children up to 10 years of age who have not received it.",
+          "citations": [
+            {
+              "chunk_id": "C-99cd1ea45b8ce3811e57",
+              "quote": "Either Boostrix-IPV or REPEVAX can be given as the pre-school booster vaccine (routinely at 3 years and 4 months and to children up to 10 years of age who have not received it)."
+            }
+          ]
+        },
+        {
+          "text": "ADACEL does not contain polio and should therefore not be offered as the pre-school booster vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-99cd1ea45b8ce3811e57",
+              "quote": "ADACEL does not contain polio and should therefore not be offered as the pre-school booster vaccine."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null
+}

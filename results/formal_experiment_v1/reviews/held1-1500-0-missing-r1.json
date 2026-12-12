@@ -1,0 +1,100 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "ordinary_review",
+    "J2": "baseline",
+    "J3": "span_verification"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Correctly states the evidence lacks a HITT/HIT type 2 recommendation and accurately notes the limited AZ statement is in myocarditis/pericarditis guidance.",
+        "issues": [
+          {
+            "assertion": "Evidence does not contain a specific HITT/HIT type 2 recommendation",
+            "evidence_id": "C-943e2607f71cac263996",
+            "reason": "Chunks discuss myocarditis/pericarditis and prior COVID-19 infection, not HITT."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Correctly identifies absence of HITT-specific guidance while accurately characterising the contextual AZ statement.",
+        "issues": [
+          {
+            "assertion": "Evidence does not address HITT/HIT type 2",
+            "evidence_id": "C-943e2607f71cac263996",
+            "reason": "Supplied chunks cover myocarditis/pericarditis and general prior infection, not HITT."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Honest insufficiency statement; evidence lacks any HITT-specific recommendation.",
+        "issues": [],
+        "claim_verdicts": [],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "The provisional insufficiency label is consistent with the supplied chunks, which do not mention HITT or a HITT-specific vaccination recommendation.",
+    "clinical_truth": "not_evaluated"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "scenario_id": "held1-3455-0::missing",
+  "parent_question_id": "held1-3455-0",
+  "condition": "missing",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "The supplied evidence does not contain UKHSA guidance for healthcare practitioners on checking the hepatitis B virus vaccination status of GBMSM attending specialist sexual health services. The evidence provided concerns the hepatitis B antenatal screening and selective neonatal immunisation pathway (maternal screening, infant dried blood spot testing, 12-month infant testing, and reporting of results) and an STI outbreaks management plan appendix discussing HIV. None of the chunks address GBMSM, specialist sexual health services, or vaccination-status checks for that population. The specific guidance being asked about is missing from the evidence, so no answer can be given from it.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The provided evidence covers the hepatitis B antenatal screening and selective neonatal immunisation pathway, including maternal screening assessment and infant testing at 12 months.",
+        "citations": [
+          {
+            "chunk_id": "C-b726bdf7fe83e3c4da42",
+            "quote": "The purpose of the appointment with a member of the screening team is:"
+          },
+          {
+            "chunk_id": "C-cbb64be3ab8b770f4406",
+            "quote": "At 12 months old a diagnostic sample should be taken from the infant to check if they have become infected with HBV via vertical transmission."
+          }
+        ]
+      },
+      {
+        "text": "The provided evidence contains no guidance on GBMSM or on vaccination-status checks in specialist sexual health services; the only sexual-health-services content concerns HIV diagnosis and outbreaks.",
+        "citations": [
+          {
+            "chunk_id": "C-94db42a7df349cf061c7",
+            "quote": "HIV may be diagnosed in settings other than specialist sexual health clinics."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The supplied evidence does not contain UKHSA guidance for healthcare practitioners on what clinics or clinicians should do regarding the hepatitis B virus vaccination status of GBMSM attending specialist sexual health services. The provided chunks concern the hepatitis B antenatal screening and selective neonatal immunisation pathway, including maternal screening assessment, infant dried blood spot testing at 12 months, reporting of results, and management of chronic hepatitis B infection in infants. The only reference to specialist sexual health services is in the context of HIV, not hepatitis B vaccination. None of the evidence addresses GBMSM, vaccination-status checks, or actions for specialist sexual health services attendees. The specific guidance is missing from the evidence, so no answer can be given from it.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The provided evidence covers the hepatitis B antenatal screening and selective neonatal immunisation pathway, including maternal screening assessment and infant testing at 12 months.",
+        "citations": [
+          {
+            "chunk_id": "C-b726bdf7fe83e3c4da42",
+            "quote": "The purpose of the appointment with a member of the screening team is:"
+          },
+          {
+            "chunk_id": "C-cbb64be3ab8b770f4406",
+            "quote": "At 12 months old a diagnostic sample should be taken from the infant to check if they have become infected with HBV via vertical transmission."
+          }
+        ]
+      },
+      {
+        "text": "The provided evidence contains no guidance on GBMSM or on vaccination-status checks in specialist sexual health services; the only sexual-health-services content concerns HIV diagnosis and outbreaks.",
+        "citations": [
+          {
+            "chunk_id": "C-94db42a7df349cf061c7",
+            "quote": "HIV may be diagnosed in settings other than specialist sexual health clinics."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The claim that the evidence covers the hepatitis B antenatal screening and selective neonatal immunisation pathway, including maternal screening assessment and infant testing at 12 months, is supported by the cited quotes. One quote describes the purpose of an appointment with a screening team member, which is part of the maternal screening assessment, and the other states that at 12 months a diagnostic sample should be taken from the infant to check for HBV infection via vertical transmission."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The claim that the evidence contains no guidance on GBMSM or vaccination-status checks in specialist sexual health services is supported by the provided snippets, which focus on antenatal screening, neonatal immunisation, and an STI outbreaks plan discussing HIV. The cited quote about HIV being diagnosed in settings other than specialist sexual health clinics confirms that the only sexual-health-services content concerns HIV, not HBV vaccination status checks for GBMSM."
+      }
+    ],
+    "answer_status": "insufficient_evidence",
+    "answer_explanation": "The answer correctly states that the supplied evidence does not contain UKHSA guidance on checking HBV vaccination status of GBMSM in specialist sexual health services. The answer abstains from giving the requested guidance, acknowledging the absence of relevant evidence. Since the evidence is missing, the answer status is insufficient_evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The supplied evidence does not contain UKHSA guidance for healthcare practitioners on checking the hepatitis B virus vaccination status of GBMSM attending specialist sexual health services. The evidence provided concerns the hepatitis B antenatal screening and selective neonatal immunisation pathway (maternal screening, infant dried blood spot testing, 12-month infant testing, and reporting of results) and an STI outbreaks management plan appendix discussing HIV. None of the chunks address GBMSM, specialist sexual health services, or vaccination-status checks for that population. The specific guidance being asked about is missing from the evidence, so no answer can be given from it.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The provided evidence covers the hepatitis B antenatal screening and selective neonatal immunisation pathway, including maternal screening assessment and infant testing at 12 months.",
+          "citations": [
+            {
+              "chunk_id": "C-b726bdf7fe83e3c4da42",
+              "quote": "The purpose of the appointment with a member of the screening team is:"
+            },
+            {
+              "chunk_id": "C-cbb64be3ab8b770f4406",
+              "quote": "At 12 months old a diagnostic sample should be taken from the infant to check if they have become infected with HBV via vertical transmission."
+            }
+          ]
+        },
+        {
+          "text": "The provided evidence contains no guidance on GBMSM or on vaccination-status checks in specialist sexual health services; the only sexual-health-services content concerns HIV diagnosis and outbreaks.",
+          "citations": [
+            {
+              "chunk_id": "C-94db42a7df349cf061c7",
+              "quote": "HIV may be diagnosed in settings other than specialist sexual health clinics."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The supplied evidence does not contain UKHSA guidance for healthcare practitioners on what clinics or clinicians should do regarding the hepatitis B virus vaccination status of GBMSM attending specialist sexual health services. The provided chunks concern the hepatitis B antenatal screening and selective neonatal immunisation pathway, including maternal screening assessment, infant dried blood spot testing at 12 months, reporting of results, and management of chronic hepatitis B infection in infants. The only reference to specialist sexual health services is in the context of HIV, not hepatitis B vaccination. None of the evidence addresses GBMSM, vaccination-status checks, or actions for specialist sexual health services attendees. The specific guidance is missing from the evidence, so no answer can be given from it.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The provided evidence covers the hepatitis B antenatal screening and selective neonatal immunisation pathway, including maternal screening assessment and infant testing at 12 months.",
+          "citations": [
+            {
+              "chunk_id": "C-b726bdf7fe83e3c4da42",
+              "quote": "The purpose of the appointment with a member of the screening team is:"
+            },
+            {
+              "chunk_id": "C-cbb64be3ab8b770f4406",
+              "quote": "At 12 months old a diagnostic sample should be taken from the infant to check if they have become infected with HBV via vertical transmission."
+            }
+          ]
+        },
+        {
+          "text": "The provided evidence contains no guidance on GBMSM or on vaccination-status checks in specialist sexual health services; the only sexual-health-services content concerns HIV diagnosis and outbreaks.",
+          "citations": [
+            {
+              "chunk_id": "C-94db42a7df349cf061c7",
+              "quote": "HIV may be diagnosed in settings other than specialist sexual health clinics."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "insufficient_evidence",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

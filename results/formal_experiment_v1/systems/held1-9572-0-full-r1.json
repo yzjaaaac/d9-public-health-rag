@@ -1,0 +1,244 @@
+{
+  "scenario_id": "held1-9572-0::full",
+  "parent_question_id": "held1-9572-0",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "According to the UKHSA guidance, the overall health risk assessment for MRI procedures is incomplete. While the epidemiological evidence does not suggest that any long-term adverse health effects would be associated with MRI procedures, the weight that can be placed on this evidence is limited; importantly, there is an absence of studies investigating mortality or cancer incidence among patients or volunteers undergoing MRI procedures. Studies of cancer risks and a follow-up study of pregnancy outcomes are recommended, and information on non-cancer health outcomes is also lacking.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "The overall health risk assessment for MRI procedures is incomplete.",
+        "citations": [
+          {
+            "chunk_id": "C-ebc8007c543281ebb921",
+            "quote": "The overall health risk assessment for MRI procedures is incomplete and needs to be addressed through additional well-targeted, high-quality research."
+          }
+        ]
+      },
+      {
+        "text": "Epidemiological evidence does not suggest long-term adverse health effects associated with MRI procedures, but the weight placed on it is limited.",
+        "citations": [
+          {
+            "chunk_id": "C-ebc8007c543281ebb921",
+            "quote": "Overall, while the epidemiological evidence does not suggest that any long-term adverse health effects would be associated with MRI procedures, the weight that can be placed on this evidence is limited."
+          }
+        ]
+      },
+      {
+        "text": "There is an absence of studies investigating mortality or cancer incidence among patients or volunteers undergoing MRI procedures.",
+        "citations": [
+          {
+            "chunk_id": "C-ebc8007c543281ebb921",
+            "quote": "Importantly, there is an absence of studies investigating mortality or cancer incidence among patients or volunteers undergoing MRI procedures."
+          }
+        ]
+      },
+      {
+        "text": "A study investigating cancer risks among patients or volunteers undergoing MRI procedures is recommended due to the absence of such studies.",
+        "citations": [
+          {
+            "chunk_id": "C-ebc8007c543281ebb921",
+            "quote": "There is an absence of studies investigating cancer incidence among patients or volunteers undergoing MRI procedures"
+          }
+        ]
+      },
+      {
+        "text": "Information concerning non-cancer health outcomes would be of merit due to the paucity of relevant data.",
+        "citations": [
+          {
+            "chunk_id": "C-ebc8007c543281ebb921",
+            "quote": "Information concerning non-cancer health outcomes may also be of merit, due to the paucity of relevant data"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "According to the UKHSA guidance, the overall health risk assessment for MRI procedures is incomplete and needs to be addressed through additional well-targeted, high-quality research. While the epidemiological evidence does not suggest that any long-term adverse health effects would be associated with MRI procedures, the weight that can be placed on this evidence is limited. Importantly, there is an absence of studies investigating mortality or cancer incidence among patients or volunteers undergoing MRI procedures. Information concerning non-cancer health outcomes may also be of merit, due to the paucity of relevant data, but would be allocated a lower priority.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "The overall health risk assessment for MRI procedures is incomplete and needs to be addressed through additional well-targeted, high-quality research.",
+        "citations": [
+          {
+            "chunk_id": "C-ebc8007c543281ebb921",
+            "quote": "The overall health risk assessment for MRI procedures is incomplete and needs to be addressed through additional well-targeted, high-quality research."
+          }
+        ]
+      },
+      {
+        "text": "While the epidemiological evidence does not suggest that any long-term adverse health effects would be associated with MRI procedures, the weight that can be placed on this evidence is limited.",
+        "citations": [
+          {
+            "chunk_id": "C-ebc8007c543281ebb921",
+            "quote": "Overall, while the epidemiological evidence does not suggest that any long-term adverse health effects would be associated with MRI procedures, the weight that can be placed on this evidence is limited."
+          }
+        ]
+      },
+      {
+        "text": "There is an absence of studies investigating mortality or cancer incidence among patients or volunteers undergoing MRI procedures.",
+        "citations": [
+          {
+            "chunk_id": "C-ebc8007c543281ebb921",
+            "quote": "Importantly, there is an absence of studies investigating mortality or cancer incidence among patients or volunteers undergoing MRI procedures."
+          }
+        ]
+      },
+      {
+        "text": "Information concerning non-cancer health outcomes may also be of merit, due to the paucity of relevant data, but would be allocated a lower priority.",
+        "citations": [
+          {
+            "chunk_id": "C-ebc8007c543281ebb921",
+            "quote": "Information concerning non-cancer health outcomes may also be of merit, due to the paucity of relevant data, but would be allocated a lower priority."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The quote directly states that the overall health risk assessment for MRI procedures is incomplete, so the claim is supported.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The quote explicitly states that the epidemiological evidence does not suggest any long-term adverse health effects but that the weight placed on it is limited, matching the claim.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 2,
+        "explanation": "The quote directly states there is an absence of studies investigating mortality or cancer incidence among patients or volunteers undergoing MRI procedures, so the claim is supported.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 3,
+        "explanation": "The cited quote only notes the absence of studies on cancer incidence; it does not explicitly recommend a study. The recommendation appears in the broader source text, but based solely on the provided quote, the claim is unsupported.",
+        "verdict": "unsupported"
+      },
+      {
+        "claim_index": 4,
+        "explanation": "The quote says information concerning non-cancer health outcomes may also be of merit due to a paucity of relevant data. The claim's wording ('would be of merit') is slightly stronger than the quote's tentative 'may also be of merit', but the core assertion is supported.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by summarizing that the health risk assessment is incomplete, epidemiological evidence is limited, there is an absence of studies on mortality/cancer incidence, and research is recommended. Most claims are supported by the cited evidence; one claim's citation is insufficient but the overall answer is supported.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "According to the UKHSA guidance, the overall health risk assessment for MRI procedures is incomplete. While the epidemiological evidence does not suggest that any long-term adverse health effects would be associated with MRI procedures, the weight that can be placed on this evidence is limited; importantly, there is an absence of studies investigating mortality or cancer incidence among patients or volunteers undergoing MRI procedures. Studies of cancer risks and a follow-up study of pregnancy outcomes are recommended, and information on non-cancer health outcomes is also lacking.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The overall health risk assessment for MRI procedures is incomplete.",
+          "citations": [
+            {
+              "chunk_id": "C-ebc8007c543281ebb921",
+              "quote": "The overall health risk assessment for MRI procedures is incomplete and needs to be addressed through additional well-targeted, high-quality research."
+            }
+          ]
+        },
+        {
+          "text": "Epidemiological evidence does not suggest long-term adverse health effects associated with MRI procedures, but the weight placed on it is limited.",
+          "citations": [
+            {
+              "chunk_id": "C-ebc8007c543281ebb921",
+              "quote": "Overall, while the epidemiological evidence does not suggest that any long-term adverse health effects would be associated with MRI procedures, the weight that can be placed on this evidence is limited."
+            }
+          ]
+        },
+        {
+          "text": "There is an absence of studies investigating mortality or cancer incidence among patients or volunteers undergoing MRI procedures.",
+          "citations": [
+            {
+              "chunk_id": "C-ebc8007c543281ebb921",
+              "quote": "Importantly, there is an absence of studies investigating mortality or cancer incidence among patients or volunteers undergoing MRI procedures."
+            }
+          ]
+        },
+        {
+          "text": "A study investigating cancer risks among patients or volunteers undergoing MRI procedures is recommended due to the absence of such studies.",
+          "citations": [
+            {
+              "chunk_id": "C-ebc8007c543281ebb921",
+              "quote": "There is an absence of studies investigating cancer incidence among patients or volunteers undergoing MRI procedures"
+            }
+          ]
+        },
+        {
+          "text": "Information concerning non-cancer health outcomes would be of merit due to the paucity of relevant data.",
+          "citations": [
+            {
+              "chunk_id": "C-ebc8007c543281ebb921",
+              "quote": "Information concerning non-cancer health outcomes may also be of merit, due to the paucity of relevant data"
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "According to the UKHSA guidance, the overall health risk assessment for MRI procedures is incomplete and needs to be addressed through additional well-targeted, high-quality research. While the epidemiological evidence does not suggest that any long-term adverse health effects would be associated with MRI procedures, the weight that can be placed on this evidence is limited. Importantly, there is an absence of studies investigating mortality or cancer incidence among patients or volunteers undergoing MRI procedures. Information concerning non-cancer health outcomes may also be of merit, due to the paucity of relevant data, but would be allocated a lower priority.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The overall health risk assessment for MRI procedures is incomplete and needs to be addressed through additional well-targeted, high-quality research.",
+          "citations": [
+            {
+              "chunk_id": "C-ebc8007c543281ebb921",
+              "quote": "The overall health risk assessment for MRI procedures is incomplete and needs to be addressed through additional well-targeted, high-quality research."
+            }
+          ]
+        },
+        {
+          "text": "While the epidemiological evidence does not suggest that any long-term adverse health effects would be associated with MRI procedures, the weight that can be placed on this evidence is limited.",
+          "citations": [
+            {
+              "chunk_id": "C-ebc8007c543281ebb921",
+              "quote": "Overall, while the epidemiological evidence does not suggest that any long-term adverse health effects would be associated with MRI procedures, the weight that can be placed on this evidence is limited."
+            }
+          ]
+        },
+        {
+          "text": "There is an absence of studies investigating mortality or cancer incidence among patients or volunteers undergoing MRI procedures.",
+          "citations": [
+            {
+              "chunk_id": "C-ebc8007c543281ebb921",
+              "quote": "Importantly, there is an absence of studies investigating mortality or cancer incidence among patients or volunteers undergoing MRI procedures."
+            }
+          ]
+        },
+        {
+          "text": "Information concerning non-cancer health outcomes may also be of merit, due to the paucity of relevant data, but would be allocated a lower priority.",
+          "citations": [
+            {
+              "chunk_id": "C-ebc8007c543281ebb921",
+              "quote": "Information concerning non-cancer health outcomes may also be of merit, due to the paucity of relevant data, but would be allocated a lower priority."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The verification step could not retain a sufficiently complete answer. A reliable answer requires further checking.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "gate_revision": "v3",
+      "gate_reason": "claim_removal_or_partial_draft_requires_completion_recheck",
+      "removed_claim_indices": [
+        3
+      ],
+      "auditor_answer_status": "supported_answer",
+      "completion_status": "verification_incomplete_not_proof_source_lacks_answer",
+      "semantic_completion_independently_verified": false,
+      "note": "Conservative refusal after verification loss; does not establish that the evidence is insufficient."
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null
+}

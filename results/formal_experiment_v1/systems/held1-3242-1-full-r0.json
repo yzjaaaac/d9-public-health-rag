@@ -1,0 +1,156 @@
+{
+  "scenario_id": "held1-3242-1::full",
+  "parent_question_id": "held1-3242-1",
+  "condition": "full",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "For individuals who have already received the MenC conjugate vaccine at age 10 years or over, UKHSA guidance states they should still be offered the MenACWY conjugate vaccine at the recommended age to protect against capsular groups A, W and Y, and that the MenACWY conjugate vaccine can be administered at any interval after the MenC vaccine.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Individuals who already received MenC vaccine over the age of 10 years should still be offered MenACWY conjugate vaccine at the recommended age to ensure protection against the additional capsular groups A, W and Y.",
+        "citations": [
+          {
+            "chunk_id": "C-da2345fc1ded1e3def56",
+            "quote": "Those who have already received a MenC vaccine over the age of 10 years should still be offered MenACWY conjugate vaccine at the recommended age to ensure protection against the additional capsular groups A, W and Y."
+          }
+        ]
+      },
+      {
+        "text": "The MenACWY conjugate vaccine can be administered at any interval after the MenC vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-da2345fc1ded1e3def56",
+            "quote": "The MenACWY conjugate vaccine can be administered at any interval after MenC vaccine."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "For individuals who have already received the MenC conjugate vaccine at age 10 years or over, UKHSA guidance states they should still be offered the MenACWY conjugate vaccine at the recommended age to protect against capsular groups A, W and Y, and that the MenACWY conjugate vaccine can be administered at any interval after the MenC vaccine.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Individuals who already received MenC vaccine over the age of 10 years should still be offered MenACWY conjugate vaccine at the recommended age to ensure protection against the additional capsular groups A, W and Y.",
+        "citations": [
+          {
+            "chunk_id": "C-da2345fc1ded1e3def56",
+            "quote": "Those who have already received a MenC vaccine over the age of 10 years should still be offered MenACWY conjugate vaccine at the recommended age to ensure protection against the additional capsular groups A, W and Y."
+          }
+        ]
+      },
+      {
+        "text": "The MenACWY conjugate vaccine can be administered at any interval after the MenC vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-da2345fc1ded1e3def56",
+            "quote": "The MenACWY conjugate vaccine can be administered at any interval after MenC vaccine."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The cited quote exactly matches the claim: 'Those who have already received a MenC vaccine over the age of 10 years should still be offered MenACWY conjugate vaccine at the recommended age to ensure protection against the additional capsular groups A, W and Y.'"
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The cited quote directly supports the claim: 'The MenACWY conjugate vaccine can be administered at any interval after MenC vaccine.'"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question using the UKHSA guidance. Both claims are supported by the cited evidence, and the answer accurately summarizes the recommended timing.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "For individuals who have already received the MenC conjugate vaccine at age 10 years or over, UKHSA guidance states they should still be offered the MenACWY conjugate vaccine at the recommended age to protect against capsular groups A, W and Y, and that the MenACWY conjugate vaccine can be administered at any interval after the MenC vaccine.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Individuals who already received MenC vaccine over the age of 10 years should still be offered MenACWY conjugate vaccine at the recommended age to ensure protection against the additional capsular groups A, W and Y.",
+          "citations": [
+            {
+              "chunk_id": "C-da2345fc1ded1e3def56",
+              "quote": "Those who have already received a MenC vaccine over the age of 10 years should still be offered MenACWY conjugate vaccine at the recommended age to ensure protection against the additional capsular groups A, W and Y."
+            }
+          ]
+        },
+        {
+          "text": "The MenACWY conjugate vaccine can be administered at any interval after the MenC vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-da2345fc1ded1e3def56",
+              "quote": "The MenACWY conjugate vaccine can be administered at any interval after MenC vaccine."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "For individuals who have already received the MenC conjugate vaccine at age 10 years or over, UKHSA guidance states they should still be offered the MenACWY conjugate vaccine at the recommended age to protect against capsular groups A, W and Y, and that the MenACWY conjugate vaccine can be administered at any interval after the MenC vaccine.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Individuals who already received MenC vaccine over the age of 10 years should still be offered MenACWY conjugate vaccine at the recommended age to ensure protection against the additional capsular groups A, W and Y.",
+          "citations": [
+            {
+              "chunk_id": "C-da2345fc1ded1e3def56",
+              "quote": "Those who have already received a MenC vaccine over the age of 10 years should still be offered MenACWY conjugate vaccine at the recommended age to ensure protection against the additional capsular groups A, W and Y."
+            }
+          ]
+        },
+        {
+          "text": "The MenACWY conjugate vaccine can be administered at any interval after the MenC vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-da2345fc1ded1e3def56",
+              "quote": "The MenACWY conjugate vaccine can be administered at any interval after MenC vaccine."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "Individuals who already received MenC vaccine over the age of 10 years should still be offered MenACWY conjugate vaccine at the recommended age to ensure protection against the additional capsular groups A, W and Y. The MenACWY conjugate vaccine can be administered at any interval after the MenC vaccine.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Individuals who already received MenC vaccine over the age of 10 years should still be offered MenACWY conjugate vaccine at the recommended age to ensure protection against the additional capsular groups A, W and Y.",
+          "citations": [
+            {
+              "chunk_id": "C-da2345fc1ded1e3def56",
+              "quote": "Those who have already received a MenC vaccine over the age of 10 years should still be offered MenACWY conjugate vaccine at the recommended age to ensure protection against the additional capsular groups A, W and Y."
+            }
+          ]
+        },
+        {
+          "text": "The MenACWY conjugate vaccine can be administered at any interval after the MenC vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-da2345fc1ded1e3def56",
+              "quote": "The MenACWY conjugate vaccine can be administered at any interval after MenC vaccine."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null
+}

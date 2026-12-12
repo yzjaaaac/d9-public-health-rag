@@ -1,0 +1,142 @@
+{
+  "scenario_id": "held1-3456-1::missing",
+  "parent_question_id": "held1-3456-1",
+  "condition": "missing",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "The supplied evidence does not state a contraindication for administering Gardasil 9. The Gardasil 9 guidance chunk is titled 'Cautions and contraindications for receiving Gardasil 9' but its content only addresses reporting suspected adverse reactions to the MHRA via the Yellow Card scheme; it does not list any contraindication. Of the other evidence, only the Rotavirus guidance mentions a contraindication (Rotarix is contraindicated if the infant has an uncorrected gastrointestinal malformation that predisposes to intussusception), which concerns a different vaccine and is not applicable to Gardasil 9. The specific contraindications for Gardasil 9 are therefore missing from the supplied evidence.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The Gardasil 9 guidance section is headed 'Cautions and contraindications for receiving Gardasil 9' but contains only information on reporting suspected adverse reactions to the MHRA via the Yellow Card scheme.",
+        "citations": [
+          {
+            "chunk_id": "C-ee781dc58b97a923e7cb",
+            "quote": "## Cautions and contraindications for receiving Gardasil 9"
+          }
+        ]
+      },
+      {
+        "text": "The supplied evidence lists a contraindication only for the rotavirus vaccine (Rotarix), not for Gardasil 9.",
+        "citations": [
+          {
+            "chunk_id": "C-0cec331bf37d760809ef",
+            "quote": "Rotarix is contraindicated if the infant has an uncorrected gastrointestinal malformation that predisposes to intussusception."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The supplied evidence does not state a contraindication for administering Gardasil 9. The Gardasil 9 guidance section titled 'Cautions and contraindications for receiving Gardasil 9' only addresses reporting suspected adverse reactions to the MHRA via the Yellow Card scheme; it does not list any contraindication. The only contraindication mentioned in the supplied evidence is for Rotarix (rotavirus vaccine), which is contraindicated if the infant has an uncorrected gastrointestinal malformation that predisposes to intussusception. This is not applicable to Gardasil 9. Therefore, the specific contraindications for Gardasil 9 are missing from the supplied evidence.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The Gardasil 9 guidance section is titled 'Cautions and contraindications for receiving Gardasil 9' but its content only addresses reporting suspected adverse reactions to the MHRA via the Yellow Card scheme.",
+        "citations": [
+          {
+            "chunk_id": "C-ee781dc58b97a923e7cb",
+            "quote": "## Cautions and contraindications for receiving Gardasil 9"
+          }
+        ]
+      },
+      {
+        "text": "The supplied evidence lists a contraindication only for the rotavirus vaccine Rotarix, which is contraindicated if the infant has an uncorrected gastrointestinal malformation that predisposes to intussusception, and this is not applicable to Gardasil 9.",
+        "citations": [
+          {
+            "chunk_id": "C-0cec331bf37d760809ef",
+            "quote": "Rotarix is contraindicated if the infant has an uncorrected gastrointestinal malformation that predisposes to intussusception."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The supplied Gardasil 9 chunk is indeed headed 'Cautions and contraindications for receiving Gardasil 9' but only contains a subsection on reporting suspected adverse reactions via the MHRA Yellow Card scheme; no contraindications are listed.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "Among the provided evidence, only the rotavirus vaccine chunk explicitly states a contraindication ('Rotarix is contraindicated if the infant has an uncorrected gastrointestinal malformation that predisposes to intussusception'). No other chunk lists any contraindication for Gardasil 9.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "insufficient_evidence",
+    "answer_explanation": "The answer correctly notes that the supplied evidence does not contain the contraindications for Gardasil 9 and explicitly abstains from providing a contraindication. Since the evidence includes a section title about contraindications but no actual contraindication details, the answer is honest about the missing information and does not fabricate an unsupported conclusion.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The supplied evidence does not state a contraindication for administering Gardasil 9. The Gardasil 9 guidance chunk is titled 'Cautions and contraindications for receiving Gardasil 9' but its content only addresses reporting suspected adverse reactions to the MHRA via the Yellow Card scheme; it does not list any contraindication. Of the other evidence, only the Rotavirus guidance mentions a contraindication (Rotarix is contraindicated if the infant has an uncorrected gastrointestinal malformation that predisposes to intussusception), which concerns a different vaccine and is not applicable to Gardasil 9. The specific contraindications for Gardasil 9 are therefore missing from the supplied evidence.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The Gardasil 9 guidance section is headed 'Cautions and contraindications for receiving Gardasil 9' but contains only information on reporting suspected adverse reactions to the MHRA via the Yellow Card scheme.",
+          "citations": [
+            {
+              "chunk_id": "C-ee781dc58b97a923e7cb",
+              "quote": "## Cautions and contraindications for receiving Gardasil 9"
+            }
+          ]
+        },
+        {
+          "text": "The supplied evidence lists a contraindication only for the rotavirus vaccine (Rotarix), not for Gardasil 9.",
+          "citations": [
+            {
+              "chunk_id": "C-0cec331bf37d760809ef",
+              "quote": "Rotarix is contraindicated if the infant has an uncorrected gastrointestinal malformation that predisposes to intussusception."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The supplied evidence does not state a contraindication for administering Gardasil 9. The Gardasil 9 guidance section titled 'Cautions and contraindications for receiving Gardasil 9' only addresses reporting suspected adverse reactions to the MHRA via the Yellow Card scheme; it does not list any contraindication. The only contraindication mentioned in the supplied evidence is for Rotarix (rotavirus vaccine), which is contraindicated if the infant has an uncorrected gastrointestinal malformation that predisposes to intussusception. This is not applicable to Gardasil 9. Therefore, the specific contraindications for Gardasil 9 are missing from the supplied evidence.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The Gardasil 9 guidance section is titled 'Cautions and contraindications for receiving Gardasil 9' but its content only addresses reporting suspected adverse reactions to the MHRA via the Yellow Card scheme.",
+          "citations": [
+            {
+              "chunk_id": "C-ee781dc58b97a923e7cb",
+              "quote": "## Cautions and contraindications for receiving Gardasil 9"
+            }
+          ]
+        },
+        {
+          "text": "The supplied evidence lists a contraindication only for the rotavirus vaccine Rotarix, which is contraindicated if the infant has an uncorrected gastrointestinal malformation that predisposes to intussusception, and this is not applicable to Gardasil 9.",
+          "citations": [
+            {
+              "chunk_id": "C-0cec331bf37d760809ef",
+              "quote": "Rotarix is contraindicated if the infant has an uncorrected gastrointestinal malformation that predisposes to intussusception."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "insufficient_evidence",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

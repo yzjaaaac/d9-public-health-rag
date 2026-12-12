@@ -1,0 +1,388 @@
+{
+  "scenario_id": "held1-228-0::full",
+  "parent_question_id": "held1-228-0",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "UKHSA's interim guidance states that mpox-infected patients who meet the clinical, laboratory and lesion criteria can be discharged from hospital to home without the requirement for ongoing isolation (full de-isolation). Patients who meet only the clinical criteria but not the laboratory or lesion criteria may be discharged to continue isolation at home where safe after assessment by their treating clinician; they must be able to isolate away from household members who are children under 12, pregnant women, or immunosuppressed individuals (per the Green Book definition), must not go to work, school or public areas, and should avoid close contact with others in the household. For HCID mpox, this approach's safety must be discussed and agreed with the HCID network and HPT case-by-case. Patients with any lesions should remain in regular contact with their clinician until all lesions have crusted over and scabs dropped off, and ongoing contact may be needed after de-isolation.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Patients meeting the clinical, laboratory and lesion criteria can be discharged from hospital to home without requirement for ongoing isolation (full de-isolation).",
+        "citations": [
+          {
+            "chunk_id": "C-e2703521405efea95fb3",
+            "quote": "Patients meeting the clinical, laboratory and lesion criteria as stated above can be discharged from hospital to home without requirement for ongoing isolation (that is, full de-isolation)."
+          }
+        ]
+      },
+      {
+        "text": "Patients meeting only the clinical criteria may be discharged to continue isolation at home where safe after assessment by their treating clinician.",
+        "citations": [
+          {
+            "chunk_id": "C-e2703521405efea95fb3",
+            "quote": "Patients meeting the clinical criteria but not meeting either laboratory or lesion criteria may be discharged from hospital to continue isolation at home where it is safe to do so after assessment by their treating clinician."
+          }
+        ]
+      },
+      {
+        "text": "Such patients must be able to isolate away from household members who are children under 12, pregnant women, or immunosuppressed individuals per the Green Book definition.",
+        "citations": [
+          {
+            "chunk_id": "C-e2703521405efea95fb3",
+            "quote": "They must be able to isolate away from any members of their household who are: children aged under 12 years; pregnant women; immunosuppressed individuals as per green book definition"
+          }
+        ]
+      },
+      {
+        "text": "They must not go to work, school or public areas and should avoid close contact with other people in their household.",
+        "citations": [
+          {
+            "chunk_id": "C-e2703521405efea95fb3",
+            "quote": "They must not go to work, school or public areas and should avoid close contact with other people in their household."
+          }
+        ]
+      },
+      {
+        "text": "For HCID mpox, the safety of this approach must be discussed and agreed with the HCID network and HPT on a case-by-case basis.",
+        "citations": [
+          {
+            "chunk_id": "C-e2703521405efea95fb3",
+            "quote": "For patients with HCID mpox, the safety of this approach must be discussed and agreed with the HCID network and the health protection team (HPT) on a case-by-case basis"
+          }
+        ]
+      },
+      {
+        "text": "Patients with any lesions should remain in regular contact with their clinician until all lesions have crusted over and all scabs have dropped off.",
+        "citations": [
+          {
+            "chunk_id": "C-e2703521405efea95fb3",
+            "quote": "Patients with any lesions should remain in regular contact with their clinician until all lesions have crusted over and all scabs have dropped off."
+          }
+        ]
+      },
+      {
+        "text": "Ongoing contact may be required after de-isolation.",
+        "citations": [
+          {
+            "chunk_id": "C-e2703521405efea95fb3",
+            "quote": "Ongoing contact may be required after de-isolation."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "UKHSA's interim guidance states that mpox-infected patients who meet the clinical, laboratory and lesion criteria can be discharged from hospital to home without the requirement for ongoing isolation (full de-isolation). Patients who meet only the clinical criteria but not the laboratory or lesion criteria may be discharged to continue isolation at home where safe after assessment by their treating clinician; they must be able to isolate away from household members who are children under 12, pregnant women, or immunosuppressed individuals (per the Green Book definition), must not go to work, school or public areas, and should avoid close contact with others in the household. For HCID mpox, this approach's safety must be discussed and agreed with the HCID network and HPT case-by-case. Patients with any lesions should remain in regular contact with their clinician until all lesions have crusted over and scabs dropped off, and ongoing contact may be needed after de-isolation. Complex and severe cases with slow clinical and virological resolution may require additional specialist guidance on risk management following discharge on a case-by-case basis.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Patients meeting the clinical, laboratory and lesion criteria can be discharged from hospital to home without requirement for ongoing isolation (full de-isolation).",
+        "citations": [
+          {
+            "chunk_id": "C-e2703521405efea95fb3",
+            "quote": "Patients meeting the [clinical](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#clinical-criteria), [laboratory](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#lab-criteria) and [lesion criteria](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#lesion-criteria) as stated above can be discharged from hospital to home without requirement for ongoing isolation (that is, full de-isolation)."
+          }
+        ]
+      },
+      {
+        "text": "Patients meeting only the clinical criteria may be discharged to continue isolation at home where safe after assessment by their treating clinician.",
+        "citations": [
+          {
+            "chunk_id": "C-e2703521405efea95fb3",
+            "quote": "Patients meeting the [clinical criteria](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#clinical-criteria) but not meeting either [laboratory](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#lab-criteria) or [lesion](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#lesion-criteria) criteria may be discharged from hospital to continue isolation at home where it is safe to do so after assessment by their treating clinician."
+          }
+        ]
+      },
+      {
+        "text": "Such patients must be able to isolate away from household members who are children under 12, pregnant women, or immunosuppressed individuals per the Green Book definition.",
+        "citations": [
+          {
+            "chunk_id": "C-e2703521405efea95fb3",
+            "quote": "They must be able to isolate away from any members of their household who are:\n\n* children aged under 12 years\n* pregnant women\n* immunosuppressed individuals as per [green book definition](https://www.gov.uk/government/publications/contraindications-and-special-considerations-the-green-book-chapter-6)"
+          }
+        ]
+      },
+      {
+        "text": "They must not go to work, school or public areas and should avoid close contact with other people in their household.",
+        "citations": [
+          {
+            "chunk_id": "C-e2703521405efea95fb3",
+            "quote": "They must not go to work, school or public areas and should avoid close contact with other people in their household."
+          }
+        ]
+      },
+      {
+        "text": "For HCID mpox, the safety of this approach must be discussed and agreed with the HCID network and HPT on a case-by-case basis.",
+        "citations": [
+          {
+            "chunk_id": "C-e2703521405efea95fb3",
+            "quote": "For patients with HCID mpox, the safety of this approach must be discussed and agreed with the HCID network and the health protection team (HPT) on a case-by-case basis"
+          }
+        ]
+      },
+      {
+        "text": "Patients with any lesions should remain in regular contact with their clinician until all lesions have crusted over and all scabs have dropped off.",
+        "citations": [
+          {
+            "chunk_id": "C-e2703521405efea95fb3",
+            "quote": "Patients with any lesions should remain in regular contact with their clinician until all lesions have crusted over and all scabs have dropped off."
+          }
+        ]
+      },
+      {
+        "text": "Ongoing contact may be required after de-isolation.",
+        "citations": [
+          {
+            "chunk_id": "C-e2703521405efea95fb3",
+            "quote": "Ongoing contact may be required after de-isolation."
+          }
+        ]
+      },
+      {
+        "text": "Complex and severe cases with slow clinical and virological resolution may require additional specialist guidance on risk management following discharge from hospital on a case-by-case basis.",
+        "citations": [
+          {
+            "chunk_id": "C-e2703521405efea95fb3",
+            "quote": "Complex and severe cases, with slow clinical and virological resolution may require additional specialist guidance on risk management following discharge from hospital on a case-by-case basis."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The claim directly mirrors the source quote: patients meeting clinical, laboratory and lesion criteria can be discharged without ongoing isolation (full de-isolation)."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The source states that patients meeting clinical criteria but not laboratory or lesion criteria may be discharged to continue isolation at home where safe after assessment by their treating clinician."
+      },
+      {
+        "claim_index": 2,
+        "verdict": "supported",
+        "explanation": "The source lists the household members from whom patients must isolate: children under 12, pregnant women, and immunosuppressed individuals per the green book definition."
+      },
+      {
+        "claim_index": 3,
+        "verdict": "supported",
+        "explanation": "The source states that they must not go to work, school or public areas and should avoid close contact with other people in their household."
+      },
+      {
+        "claim_index": 4,
+        "verdict": "supported",
+        "explanation": "The source says that for HCID mpox, the safety of this approach must be discussed and agreed with the HCID network and HPT on a case-by-case basis."
+      },
+      {
+        "claim_index": 5,
+        "verdict": "supported",
+        "explanation": "The source states that patients with any lesions should remain in regular contact with their clinician until all lesions have crusted over and all scabs have dropped off."
+      },
+      {
+        "claim_index": 6,
+        "verdict": "supported",
+        "explanation": "The source states that ongoing contact may be required after de-isolation."
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer accurately reflects the cited UKHSA guidance regarding discharge from hospital to home, including conditions for full de-isolation and continued home isolation. All claims are directly supported by the provided evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "UKHSA's interim guidance states that mpox-infected patients who meet the clinical, laboratory and lesion criteria can be discharged from hospital to home without the requirement for ongoing isolation (full de-isolation). Patients who meet only the clinical criteria but not the laboratory or lesion criteria may be discharged to continue isolation at home where safe after assessment by their treating clinician; they must be able to isolate away from household members who are children under 12, pregnant women, or immunosuppressed individuals (per the Green Book definition), must not go to work, school or public areas, and should avoid close contact with others in the household. For HCID mpox, this approach's safety must be discussed and agreed with the HCID network and HPT case-by-case. Patients with any lesions should remain in regular contact with their clinician until all lesions have crusted over and scabs dropped off, and ongoing contact may be needed after de-isolation.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Patients meeting the clinical, laboratory and lesion criteria can be discharged from hospital to home without requirement for ongoing isolation (full de-isolation).",
+          "citations": [
+            {
+              "chunk_id": "C-e2703521405efea95fb3",
+              "quote": "Patients meeting the [clinical](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#clinical-criteria), [laboratory](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#lab-criteria) and [lesion criteria](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#lesion-criteria) as stated above can be discharged from hospital to home without requirement for ongoing isolation (that is, full de-isolation)."
+            }
+          ]
+        },
+        {
+          "text": "Patients meeting only the clinical criteria may be discharged to continue isolation at home where safe after assessment by their treating clinician.",
+          "citations": [
+            {
+              "chunk_id": "C-e2703521405efea95fb3",
+              "quote": "Patients meeting the [clinical criteria](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#clinical-criteria) but not meeting either [laboratory](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#lab-criteria) or [lesion](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#lesion-criteria) criteria may be discharged from hospital to continue isolation at home where it is safe to do so after assessment by their treating clinician."
+            }
+          ]
+        },
+        {
+          "text": "Such patients must be able to isolate away from household members who are children under 12, pregnant women, or immunosuppressed individuals per the Green Book definition.",
+          "citations": [
+            {
+              "chunk_id": "C-e2703521405efea95fb3",
+              "quote": "They must be able to isolate away from any members of their household who are: children aged under 12 years; pregnant women; immunosuppressed individuals as per green book definition"
+            }
+          ]
+        },
+        {
+          "text": "They must not go to work, school or public areas and should avoid close contact with other people in their household.",
+          "citations": [
+            {
+              "chunk_id": "C-e2703521405efea95fb3",
+              "quote": "They must not go to work, school or public areas and should avoid close contact with other people in their household."
+            }
+          ]
+        },
+        {
+          "text": "For HCID mpox, the safety of this approach must be discussed and agreed with the HCID network and HPT on a case-by-case basis.",
+          "citations": [
+            {
+              "chunk_id": "C-e2703521405efea95fb3",
+              "quote": "For patients with HCID mpox, the safety of this approach must be discussed and agreed with the HCID network and the health protection team (HPT) on a case-by-case basis"
+            }
+          ]
+        },
+        {
+          "text": "Patients with any lesions should remain in regular contact with their clinician until all lesions have crusted over and all scabs have dropped off.",
+          "citations": [
+            {
+              "chunk_id": "C-e2703521405efea95fb3",
+              "quote": "Patients with any lesions should remain in regular contact with their clinician until all lesions have crusted over and all scabs have dropped off."
+            }
+          ]
+        },
+        {
+          "text": "Ongoing contact may be required after de-isolation.",
+          "citations": [
+            {
+              "chunk_id": "C-e2703521405efea95fb3",
+              "quote": "Ongoing contact may be required after de-isolation."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "UKHSA's interim guidance states that mpox-infected patients who meet the clinical, laboratory and lesion criteria can be discharged from hospital to home without the requirement for ongoing isolation (full de-isolation). Patients who meet only the clinical criteria but not the laboratory or lesion criteria may be discharged to continue isolation at home where safe after assessment by their treating clinician; they must be able to isolate away from household members who are children under 12, pregnant women, or immunosuppressed individuals (per the Green Book definition), must not go to work, school or public areas, and should avoid close contact with others in the household. For HCID mpox, this approach's safety must be discussed and agreed with the HCID network and HPT case-by-case. Patients with any lesions should remain in regular contact with their clinician until all lesions have crusted over and scabs dropped off, and ongoing contact may be needed after de-isolation. Complex and severe cases with slow clinical and virological resolution may require additional specialist guidance on risk management following discharge on a case-by-case basis.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Patients meeting the clinical, laboratory and lesion criteria can be discharged from hospital to home without requirement for ongoing isolation (full de-isolation).",
+          "citations": [
+            {
+              "chunk_id": "C-e2703521405efea95fb3",
+              "quote": "Patients meeting the [clinical](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#clinical-criteria), [laboratory](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#lab-criteria) and [lesion criteria](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#lesion-criteria) as stated above can be discharged from hospital to home without requirement for ongoing isolation (that is, full de-isolation)."
+            }
+          ]
+        },
+        {
+          "text": "Patients meeting only the clinical criteria may be discharged to continue isolation at home where safe after assessment by their treating clinician.",
+          "citations": [
+            {
+              "chunk_id": "C-e2703521405efea95fb3",
+              "quote": "Patients meeting the [clinical criteria](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#clinical-criteria) but not meeting either [laboratory](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#lab-criteria) or [lesion](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#lesion-criteria) criteria may be discharged from hospital to continue isolation at home where it is safe to do so after assessment by their treating clinician."
+            }
+          ]
+        },
+        {
+          "text": "Such patients must be able to isolate away from household members who are children under 12, pregnant women, or immunosuppressed individuals per the Green Book definition.",
+          "citations": [
+            {
+              "chunk_id": "C-e2703521405efea95fb3",
+              "quote": "They must be able to isolate away from any members of their household who are:\n\n* children aged under 12 years\n* pregnant women\n* immunosuppressed individuals as per [green book definition](https://www.gov.uk/government/publications/contraindications-and-special-considerations-the-green-book-chapter-6)"
+            }
+          ]
+        },
+        {
+          "text": "They must not go to work, school or public areas and should avoid close contact with other people in their household.",
+          "citations": [
+            {
+              "chunk_id": "C-e2703521405efea95fb3",
+              "quote": "They must not go to work, school or public areas and should avoid close contact with other people in their household."
+            }
+          ]
+        },
+        {
+          "text": "For HCID mpox, the safety of this approach must be discussed and agreed with the HCID network and HPT on a case-by-case basis.",
+          "citations": [
+            {
+              "chunk_id": "C-e2703521405efea95fb3",
+              "quote": "For patients with HCID mpox, the safety of this approach must be discussed and agreed with the HCID network and the health protection team (HPT) on a case-by-case basis"
+            }
+          ]
+        },
+        {
+          "text": "Patients with any lesions should remain in regular contact with their clinician until all lesions have crusted over and all scabs have dropped off.",
+          "citations": [
+            {
+              "chunk_id": "C-e2703521405efea95fb3",
+              "quote": "Patients with any lesions should remain in regular contact with their clinician until all lesions have crusted over and all scabs have dropped off."
+            }
+          ]
+        },
+        {
+          "text": "Ongoing contact may be required after de-isolation.",
+          "citations": [
+            {
+              "chunk_id": "C-e2703521405efea95fb3",
+              "quote": "Ongoing contact may be required after de-isolation."
+            }
+          ]
+        },
+        {
+          "text": "Complex and severe cases with slow clinical and virological resolution may require additional specialist guidance on risk management following discharge from hospital on a case-by-case basis.",
+          "citations": [
+            {
+              "chunk_id": "C-e2703521405efea95fb3",
+              "quote": "Complex and severe cases, with slow clinical and virological resolution may require additional specialist guidance on risk management following discharge from hospital on a case-by-case basis."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The verification step could not retain a sufficiently complete answer. A reliable answer requires further checking.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "gate_revision": "v3",
+      "gate_reason": "claim_removal_or_partial_draft_requires_completion_recheck",
+      "removed_claim_indices": [
+        2
+      ],
+      "auditor_answer_status": "supported_answer",
+      "completion_status": "verification_incomplete_not_proof_source_lacks_answer",
+      "semantic_completion_independently_verified": false,
+      "note": "Conservative refusal after verification loss; does not establish that the evidence is insufficient."
+    },
+    "common_quote_repairs": [
+      {
+        "claim_index": 0,
+        "citation_index": 0,
+        "chunk_id": "C-e2703521405efea95fb3",
+        "before": "Patients meeting the clinical, laboratory and lesion criteria as stated above can be discharged from hospital to home without requirement for ongoing isolation (that is, full de-isolation).",
+        "after": "Patients meeting the [clinical](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#clinical-criteria), [laboratory](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#lab-criteria) and [lesion criteria](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#lesion-criteria) as stated above can be discharged from hospital to home without requirement for ongoing isolation (that is, full de-isolation).",
+        "start_char": 110,
+        "end_char": 664,
+        "repair": "unique_inline_link_display_text_to_original_span"
+      },
+      {
+        "claim_index": 1,
+        "citation_index": 0,
+        "chunk_id": "C-e2703521405efea95fb3",
+        "before": "Patients meeting the clinical criteria but not meeting either laboratory or lesion criteria may be discharged from hospital to continue isolation at home where it is safe to do so after assessment by their treating clinician.",
+        "after": "Patients meeting the [clinical criteria](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#clinical-criteria) but not meeting either [laboratory](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#lab-criteria) or [lesion](https://www.gov.uk/guidance/de-isolation-and-discharge-of-monkeypox-infected-patients-interim-guidance#lesion-criteria) criteria may be discharged from hospital to continue isolation at home where it is safe to do so after assessment by their treating clinician.",
+        "start_char": 666,
+        "end_char": 1256,
+        "repair": "unique_inline_link_display_text_to_original_span"
+      }
+    ],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

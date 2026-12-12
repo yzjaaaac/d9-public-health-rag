@@ -1,0 +1,197 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "ordinary_review",
+    "J2": "baseline",
+    "J3": "span_verification"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-17770-0-p1": "covered",
+          "held1-17770-0-p2": "covered",
+          "held1-17770-0-p3": "covered",
+          "held1-17770-0-p4": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "All four symptom points are correctly reported from the diagnostic algorithm, but the antidote-management claims rely on truncated quote fragments lacking the coordinating structure.",
+        "issues": [
+          {
+            "assertion": "Guidance directs to specific antidotes and manage as nerve agents/organophosphate when these features are present.",
+            "evidence_id": "C-5dfff550571f18e5b3e9",
+            "reason": "Supported by the YES branch in the chunk, though the quoted spans are fragmentary."
+          },
+          {
+            "assertion": "Pinpoint/small pupils with painful dim vision.",
+            "evidence_id": "C-5dfff550571f18e5b3e9",
+            "reason": "Source lists these as a checklist item; 'with' slightly recasts as conjoined but acceptable."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 4,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 5,
+            "support": "supported",
+            "citation_support": "partial"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-17770-0-p1": "covered",
+          "held1-17770-0-p2": "covered",
+          "held1-17770-0-p3": "covered",
+          "held1-17770-0-p4": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "Symptom points all match the diagnostic algorithm; several quotes are fragmentary rather than full checklist items.",
+        "issues": [
+          {
+            "assertion": "If these are present, guidance directs to specific antidotes and manage as nerve agents/organophosphate.",
+            "evidence_id": "C-5dfff550571f18e5b3e9",
+            "reason": "YES branch supports this; quoted fragments are truncated but consistent."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 4,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 5,
+            "support": "supported",
+            "citation_support": "partial"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "answer",
+        "support": "supported",
+        "completion": "complete",
+        "point_coverage": {
+          "held1-17770-0-p1": "covered",
+          "held1-17770-0-p2": "covered",
+          "held1-17770-0-p3": "covered",
+          "held1-17770-0-p4": "covered"
+        },
+        "refusal": "not_applicable",
+        "citation_completeness": "partial",
+        "reason": "All symptom points are reported correctly; quotes are truncated fragments and the antidote claim's citation ends before the organophosphate object is supplied.",
+        "issues": [
+          {
+            "assertion": "When these features are present, guidance directs to specific antidotes and manage as nerve agents/organophosphate.",
+            "evidence_id": "C-5dfff550571f18e5b3e9",
+            "reason": "Substantively supported by the YES branch; cited spans are partial fragments."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 4,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 5,
+            "support": "supported",
+            "citation_support": "partial"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": true,
+          "evidence_gap_only": false,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "Reference points align with the diagnostic algorithm chunk C-5dfff550571f18e5b3e9; no unresolved table/provenance issue affecting evaluation.",
+    "clinical_truth": "not_evaluated"
+  }
+}

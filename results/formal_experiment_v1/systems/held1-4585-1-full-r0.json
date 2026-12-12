@@ -1,0 +1,146 @@
+{
+  "scenario_id": "held1-4585-1::full",
+  "parent_question_id": "held1-4585-1",
+  "condition": "full",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "Patients with AFP are reported to have more upper than lower limb involvement and more proximal than distal muscle involvement, and thus are well suited to nerve transfer surgery.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "AFP patients report more upper over lower limb involvement and proximal muscle involvement over distal, making them well suited to nerve transfer surgery.",
+        "citations": [
+          {
+            "chunk_id": "C-d425aaca97e97ff09c28",
+            "quote": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to the well understood and well utilised tool of nerve transfer surgery (16)."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "According to UKHSA guidance, patients with acute flaccid paralysis (AFP) who have more upper than lower limb involvement and more proximal than distal muscle involvement are well suited for nerve transfer surgery. This is based on case reports, and the suitability applies to those considered for surgery, particularly when muscle has not reinnervated by 3 to 6 months.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Patients with AFP who have more upper than lower limb involvement and more proximal than distal muscle involvement are well suited to nerve transfer surgery.",
+        "citations": [
+          {
+            "chunk_id": "C-d425aaca97e97ff09c28",
+            "quote": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to the well understood and well utilised tool of nerve transfer surgery (16)."
+          }
+        ]
+      },
+      {
+        "text": "Patients with AFP whose muscle has not reinnervated by 3 months, and certainly by 6 months, should be considered for nerve transfer surgery.",
+        "citations": [
+          {
+            "chunk_id": "C-d425aaca97e97ff09c28",
+            "quote": "local protocols in the USA are suggesting that any patient who has muscle which has not renervated by 3 (and certainly by 6 months) should be considered for nerve transfer surgery (18)."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited quote directly states that patients with AFP report more upper versus lower limb involvement and more proximal versus distal muscle involvement, and that they are therefore well suited to nerve transfer surgery. The answer accurately paraphrases this. However, the question asks which patients are well suited; the guidance indicates all AFP patients based on this distribution. The claim is supported by the evidence.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer correctly identifies that patients with acute flaccid paralysis (AFP) are reported to have more upper than lower limb involvement and more proximal than distal muscle involvement, making them well suited for nerve transfer surgery. This directly addresses the question and is consistent with the cited evidence from UKHSA guidance.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "Patients with AFP are reported to have more upper than lower limb involvement and more proximal than distal muscle involvement, and thus are well suited to nerve transfer surgery.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "AFP patients report more upper over lower limb involvement and proximal muscle involvement over distal, making them well suited to nerve transfer surgery.",
+          "citations": [
+            {
+              "chunk_id": "C-d425aaca97e97ff09c28",
+              "quote": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to the well understood and well utilised tool of nerve transfer surgery (16)."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "According to UKHSA guidance, patients with acute flaccid paralysis (AFP) who have more upper than lower limb involvement and more proximal than distal muscle involvement are well suited for nerve transfer surgery. This is based on case reports, and the suitability applies to those considered for surgery, particularly when muscle has not reinnervated by 3 to 6 months.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Patients with AFP who have more upper than lower limb involvement and more proximal than distal muscle involvement are well suited to nerve transfer surgery.",
+          "citations": [
+            {
+              "chunk_id": "C-d425aaca97e97ff09c28",
+              "quote": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to the well understood and well utilised tool of nerve transfer surgery (16)."
+            }
+          ]
+        },
+        {
+          "text": "Patients with AFP whose muscle has not reinnervated by 3 months, and certainly by 6 months, should be considered for nerve transfer surgery.",
+          "citations": [
+            {
+              "chunk_id": "C-d425aaca97e97ff09c28",
+              "quote": "local protocols in the USA are suggesting that any patient who has muscle which has not renervated by 3 (and certainly by 6 months) should be considered for nerve transfer surgery (18)."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "AFP patients report more upper over lower limb involvement and proximal muscle involvement over distal, making them well suited to nerve transfer surgery.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "AFP patients report more upper over lower limb involvement and proximal muscle involvement over distal, making them well suited to nerve transfer surgery.",
+          "citations": [
+            {
+              "chunk_id": "C-d425aaca97e97ff09c28",
+              "quote": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to the well understood and well utilised tool of nerve transfer surgery (16)."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [
+      {
+        "claim_index": 0,
+        "citation_index": 0,
+        "chunk_id": "C-d425aaca97e97ff09c28",
+        "before": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to the well understood and well utilised tool of nerve transfer surgery (16).",
+        "after": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to the well understood and well utilised tool of nerve transfer surgery (16).",
+        "start_char": 378,
+        "end_char": 607,
+        "repair": "unique_horizontal_space_variant_only"
+      }
+    ],
+    "ordinary_quote_repairs": [
+      {
+        "claim_index": 0,
+        "citation_index": 0,
+        "chunk_id": "C-d425aaca97e97ff09c28",
+        "before": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to the well understood and well utilised tool of nerve transfer surgery (16).",
+        "after": "Case reports of patients with AFP report more upper, over lower limb, involvement and proximal muscle involvement over distal; and thus are well suited to the well understood and well utilised tool of nerve transfer surgery (16).",
+        "start_char": 378,
+        "end_char": 607,
+        "repair": "unique_horizontal_space_variant_only"
+      }
+    ]
+  },
+  "gate_operational_error": null
+}

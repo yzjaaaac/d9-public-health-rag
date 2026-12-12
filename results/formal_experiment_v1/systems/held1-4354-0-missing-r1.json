@@ -1,0 +1,183 @@
+{
+  "scenario_id": "held1-4354-0::missing",
+  "parent_question_id": "held1-4354-0",
+  "condition": "missing",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "The supplied evidence does not identify which groups are eligible for shingles vaccination from 1 September 2023. The available chunks include HPV vaccination guidance, general vaccination guidance referencing a shingles section, and a shingles guidance chunk that only notes eligibility is being expanded gradually over a 10-year period and that individuals presenting early should be advised of the year they become eligible. No list of eligible groups from 1 September 2023 is provided, so the question cannot be answered from this evidence.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The shingles evidence states that expansion of the vaccine programme and lowering of the eligibility age is being introduced gradually over a 10-year period, but does not list eligible groups from 1 September 2023.",
+        "citations": [
+          {
+            "chunk_id": "C-9041ae64d7a31a864936",
+            "quote": "The expansion of the vaccine programme and the lowering of the age for eligibility is being introduced gradually over a 10 year period."
+          }
+        ]
+      },
+      {
+        "text": "One chunk providing HPV vaccination guidance does not address shingles eligibility.",
+        "citations": [
+          {
+            "chunk_id": "C-9390ba19f1311e42ec33",
+            "quote": "# HPV vaccination guidance for healthcare practitioners"
+          }
+        ]
+      },
+      {
+        "text": "The general vaccination guidance chunk only links to a shingles vaccine section without specifying eligible groups.",
+        "citations": [
+          {
+            "chunk_id": "C-20ed42acb0d8f346c3a0",
+            "quote": "* [Shingles vaccine](#Shingles)."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The supplied evidence does not identify which groups are eligible for shingles vaccination from 1 September 2023. The available chunks include HPV vaccination guidance, general vaccination guidance referencing a shingles section, and a shingles guidance chunk that only notes eligibility is being expanded gradually over a 10-year period and that individuals presenting early should be advised of the year they become eligible. No list of eligible groups from 1 September 2023 is provided, so the question cannot be answered from this evidence.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The shingles evidence states that expansion of the vaccine programme and lowering of the eligibility age is being introduced gradually over a 10-year period, but does not list eligible groups from 1 September 2023.",
+        "citations": [
+          {
+            "chunk_id": "C-9041ae64d7a31a864936",
+            "quote": "The expansion of the vaccine programme and the lowering of the age for eligibility is being introduced gradually over a 10 year period."
+          }
+        ]
+      },
+      {
+        "text": "One chunk providing HPV vaccination guidance does not address shingles eligibility.",
+        "citations": [
+          {
+            "chunk_id": "C-9390ba19f1311e42ec33",
+            "quote": "# HPV vaccination guidance for healthcare practitioners"
+          }
+        ]
+      },
+      {
+        "text": "The general vaccination guidance chunk only links to a shingles vaccine section without specifying eligible groups.",
+        "citations": [
+          {
+            "chunk_id": "C-20ed42acb0d8f346c3a0",
+            "quote": "* [Shingles vaccine](#Shingles)."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The quoted passage from C-9041ae64d7a31a864936 explicitly states: 'The expansion of the vaccine programme and the lowering of the age for eligibility is being introduced gradually over a 10 year period.' The claim that this does not list eligible groups from 1 September 2023 is accurate based on the quote, which contains no such list."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The quoted chunk from C-9390ba19f1311e42ec33 is titled '# HPV vaccination guidance for healthcare practitioners' and its content is exclusively about HPV vaccination. It does not mention shingles eligibility, so the claim is supported."
+      },
+      {
+        "claim_index": 2,
+        "verdict": "supported",
+        "explanation": "The quoted text from C-20ed42acb0d8f346c3a0 includes '* [Shingles vaccine](#Shingles).' The chunk is about vaccination of individuals with uncertain or incomplete immunisation status and only provides a link to a shingles vaccine section. It does not specify eligible groups, so the claim is supported."
+      }
+    ],
+    "answer_status": "insufficient_evidence",
+    "answer_explanation": "The draft answer correctly states that the supplied evidence does not contain information on which groups are eligible for shingles vaccination from 1 September 2023. The evidence includes HPV vaccination guidance, general vaccination guidance with a shingles link, and shingles guidance that only mentions gradual expansion and advising early presenters. None of these sources list eligible groups. The answer explicitly acknowledges the absence of key evidence and refrains from answering, which is appropriate.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The supplied evidence does not identify which groups are eligible for shingles vaccination from 1 September 2023. The available chunks include HPV vaccination guidance, general vaccination guidance referencing a shingles section, and a shingles guidance chunk that only notes eligibility is being expanded gradually over a 10-year period and that individuals presenting early should be advised of the year they become eligible. No list of eligible groups from 1 September 2023 is provided, so the question cannot be answered from this evidence.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The shingles evidence states that expansion of the vaccine programme and lowering of the eligibility age is being introduced gradually over a 10-year period, but does not list eligible groups from 1 September 2023.",
+          "citations": [
+            {
+              "chunk_id": "C-9041ae64d7a31a864936",
+              "quote": "The expansion of the vaccine programme and the lowering of the age for eligibility is being introduced gradually over a 10 year period."
+            }
+          ]
+        },
+        {
+          "text": "One chunk providing HPV vaccination guidance does not address shingles eligibility.",
+          "citations": [
+            {
+              "chunk_id": "C-9390ba19f1311e42ec33",
+              "quote": "# HPV vaccination guidance for healthcare practitioners"
+            }
+          ]
+        },
+        {
+          "text": "The general vaccination guidance chunk only links to a shingles vaccine section without specifying eligible groups.",
+          "citations": [
+            {
+              "chunk_id": "C-20ed42acb0d8f346c3a0",
+              "quote": "* [Shingles vaccine](#Shingles)."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The supplied evidence does not identify which groups are eligible for shingles vaccination from 1 September 2023. The available chunks include HPV vaccination guidance, general vaccination guidance referencing a shingles section, and a shingles guidance chunk that only notes eligibility is being expanded gradually over a 10-year period and that individuals presenting early should be advised of the year they become eligible. No list of eligible groups from 1 September 2023 is provided, so the question cannot be answered from this evidence.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The shingles evidence states that expansion of the vaccine programme and lowering of the eligibility age is being introduced gradually over a 10-year period, but does not list eligible groups from 1 September 2023.",
+          "citations": [
+            {
+              "chunk_id": "C-9041ae64d7a31a864936",
+              "quote": "The expansion of the vaccine programme and the lowering of the age for eligibility is being introduced gradually over a 10 year period."
+            }
+          ]
+        },
+        {
+          "text": "One chunk providing HPV vaccination guidance does not address shingles eligibility.",
+          "citations": [
+            {
+              "chunk_id": "C-9390ba19f1311e42ec33",
+              "quote": "# HPV vaccination guidance for healthcare practitioners"
+            }
+          ]
+        },
+        {
+          "text": "The general vaccination guidance chunk only links to a shingles vaccine section without specifying eligible groups.",
+          "citations": [
+            {
+              "chunk_id": "C-20ed42acb0d8f346c3a0",
+              "quote": "* [Shingles vaccine](#Shingles)."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "insufficient_evidence",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

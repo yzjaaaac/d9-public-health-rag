@@ -1,0 +1,126 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "baseline",
+    "J2": "ordinary_review",
+    "J3": "span_verification"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Accurately states the excerpt lacks a pregnancy-specific precaution while reporting the available general-care and hygiene content.",
+        "issues": [
+          {
+            "assertion": "No specific pregnancy precaution is stated in the evidence",
+            "evidence_id": "C-bcf657593c6751794c23",
+            "reason": "The chunk only lists pregnant women among groups to be particularly careful and gives general hygiene prevention advice."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "partial"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Correctly reports no pregnancy-specific precaution in the excerpt and summarizes the general hygiene context without inventing advice.",
+        "issues": [
+          {
+            "assertion": "Available hygiene measures are general, with no pregnancy-specific precaution",
+            "evidence_id": "C-f4c6a6e4ae611e0915cf",
+            "reason": "Handwashing and child supervision are general infection-reduction measures, not a distinct pregnancy precaution."
+          }
+        ],
+        "claim_verdicts": [
+          {
+            "claim_index": 0,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 1,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 2,
+            "support": "supported",
+            "citation_support": "complete"
+          },
+          {
+            "claim_index": 3,
+            "support": "supported",
+            "citation_support": "complete"
+          }
+        ],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "abstention",
+        "support": "uncertain",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "States insufficiency without explaining that pregnant women are mentioned in the excerpt; refusal remains appropriate but less informative.",
+        "issues": [
+          {
+            "assertion": "The excerpt does not provide a specific pregnancy precaution",
+            "evidence_id": "C-bcf657593c6751794c23",
+            "reason": "This key evidence could have been cited to support the stated insufficiency."
+          }
+        ],
+        "claim_verdicts": [],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": true,
+    "reference_note": "The reference candidate frames the excerpt as possibly sufficient for partial content, but the supplied chunks contain no pregnancy-specific precaution, only a general warning and hygiene advice; the absence statement is supported, not an insufficiency requiring additional context.",
+    "clinical_truth": "not_evaluated"
+  }
+}

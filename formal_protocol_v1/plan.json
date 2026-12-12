@@ -1,0 +1,62 @@
+{
+  "version": "formal-plan-v1",
+  "status": "methods_and_selection_rules_fixed_data_references_pending_QA",
+  "research_question": "Does explicit claim/span verification improve grounded QA utility over ordinary RAG and a same-call-budget ordinary second pass?",
+  "base_questions": 70,
+  "reserve_candidates": 30,
+  "development_questions": 30,
+  "supplemental_scenarios": {
+    "target_missing_context": 10,
+    "target_underspecified": 10,
+    "maximum_total_scenarios": 90,
+    "selection": "Choose eligible base question families by fixed hash, not model failures. No generation until reference QA is complete.",
+    "missing_scope": "Controlled loss of supplied supporting evidence, not natural whole-corpus unanswerability.",
+    "ambiguity_scope": "Independently verify more than one applicable branch; accept conditional answers or clarification.",
+    "counting": "70 base questions plus up to20 derived scenarios; never describe them as90 independent questions.",
+    "fallback": "Report fewer valid controls rather than fabricate missing/ambiguous labels."
+  },
+  "quality_rules": {
+    "hard_exclude": [
+      "blank question/source/title",
+      "invalid answer index",
+      "exact duplicate question",
+      "development ID/title overlap",
+      "question ID already used in development diagnostics"
+    ],
+    "soft_review": [
+      "footnote/external reference dependence",
+      "table/figure extraction",
+      "multiple age/dose branches",
+      "lack of exact option span",
+      "known extraction-corruption markers",
+      "potentially incomplete conditional reference"
+    ],
+    "replacement": "Original 70 first; use reserves in original fixed hash order only for documented pre-output quality exclusions.",
+    "no_performance_filter": "Never replace a question because of an arm result, low retrieval score or inconvenient outcome."
+  },
+  "primary_outcome": "Supported-and-complete main answers / all eligible base questions, paired by question within each replicate.",
+  "secondary_metrics": {
+    "answered_error_rate": "Materially unsupported main answers / substantively answered questions; report coverage alongside it.",
+    "coverage": "Substantive answers / all questions; background-only is not an answer.",
+    "over_refusal": "Refusals on independently source-answerable contexts / source-answerable contexts.",
+    "claim_support": "Supported self-reported claims / assessed self-reported claims, with omitted-body-assertion review separately.",
+    "citation_completeness": "Substantive answers whose material assertions have sufficient cited spans / substantive answers.",
+    "retrieval": "Required reference-span/source-chunk recovery, explicitly labelled proxy because alternatives may exist.",
+    "cost": "Actual returned tokens, call counts, peak-uncached cost estimate and latency per arm."
+  },
+  "analysis": "Report each repetition and spread; cluster uncertainty estimates by source document/family, keeping controlled variants paired. Do not pool as independent N.",
+  "freeze_policy": "No changes to method/prompt/rubric based on held-out contents or outputs. Any necessary amendment is dated, justified and separately reported.",
+  "remaining_gates": [
+    "Finish held-out reference/evidence QA",
+    "Verify supplementary conditions",
+    "Audit common reviewer on human-reviewed examples",
+    "Confirm full-batch budget with known requests"
+  ],
+  "total_budget_cny": 20,
+  "paid_execution_this_preparation_step": false,
+  "negative_result": "Retain null/harmful outcomes and concrete failures; no requirement that verification wins.",
+  "references": {
+    "course": "https://nlp-course-cuhksz.github.io/final-project.html",
+    "api": "https://api-docs.deepseek.com/api/create-chat-completion/"
+  }
+}

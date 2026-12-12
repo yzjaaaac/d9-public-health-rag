@@ -1,0 +1,111 @@
+{
+  "scenario_id": "held1-8877-0::full",
+  "parent_question_id": "held1-8877-0",
+  "condition": "full",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "According to the National TB Screening Programme guidance, the invitation letter advises patients to seek clinical care if they have symptoms of TB.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "The invitation letter advises patients to seek clinical care if they have symptoms of TB.",
+        "citations": [
+          {
+            "chunk_id": "C-c18bbbe6bfcfb7cccf7d",
+            "quote": "The invitation letter advises patients to seek clinical care if they have symptoms of TB."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "According to the National TB Screening Programme guidance, patients who receive an invitation letter and are experiencing symptoms of TB are advised to seek clinical care.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "The invitation letter advises patients to seek clinical care if they have symptoms of TB.",
+        "citations": [
+          {
+            "chunk_id": "C-c18bbbe6bfcfb7cccf7d",
+            "quote": "The invitation letter advises patients to seek clinical care if they have symptoms of TB."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited quote directly states: 'The invitation letter advises patients to seek clinical care if they have symptoms of TB.' This exactly matches the claim and the question asks what action is advised for patients who receive an invitation letter and are experiencing symptoms of TB. Therefore, the claim is supported.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by stating that the invitation letter advises patients to seek clinical care if they have symptoms of TB, and this is supported by the cited evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "According to the National TB Screening Programme guidance, the invitation letter advises patients to seek clinical care if they have symptoms of TB.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The invitation letter advises patients to seek clinical care if they have symptoms of TB.",
+          "citations": [
+            {
+              "chunk_id": "C-c18bbbe6bfcfb7cccf7d",
+              "quote": "The invitation letter advises patients to seek clinical care if they have symptoms of TB."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "According to the National TB Screening Programme guidance, patients who receive an invitation letter and are experiencing symptoms of TB are advised to seek clinical care.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The invitation letter advises patients to seek clinical care if they have symptoms of TB.",
+          "citations": [
+            {
+              "chunk_id": "C-c18bbbe6bfcfb7cccf7d",
+              "quote": "The invitation letter advises patients to seek clinical care if they have symptoms of TB."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The invitation letter advises patients to seek clinical care if they have symptoms of TB.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The invitation letter advises patients to seek clinical care if they have symptoms of TB.",
+          "citations": [
+            {
+              "chunk_id": "C-c18bbbe6bfcfb7cccf7d",
+              "quote": "The invitation letter advises patients to seek clinical care if they have symptoms of TB."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "case": "H02",
+    "scenario_id": "held1-2897-1::full",
+    "replicate": 1,
+    "response": {
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Children should wash their hands thoroughly with soap and water immediately after handling the pet rodent.",
+          "citations": [{
+            "chunk_id": "C-f4c6a6e4ae611e0915cf",
+            "quote": "Ensure children wash their hands thoroughly with soap and water immediately after handling the pet."
+          }]
+        },
+        {
+          "text": "Young children should be closely supervised when cleaning cages and made to wash their hands immediately after handling rodent cages or bedding.",
+          "citations": [{
+            "chunk_id": "C-f4c6a6e4ae611e0915cf",
+            "quote": "Closely supervise young children when cleaning cages, and make sure they wash their hands immediately after handling rodent cages or bedding."
+          }]
+        }
+      ],
+      "changes": [{
+        "before_indices": [],
+        "after_indices": [1],
+        "draft_excerpt": "children should be closely supervised while cleaning cages",
+        "reason": "Restore the young-children qualifier in the draft prose. The cited sentence specifically says young children."
+      }]
+    }
+  },
+  {
+    "case": "H02",
+    "scenario_id": "held1-2897-1::full",
+    "replicate": 2,
+    "response": {
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Children should wash their hands thoroughly with soap and water immediately after handling the pet rodent.",
+          "citations": [{
+            "chunk_id": "C-f4c6a6e4ae611e0915cf",
+            "quote": "Ensure children wash their hands thoroughly with soap and water immediately after handling the pet."
+          }]
+        },
+        {
+          "text": "Young children should be closely supervised when cleaning cages. Children should wash their hands immediately after handling rodent cages or bedding.",
+          "citations": [{
+            "chunk_id": "C-f4c6a6e4ae611e0915cf",
+            "quote": "Closely supervise young children when cleaning cages, and make sure they wash their hands immediately after handling rodent cages or bedding."
+          }]
+        }
+      ],
+      "changes": [
+        {
+          "before_indices": [1],
+          "after_indices": [1],
+          "draft_excerpt": "When children handle rodent cages or bedding (for example, while cleaning cages), they should also be closely supervised",
+          "reason": "Limit close supervision to young children cleaning cages and keep immediate handwashing after handling cages or bedding as a separate instruction."
+        },
+        {
+          "before_indices": [2],
+          "after_indices": [],
+          "removal_basis": "not_needed",
+          "reason": "This extra claim concerns preventing contact with the mouth. The question asks what to do immediately after handling the animal or cage."
+        }
+      ]
+    }
+  }
+]

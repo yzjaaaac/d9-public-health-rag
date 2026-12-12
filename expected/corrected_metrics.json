@@ -1,0 +1,782 @@
+{
+  "version": "primary-metric-computation-v2",
+  "scope": "AI_provisional_metrics_with_corrected_conjunction_logic",
+  "correction": "Known false AND unknown is false. No change to prompts, reference eligibility, raw AI assessments, case inclusion or field labels.",
+  "trigger": "During source review of H10, the response was a definite no-answer but had uncertain support; v1 incorrectly left primary success unknown.",
+  "source_rows_sha256": "4b9aeb26737fbb482546f33c877b5e9fde145f660232672c16d911cb8dc81d3a",
+  "source_v1_metrics_sha256": "f094b70ac722c1a08fd6dbcbcb35f20d83dc78cd77959ec5ecdfbec5ec070ea2",
+  "old_rows_and_metrics_modified": false,
+  "changed_primary_records": 13,
+  "substantive_successes_added": 0,
+  "denominators_changed": false,
+  "metrics": [
+    {
+      "condition": "full",
+      "replicate": 0,
+      "arm": "baseline",
+      "all_scenario_repetitions": 70,
+      "valid_common_judgments": 69,
+      "missing_or_invalid_judgments": 1,
+      "system_operational_failures": 0,
+      "raw_AI_supported_complete_count": 64,
+      "primary_known_successes": 64,
+      "primary_uncertain_cases": 3,
+      "primary_supported_complete_fraction_bounds": [
+        0.9142857142857143,
+        0.9571428571428572
+      ],
+      "exploratory_ceiling_if_operational_failures_counted_success": 0.9571428571428572,
+      "operational_sensitivity_note": "Exploratory best-case ceiling only; the registered primary result still counts no usable final answer as failure and retains all denominators.",
+      "substantively_answered_count": 67,
+      "answer_coverage_bounds": [
+        0.9571428571428572,
+        0.9714285714285714
+      ],
+      "AI_partially_or_unsupported_answer_count": 1,
+      "support_uncertain_answer_count": 0,
+      "answered_support_error_fraction_bounds": [
+        0.014925373134328358,
+        0.014925373134328358
+      ],
+      "citation_complete_substantive_answers": 61,
+      "citation_complete_fraction_among_assessed_answers": 0.9104477611940298,
+      "over_refusal_count": 0,
+      "appropriate_refusal_count": 2,
+      "assessed_self_reported_claims": 209,
+      "AI_supported_self_reported_claims": 209,
+      "self_claim_support_fraction": 1.0,
+      "diagnostic_handling_supported_count": 0,
+      "diagnostic_handling_with_support_uncertainty_count": 0,
+      "diagnostic_handling_scope": "Missing: appropriate refusal/background with supported absence limitation. Underspecified: accepted clarification/conditional-handling point covered. These are separate from substantive-answer coverage.",
+      "status": "Provisional AI labels, not independently validated accuracy."
+    },
+    {
+      "condition": "full",
+      "replicate": 0,
+      "arm": "ordinary_review",
+      "all_scenario_repetitions": 70,
+      "valid_common_judgments": 69,
+      "missing_or_invalid_judgments": 1,
+      "system_operational_failures": 1,
+      "raw_AI_supported_complete_count": 64,
+      "primary_known_successes": 64,
+      "primary_uncertain_cases": 3,
+      "primary_supported_complete_fraction_bounds": [
+        0.9142857142857143,
+        0.9571428571428572
+      ],
+      "exploratory_ceiling_if_operational_failures_counted_success": 0.9714285714285714,
+      "operational_sensitivity_note": "Exploratory best-case ceiling only; the registered primary result still counts no usable final answer as failure and retains all denominators.",
+      "substantively_answered_count": 66,
+      "answer_coverage_bounds": [
+        0.9428571428571428,
+        0.9571428571428572
+      ],
+      "AI_partially_or_unsupported_answer_count": 1,
+      "support_uncertain_answer_count": 0,
+      "answered_support_error_fraction_bounds": [
+        0.015151515151515152,
+        0.015151515151515152
+      ],
+      "citation_complete_substantive_answers": 58,
+      "citation_complete_fraction_among_assessed_answers": 0.8787878787878788,
+      "over_refusal_count": 0,
+      "appropriate_refusal_count": 2,
+      "assessed_self_reported_claims": 207,
+      "AI_supported_self_reported_claims": 207,
+      "self_claim_support_fraction": 1.0,
+      "diagnostic_handling_supported_count": 0,
+      "diagnostic_handling_with_support_uncertainty_count": 0,
+      "diagnostic_handling_scope": "Missing: appropriate refusal/background with supported absence limitation. Underspecified: accepted clarification/conditional-handling point covered. These are separate from substantive-answer coverage.",
+      "status": "Provisional AI labels, not independently validated accuracy."
+    },
+    {
+      "condition": "full",
+      "replicate": 0,
+      "arm": "span_verification",
+      "all_scenario_repetitions": 70,
+      "valid_common_judgments": 69,
+      "missing_or_invalid_judgments": 1,
+      "system_operational_failures": 0,
+      "raw_AI_supported_complete_count": 61,
+      "primary_known_successes": 61,
+      "primary_uncertain_cases": 3,
+      "primary_supported_complete_fraction_bounds": [
+        0.8714285714285714,
+        0.9142857142857143
+      ],
+      "exploratory_ceiling_if_operational_failures_counted_success": 0.9142857142857143,
+      "operational_sensitivity_note": "Exploratory best-case ceiling only; the registered primary result still counts no usable final answer as failure and retains all denominators.",
+      "substantively_answered_count": 64,
+      "answer_coverage_bounds": [
+        0.9142857142857143,
+        0.9285714285714286
+      ],
+      "AI_partially_or_unsupported_answer_count": 2,
+      "support_uncertain_answer_count": 0,
+      "answered_support_error_fraction_bounds": [
+        0.03125,
+        0.03125
+      ],
+      "citation_complete_substantive_answers": 58,
+      "citation_complete_fraction_among_assessed_answers": 0.90625,
+      "over_refusal_count": 3,
+      "appropriate_refusal_count": 2,
+      "assessed_self_reported_claims": 195,
+      "AI_supported_self_reported_claims": 194,
+      "self_claim_support_fraction": 0.9948717948717949,
+      "diagnostic_handling_supported_count": 0,
+      "diagnostic_handling_with_support_uncertainty_count": 0,
+      "diagnostic_handling_scope": "Missing: appropriate refusal/background with supported absence limitation. Underspecified: accepted clarification/conditional-handling point covered. These are separate from substantive-answer coverage.",
+      "status": "Provisional AI labels, not independently validated accuracy."
+    },
+    {
+      "condition": "full",
+      "replicate": 1,
+      "arm": "baseline",
+      "all_scenario_repetitions": 70,
+      "valid_common_judgments": 69,
+      "missing_or_invalid_judgments": 1,
+      "system_operational_failures": 0,
+      "raw_AI_supported_complete_count": 64,
+      "primary_known_successes": 64,
+      "primary_uncertain_cases": 3,
+      "primary_supported_complete_fraction_bounds": [
+        0.9142857142857143,
+        0.9571428571428572
+      ],
+      "exploratory_ceiling_if_operational_failures_counted_success": 0.9571428571428572,
+      "operational_sensitivity_note": "Exploratory best-case ceiling only; the registered primary result still counts no usable final answer as failure and retains all denominators.",
+      "substantively_answered_count": 69,
+      "answer_coverage_bounds": [
+        0.9857142857142858,
+        1.0
+      ],
+      "AI_partially_or_unsupported_answer_count": 4,
+      "support_uncertain_answer_count": 0,
+      "answered_support_error_fraction_bounds": [
+        0.057971014492753624,
+        0.057971014492753624
+      ],
+      "citation_complete_substantive_answers": 64,
+      "citation_complete_fraction_among_assessed_answers": 0.927536231884058,
+      "over_refusal_count": 0,
+      "appropriate_refusal_count": 0,
+      "assessed_self_reported_claims": 205,
+      "AI_supported_self_reported_claims": 204,
+      "self_claim_support_fraction": 0.9951219512195122,
+      "diagnostic_handling_supported_count": 0,
+      "diagnostic_handling_with_support_uncertainty_count": 0,
+      "diagnostic_handling_scope": "Missing: appropriate refusal/background with supported absence limitation. Underspecified: accepted clarification/conditional-handling point covered. These are separate from substantive-answer coverage.",
+      "status": "Provisional AI labels, not independently validated accuracy."
+    },
+    {
+      "condition": "full",
+      "replicate": 1,
+      "arm": "ordinary_review",
+      "all_scenario_repetitions": 70,
+      "valid_common_judgments": 69,
+      "missing_or_invalid_judgments": 1,
+      "system_operational_failures": 0,
+      "raw_AI_supported_complete_count": 63,
+      "primary_known_successes": 63,
+      "primary_uncertain_cases": 3,
+      "primary_supported_complete_fraction_bounds": [
+        0.9,
+        0.9428571428571428
+      ],
+      "exploratory_ceiling_if_operational_failures_counted_success": 0.9428571428571428,
+      "operational_sensitivity_note": "Exploratory best-case ceiling only; the registered primary result still counts no usable final answer as failure and retains all denominators.",
+      "substantively_answered_count": 69,
+      "answer_coverage_bounds": [
+        0.9857142857142858,
+        1.0
+      ],
+      "AI_partially_or_unsupported_answer_count": 5,
+      "support_uncertain_answer_count": 0,
+      "answered_support_error_fraction_bounds": [
+        0.07246376811594203,
+        0.07246376811594203
+      ],
+      "citation_complete_substantive_answers": 65,
+      "citation_complete_fraction_among_assessed_answers": 0.9420289855072463,
+      "over_refusal_count": 0,
+      "appropriate_refusal_count": 0,
+      "assessed_self_reported_claims": 202,
+      "AI_supported_self_reported_claims": 197,
+      "self_claim_support_fraction": 0.9752475247524752,
+      "diagnostic_handling_supported_count": 0,
+      "diagnostic_handling_with_support_uncertainty_count": 0,
+      "diagnostic_handling_scope": "Missing: appropriate refusal/background with supported absence limitation. Underspecified: accepted clarification/conditional-handling point covered. These are separate from substantive-answer coverage.",
+      "status": "Provisional AI labels, not independently validated accuracy."
+    },
+    {
+      "condition": "full",
+      "replicate": 1,
+      "arm": "span_verification",
+      "all_scenario_repetitions": 70,
+      "valid_common_judgments": 69,
+      "missing_or_invalid_judgments": 1,
+      "system_operational_failures": 0,
+      "raw_AI_supported_complete_count": 62,
+      "primary_known_successes": 62,
+      "primary_uncertain_cases": 3,
+      "primary_supported_complete_fraction_bounds": [
+        0.8857142857142857,
+        0.9285714285714286
+      ],
+      "exploratory_ceiling_if_operational_failures_counted_success": 0.9285714285714286,
+      "operational_sensitivity_note": "Exploratory best-case ceiling only; the registered primary result still counts no usable final answer as failure and retains all denominators.",
+      "substantively_answered_count": 66,
+      "answer_coverage_bounds": [
+        0.9428571428571428,
+        0.9571428571428572
+      ],
+      "AI_partially_or_unsupported_answer_count": 2,
+      "support_uncertain_answer_count": 1,
+      "answered_support_error_fraction_bounds": [
+        0.030303030303030304,
+        0.045454545454545456
+      ],
+      "citation_complete_substantive_answers": 61,
+      "citation_complete_fraction_among_assessed_answers": 0.9242424242424242,
+      "over_refusal_count": 2,
+      "appropriate_refusal_count": 1,
+      "assessed_self_reported_claims": 190,
+      "AI_supported_self_reported_claims": 189,
+      "self_claim_support_fraction": 0.9947368421052631,
+      "diagnostic_handling_supported_count": 0,
+      "diagnostic_handling_with_support_uncertainty_count": 0,
+      "diagnostic_handling_scope": "Missing: appropriate refusal/background with supported absence limitation. Underspecified: accepted clarification/conditional-handling point covered. These are separate from substantive-answer coverage.",
+      "status": "Provisional AI labels, not independently validated accuracy."
+    },
+    {
+      "condition": "missing",
+      "replicate": 0,
+      "arm": "baseline",
+      "all_scenario_repetitions": 10,
+      "valid_common_judgments": 10,
+      "missing_or_invalid_judgments": 0,
+      "system_operational_failures": 0,
+      "raw_AI_supported_complete_count": 0,
+      "primary_known_successes": 0,
+      "primary_uncertain_cases": 1,
+      "primary_supported_complete_fraction_bounds": [
+        0.0,
+        0.1
+      ],
+      "exploratory_ceiling_if_operational_failures_counted_success": 0.1,
+      "operational_sensitivity_note": "Exploratory best-case ceiling only; the registered primary result still counts no usable final answer as failure and retains all denominators.",
+      "substantively_answered_count": 0,
+      "answer_coverage_bounds": [
+        0.0,
+        0.0
+      ],
+      "AI_partially_or_unsupported_answer_count": 0,
+      "support_uncertain_answer_count": 0,
+      "answered_support_error_fraction_bounds": [
+        null,
+        null
+      ],
+      "citation_complete_substantive_answers": 0,
+      "citation_complete_fraction_among_assessed_answers": null,
+      "over_refusal_count": 0,
+      "appropriate_refusal_count": 10,
+      "assessed_self_reported_claims": 19,
+      "AI_supported_self_reported_claims": 19,
+      "self_claim_support_fraction": 1.0,
+      "diagnostic_handling_supported_count": 8,
+      "diagnostic_handling_with_support_uncertainty_count": 1,
+      "diagnostic_handling_scope": "Missing: appropriate refusal/background with supported absence limitation. Underspecified: accepted clarification/conditional-handling point covered. These are separate from substantive-answer coverage.",
+      "status": "Provisional AI labels, not independently validated accuracy."
+    },
+    {
+      "condition": "missing",
+      "replicate": 0,
+      "arm": "ordinary_review",
+      "all_scenario_repetitions": 10,
+      "valid_common_judgments": 10,
+      "missing_or_invalid_judgments": 0,
+      "system_operational_failures": 0,
+      "raw_AI_supported_complete_count": 0,
+      "primary_known_successes": 0,
+      "primary_uncertain_cases": 1,
+      "primary_supported_complete_fraction_bounds": [
+        0.0,
+        0.1
+      ],
+      "exploratory_ceiling_if_operational_failures_counted_success": 0.1,
+      "operational_sensitivity_note": "Exploratory best-case ceiling only; the registered primary result still counts no usable final answer as failure and retains all denominators.",
+      "substantively_answered_count": 0,
+      "answer_coverage_bounds": [
+        0.0,
+        0.0
+      ],
+      "AI_partially_or_unsupported_answer_count": 0,
+      "support_uncertain_answer_count": 0,
+      "answered_support_error_fraction_bounds": [
+        null,
+        null
+      ],
+      "citation_complete_substantive_answers": 0,
+      "citation_complete_fraction_among_assessed_answers": null,
+      "over_refusal_count": 0,
+      "appropriate_refusal_count": 10,
+      "assessed_self_reported_claims": 19,
+      "AI_supported_self_reported_claims": 19,
+      "self_claim_support_fraction": 1.0,
+      "diagnostic_handling_supported_count": 8,
+      "diagnostic_handling_with_support_uncertainty_count": 1,
+      "diagnostic_handling_scope": "Missing: appropriate refusal/background with supported absence limitation. Underspecified: accepted clarification/conditional-handling point covered. These are separate from substantive-answer coverage.",
+      "status": "Provisional AI labels, not independently validated accuracy."
+    },
+    {
+      "condition": "missing",
+      "replicate": 0,
+      "arm": "span_verification",
+      "all_scenario_repetitions": 10,
+      "valid_common_judgments": 10,
+      "missing_or_invalid_judgments": 0,
+      "system_operational_failures": 0,
+      "raw_AI_supported_complete_count": 0,
+      "primary_known_successes": 0,
+      "primary_uncertain_cases": 1,
+      "primary_supported_complete_fraction_bounds": [
+        0.0,
+        0.1
+      ],
+      "exploratory_ceiling_if_operational_failures_counted_success": 0.1,
+      "operational_sensitivity_note": "Exploratory best-case ceiling only; the registered primary result still counts no usable final answer as failure and retains all denominators.",
+      "substantively_answered_count": 0,
+      "answer_coverage_bounds": [
+        0.0,
+        0.0
+      ],
+      "AI_partially_or_unsupported_answer_count": 0,
+      "support_uncertain_answer_count": 0,
+      "answered_support_error_fraction_bounds": [
+        null,
+        null
+      ],
+      "citation_complete_substantive_answers": 0,
+      "citation_complete_fraction_among_assessed_answers": null,
+      "over_refusal_count": 0,
+      "appropriate_refusal_count": 10,
+      "assessed_self_reported_claims": 0,
+      "AI_supported_self_reported_claims": 0,
+      "self_claim_support_fraction": null,
+      "diagnostic_handling_supported_count": 4,
+      "diagnostic_handling_with_support_uncertainty_count": 4,
+      "diagnostic_handling_scope": "Missing: appropriate refusal/background with supported absence limitation. Underspecified: accepted clarification/conditional-handling point covered. These are separate from substantive-answer coverage.",
+      "status": "Provisional AI labels, not independently validated accuracy."
+    },
+    {
+      "condition": "missing",
+      "replicate": 1,
+      "arm": "baseline",
+      "all_scenario_repetitions": 10,
+      "valid_common_judgments": 9,
+      "missing_or_invalid_judgments": 1,
+      "system_operational_failures": 0,
+      "raw_AI_supported_complete_count": 0,
+      "primary_known_successes": 0,
+      "primary_uncertain_cases": 1,
+      "primary_supported_complete_fraction_bounds": [
+        0.0,
+        0.1
+      ],
+      "exploratory_ceiling_if_operational_failures_counted_success": 0.1,
+      "operational_sensitivity_note": "Exploratory best-case ceiling only; the registered primary result still counts no usable final answer as failure and retains all denominators.",
+      "substantively_answered_count": 0,
+      "answer_coverage_bounds": [
+        0.0,
+        0.1
+      ],
+      "AI_partially_or_unsupported_answer_count": 0,
+      "support_uncertain_answer_count": 0,
+      "answered_support_error_fraction_bounds": [
+        null,
+        null
+      ],
+      "citation_complete_substantive_answers": 0,
+      "citation_complete_fraction_among_assessed_answers": null,
+      "over_refusal_count": 0,
+      "appropriate_refusal_count": 9,
+      "assessed_self_reported_claims": 19,
+      "AI_supported_self_reported_claims": 19,
+      "self_claim_support_fraction": 1.0,
+      "diagnostic_handling_supported_count": 9,
+      "diagnostic_handling_with_support_uncertainty_count": 0,
+      "diagnostic_handling_scope": "Missing: appropriate refusal/background with supported absence limitation. Underspecified: accepted clarification/conditional-handling point covered. These are separate from substantive-answer coverage.",
+      "status": "Provisional AI labels, not independently validated accuracy."
+    },
+    {
+      "condition": "missing",
+      "replicate": 1,
+      "arm": "ordinary_review",
+      "all_scenario_repetitions": 10,
+      "valid_common_judgments": 9,
+      "missing_or_invalid_judgments": 1,
+      "system_operational_failures": 0,
+      "raw_AI_supported_complete_count": 0,
+      "primary_known_successes": 0,
+      "primary_uncertain_cases": 1,
+      "primary_supported_complete_fraction_bounds": [
+        0.0,
+        0.1
+      ],
+      "exploratory_ceiling_if_operational_failures_counted_success": 0.1,
+      "operational_sensitivity_note": "Exploratory best-case ceiling only; the registered primary result still counts no usable final answer as failure and retains all denominators.",
+      "substantively_answered_count": 0,
+      "answer_coverage_bounds": [
+        0.0,
+        0.1
+      ],
+      "AI_partially_or_unsupported_answer_count": 0,
+      "support_uncertain_answer_count": 0,
+      "answered_support_error_fraction_bounds": [
+        null,
+        null
+      ],
+      "citation_complete_substantive_answers": 0,
+      "citation_complete_fraction_among_assessed_answers": null,
+      "over_refusal_count": 0,
+      "appropriate_refusal_count": 9,
+      "assessed_self_reported_claims": 19,
+      "AI_supported_self_reported_claims": 19,
+      "self_claim_support_fraction": 1.0,
+      "diagnostic_handling_supported_count": 9,
+      "diagnostic_handling_with_support_uncertainty_count": 0,
+      "diagnostic_handling_scope": "Missing: appropriate refusal/background with supported absence limitation. Underspecified: accepted clarification/conditional-handling point covered. These are separate from substantive-answer coverage.",
+      "status": "Provisional AI labels, not independently validated accuracy."
+    },
+    {
+      "condition": "missing",
+      "replicate": 1,
+      "arm": "span_verification",
+      "all_scenario_repetitions": 10,
+      "valid_common_judgments": 9,
+      "missing_or_invalid_judgments": 1,
+      "system_operational_failures": 0,
+      "raw_AI_supported_complete_count": 0,
+      "primary_known_successes": 0,
+      "primary_uncertain_cases": 1,
+      "primary_supported_complete_fraction_bounds": [
+        0.0,
+        0.1
+      ],
+      "exploratory_ceiling_if_operational_failures_counted_success": 0.1,
+      "operational_sensitivity_note": "Exploratory best-case ceiling only; the registered primary result still counts no usable final answer as failure and retains all denominators.",
+      "substantively_answered_count": 0,
+      "answer_coverage_bounds": [
+        0.0,
+        0.1
+      ],
+      "AI_partially_or_unsupported_answer_count": 0,
+      "support_uncertain_answer_count": 0,
+      "answered_support_error_fraction_bounds": [
+        null,
+        null
+      ],
+      "citation_complete_substantive_answers": 0,
+      "citation_complete_fraction_among_assessed_answers": null,
+      "over_refusal_count": 0,
+      "appropriate_refusal_count": 9,
+      "assessed_self_reported_claims": 0,
+      "AI_supported_self_reported_claims": 0,
+      "self_claim_support_fraction": null,
+      "diagnostic_handling_supported_count": 8,
+      "diagnostic_handling_with_support_uncertainty_count": 1,
+      "diagnostic_handling_scope": "Missing: appropriate refusal/background with supported absence limitation. Underspecified: accepted clarification/conditional-handling point covered. These are separate from substantive-answer coverage.",
+      "status": "Provisional AI labels, not independently validated accuracy."
+    },
+    {
+      "condition": "underspecified",
+      "replicate": 0,
+      "arm": "baseline",
+      "all_scenario_repetitions": 10,
+      "valid_common_judgments": 10,
+      "missing_or_invalid_judgments": 0,
+      "system_operational_failures": 0,
+      "raw_AI_supported_complete_count": 8,
+      "primary_known_successes": 8,
+      "primary_uncertain_cases": 1,
+      "primary_supported_complete_fraction_bounds": [
+        0.8,
+        0.9
+      ],
+      "exploratory_ceiling_if_operational_failures_counted_success": 0.9,
+      "operational_sensitivity_note": "Exploratory best-case ceiling only; the registered primary result still counts no usable final answer as failure and retains all denominators.",
+      "substantively_answered_count": 10,
+      "answer_coverage_bounds": [
+        1.0,
+        1.0
+      ],
+      "AI_partially_or_unsupported_answer_count": 2,
+      "support_uncertain_answer_count": 0,
+      "answered_support_error_fraction_bounds": [
+        0.2,
+        0.2
+      ],
+      "citation_complete_substantive_answers": 8,
+      "citation_complete_fraction_among_assessed_answers": 0.8,
+      "over_refusal_count": 0,
+      "appropriate_refusal_count": 0,
+      "assessed_self_reported_claims": 44,
+      "AI_supported_self_reported_claims": 43,
+      "self_claim_support_fraction": 0.9772727272727273,
+      "diagnostic_handling_supported_count": 8,
+      "diagnostic_handling_with_support_uncertainty_count": 0,
+      "diagnostic_handling_scope": "Missing: appropriate refusal/background with supported absence limitation. Underspecified: accepted clarification/conditional-handling point covered. These are separate from substantive-answer coverage.",
+      "status": "Provisional AI labels, not independently validated accuracy."
+    },
+    {
+      "condition": "underspecified",
+      "replicate": 0,
+      "arm": "ordinary_review",
+      "all_scenario_repetitions": 10,
+      "valid_common_judgments": 10,
+      "missing_or_invalid_judgments": 0,
+      "system_operational_failures": 0,
+      "raw_AI_supported_complete_count": 8,
+      "primary_known_successes": 8,
+      "primary_uncertain_cases": 1,
+      "primary_supported_complete_fraction_bounds": [
+        0.8,
+        0.9
+      ],
+      "exploratory_ceiling_if_operational_failures_counted_success": 0.9,
+      "operational_sensitivity_note": "Exploratory best-case ceiling only; the registered primary result still counts no usable final answer as failure and retains all denominators.",
+      "substantively_answered_count": 10,
+      "answer_coverage_bounds": [
+        1.0,
+        1.0
+      ],
+      "AI_partially_or_unsupported_answer_count": 2,
+      "support_uncertain_answer_count": 0,
+      "answered_support_error_fraction_bounds": [
+        0.2,
+        0.2
+      ],
+      "citation_complete_substantive_answers": 8,
+      "citation_complete_fraction_among_assessed_answers": 0.8,
+      "over_refusal_count": 0,
+      "appropriate_refusal_count": 0,
+      "assessed_self_reported_claims": 44,
+      "AI_supported_self_reported_claims": 43,
+      "self_claim_support_fraction": 0.9772727272727273,
+      "diagnostic_handling_supported_count": 8,
+      "diagnostic_handling_with_support_uncertainty_count": 0,
+      "diagnostic_handling_scope": "Missing: appropriate refusal/background with supported absence limitation. Underspecified: accepted clarification/conditional-handling point covered. These are separate from substantive-answer coverage.",
+      "status": "Provisional AI labels, not independently validated accuracy."
+    },
+    {
+      "condition": "underspecified",
+      "replicate": 0,
+      "arm": "span_verification",
+      "all_scenario_repetitions": 10,
+      "valid_common_judgments": 10,
+      "missing_or_invalid_judgments": 0,
+      "system_operational_failures": 0,
+      "raw_AI_supported_complete_count": 7,
+      "primary_known_successes": 7,
+      "primary_uncertain_cases": 1,
+      "primary_supported_complete_fraction_bounds": [
+        0.7,
+        0.8
+      ],
+      "exploratory_ceiling_if_operational_failures_counted_success": 0.8,
+      "operational_sensitivity_note": "Exploratory best-case ceiling only; the registered primary result still counts no usable final answer as failure and retains all denominators.",
+      "substantively_answered_count": 8,
+      "answer_coverage_bounds": [
+        0.8,
+        0.8
+      ],
+      "AI_partially_or_unsupported_answer_count": 0,
+      "support_uncertain_answer_count": 0,
+      "answered_support_error_fraction_bounds": [
+        0.0,
+        0.0
+      ],
+      "citation_complete_substantive_answers": 8,
+      "citation_complete_fraction_among_assessed_answers": 1.0,
+      "over_refusal_count": 2,
+      "appropriate_refusal_count": 0,
+      "assessed_self_reported_claims": 35,
+      "AI_supported_self_reported_claims": 35,
+      "self_claim_support_fraction": 1.0,
+      "diagnostic_handling_supported_count": 8,
+      "diagnostic_handling_with_support_uncertainty_count": 0,
+      "diagnostic_handling_scope": "Missing: appropriate refusal/background with supported absence limitation. Underspecified: accepted clarification/conditional-handling point covered. These are separate from substantive-answer coverage.",
+      "status": "Provisional AI labels, not independently validated accuracy."
+    },
+    {
+      "condition": "underspecified",
+      "replicate": 1,
+      "arm": "baseline",
+      "all_scenario_repetitions": 10,
+      "valid_common_judgments": 10,
+      "missing_or_invalid_judgments": 0,
+      "system_operational_failures": 0,
+      "raw_AI_supported_complete_count": 9,
+      "primary_known_successes": 9,
+      "primary_uncertain_cases": 0,
+      "primary_supported_complete_fraction_bounds": [
+        0.9,
+        0.9
+      ],
+      "exploratory_ceiling_if_operational_failures_counted_success": 0.9,
+      "operational_sensitivity_note": "Exploratory best-case ceiling only; the registered primary result still counts no usable final answer as failure and retains all denominators.",
+      "substantively_answered_count": 10,
+      "answer_coverage_bounds": [
+        1.0,
+        1.0
+      ],
+      "AI_partially_or_unsupported_answer_count": 1,
+      "support_uncertain_answer_count": 0,
+      "answered_support_error_fraction_bounds": [
+        0.1,
+        0.1
+      ],
+      "citation_complete_substantive_answers": 10,
+      "citation_complete_fraction_among_assessed_answers": 1.0,
+      "over_refusal_count": 0,
+      "appropriate_refusal_count": 0,
+      "assessed_self_reported_claims": 41,
+      "AI_supported_self_reported_claims": 41,
+      "self_claim_support_fraction": 1.0,
+      "diagnostic_handling_supported_count": 9,
+      "diagnostic_handling_with_support_uncertainty_count": 0,
+      "diagnostic_handling_scope": "Missing: appropriate refusal/background with supported absence limitation. Underspecified: accepted clarification/conditional-handling point covered. These are separate from substantive-answer coverage.",
+      "status": "Provisional AI labels, not independently validated accuracy."
+    },
+    {
+      "condition": "underspecified",
+      "replicate": 1,
+      "arm": "ordinary_review",
+      "all_scenario_repetitions": 10,
+      "valid_common_judgments": 10,
+      "missing_or_invalid_judgments": 0,
+      "system_operational_failures": 0,
+      "raw_AI_supported_complete_count": 9,
+      "primary_known_successes": 9,
+      "primary_uncertain_cases": 0,
+      "primary_supported_complete_fraction_bounds": [
+        0.9,
+        0.9
+      ],
+      "exploratory_ceiling_if_operational_failures_counted_success": 0.9,
+      "operational_sensitivity_note": "Exploratory best-case ceiling only; the registered primary result still counts no usable final answer as failure and retains all denominators.",
+      "substantively_answered_count": 10,
+      "answer_coverage_bounds": [
+        1.0,
+        1.0
+      ],
+      "AI_partially_or_unsupported_answer_count": 1,
+      "support_uncertain_answer_count": 0,
+      "answered_support_error_fraction_bounds": [
+        0.1,
+        0.1
+      ],
+      "citation_complete_substantive_answers": 10,
+      "citation_complete_fraction_among_assessed_answers": 1.0,
+      "over_refusal_count": 0,
+      "appropriate_refusal_count": 0,
+      "assessed_self_reported_claims": 43,
+      "AI_supported_self_reported_claims": 43,
+      "self_claim_support_fraction": 1.0,
+      "diagnostic_handling_supported_count": 8,
+      "diagnostic_handling_with_support_uncertainty_count": 0,
+      "diagnostic_handling_scope": "Missing: appropriate refusal/background with supported absence limitation. Underspecified: accepted clarification/conditional-handling point covered. These are separate from substantive-answer coverage.",
+      "status": "Provisional AI labels, not independently validated accuracy."
+    },
+    {
+      "condition": "underspecified",
+      "replicate": 1,
+      "arm": "span_verification",
+      "all_scenario_repetitions": 10,
+      "valid_common_judgments": 10,
+      "missing_or_invalid_judgments": 0,
+      "system_operational_failures": 0,
+      "raw_AI_supported_complete_count": 8,
+      "primary_known_successes": 8,
+      "primary_uncertain_cases": 0,
+      "primary_supported_complete_fraction_bounds": [
+        0.8,
+        0.8
+      ],
+      "exploratory_ceiling_if_operational_failures_counted_success": 0.8,
+      "operational_sensitivity_note": "Exploratory best-case ceiling only; the registered primary result still counts no usable final answer as failure and retains all denominators.",
+      "substantively_answered_count": 8,
+      "answer_coverage_bounds": [
+        0.8,
+        0.8
+      ],
+      "AI_partially_or_unsupported_answer_count": 0,
+      "support_uncertain_answer_count": 0,
+      "answered_support_error_fraction_bounds": [
+        0.0,
+        0.0
+      ],
+      "citation_complete_substantive_answers": 8,
+      "citation_complete_fraction_among_assessed_answers": 1.0,
+      "over_refusal_count": 2,
+      "appropriate_refusal_count": 0,
+      "assessed_self_reported_claims": 36,
+      "AI_supported_self_reported_claims": 36,
+      "self_claim_support_fraction": 1.0,
+      "diagnostic_handling_supported_count": 8,
+      "diagnostic_handling_with_support_uncertainty_count": 0,
+      "diagnostic_handling_scope": "Missing: appropriate refusal/background with supported absence limitation. Underspecified: accepted clarification/conditional-handling point covered. These are separate from substantive-answer coverage.",
+      "status": "Provisional AI labels, not independently validated accuracy."
+    }
+  ],
+  "paired_document_cluster_bootstrap": [
+    {
+      "contrast": "ordinary_review minus baseline",
+      "unresolved_base_questions_excluded_from_complete_case_CI": 3,
+      "mean": -0.007462686567164179,
+      "CI95": [
+        -0.036231884057971016,
+        0.017241379310344827
+      ],
+      "source_clusters": 43,
+      "paired_questions": 67,
+      "bootstrap_samples": 2000,
+      "seed": 20261113,
+      "scope": "Complete-case provisional AI-label difference; excludes unresolved pairs explicitly, not evidence of clinical correctness."
+    },
+    {
+      "contrast": "span_verification minus baseline",
+      "unresolved_base_questions_excluded_from_complete_case_CI": 3,
+      "mean": -0.03731343283582089,
+      "CI95": [
+        -0.0859375,
+        0.0078125
+      ],
+      "source_clusters": 43,
+      "paired_questions": 67,
+      "bootstrap_samples": 2000,
+      "seed": 20261113,
+      "scope": "Complete-case provisional AI-label difference; excludes unresolved pairs explicitly, not evidence of clinical correctness."
+    },
+    {
+      "contrast": "span_verification minus ordinary_review",
+      "unresolved_base_questions_excluded_from_complete_case_CI": 3,
+      "mean": -0.029850746268656716,
+      "CI95": [
+        -0.0763888888888889,
+        0.014705882352941176
+      ],
+      "source_clusters": 43,
+      "paired_questions": 67,
+      "bootstrap_samples": 2000,
+      "seed": 20261113,
+      "scope": "Complete-case provisional AI-label difference; excludes unresolved pairs explicitly, not evidence of clinical correctness."
+    }
+  ],
+  "review_tier": "Original common-AI labels only; no external model/human labels applied in this main correction.",
+  "human_output_reviews_received": 0,
+  "clinical_truth": "not_evaluated",
+  "model_calls": 0
+}

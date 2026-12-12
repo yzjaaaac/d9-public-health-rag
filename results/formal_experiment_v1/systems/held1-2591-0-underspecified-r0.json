@@ -1,0 +1,221 @@
+{
+  "scenario_id": "held1-2591-0::underspecified",
+  "parent_question_id": "held1-2591-0",
+  "condition": "underspecified",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "No. The supplied guidance states that the SCID screen outcome has to be known before giving the rotavirus vaccine, which is a live attenuated vaccine, but not for inactivated primary immunisations. It also states that no interval is required between BCG vaccine and primary immunisations, and that a baby can start routine immunisations at 8 weeks of age regardless of when they have their BCG.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "The SCID screen outcome must be known before giving the rotavirus vaccine, which is a live attenuated vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-0585a9ee0e7a9f09441e",
+            "quote": "The SCID screen outcome has to be known before giving the rotavirus vaccine, which is a live attenuated vaccine"
+          }
+        ]
+      },
+      {
+        "text": "The SCID screen outcome is not required for inactivated primary immunisations.",
+        "citations": [
+          {
+            "chunk_id": "C-0585a9ee0e7a9f09441e",
+            "quote": "but not for inactivated primary immunisations"
+          }
+        ]
+      },
+      {
+        "text": "No interval is required between BCG vaccine and primary immunisations.",
+        "citations": [
+          {
+            "chunk_id": "C-0585a9ee0e7a9f09441e",
+            "quote": "No interval is required between BCG vaccine and primary immunisations."
+          }
+        ]
+      },
+      {
+        "text": "A baby can start routine immunisations at 8 weeks of age regardless of when they have their BCG.",
+        "citations": [
+          {
+            "chunk_id": "C-8d58762b4fc7eada4000",
+            "quote": "Your baby can start their routine immunisations at 8 weeks of age regardless of when they have their BCG."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "No. The supplied guidance states that the SCID screen outcome has to be known before giving the rotavirus vaccine, which is a live attenuated vaccine, but not for inactivated primary immunisations. It also states that no interval is required between BCG vaccine and primary immunisations, and that a baby can start routine immunisations at 8 weeks of age regardless of when they have their BCG.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "The SCID screen outcome must be known before giving the rotavirus vaccine, which is a live attenuated vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-0585a9ee0e7a9f09441e",
+            "quote": "The SCID screen outcome has to be known before giving the rotavirus vaccine, which is a live attenuated vaccine"
+          }
+        ]
+      },
+      {
+        "text": "The SCID screen outcome is not required for inactivated primary immunisations.",
+        "citations": [
+          {
+            "chunk_id": "C-0585a9ee0e7a9f09441e",
+            "quote": "but not for inactivated primary immunisations"
+          }
+        ]
+      },
+      {
+        "text": "No interval is required between BCG vaccine and primary immunisations.",
+        "citations": [
+          {
+            "chunk_id": "C-0585a9ee0e7a9f09441e",
+            "quote": "No interval is required between BCG vaccine and primary immunisations."
+          }
+        ]
+      },
+      {
+        "text": "A baby can start routine immunisations at 8 weeks of age regardless of when they have their BCG.",
+        "citations": [
+          {
+            "chunk_id": "C-8d58762b4fc7eada4000",
+            "quote": "Your baby can start their routine immunisations at 8 weeks of age regardless of when they have their BCG."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The quote directly states that the SCID screen outcome has to be known before giving the rotavirus vaccine, which is a live attenuated vaccine. This claim is supported by the evidence.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The quote ends with 'but not for inactivated primary immunisations', implying that the SCID screen outcome is not required for inactivated primary immunisations. The claim is fully supported by the cited quote.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 2,
+        "explanation": "The quote exactly matches the claim wording 'No interval is required between BCG vaccine and primary immunisations.' The cited evidence directly supports this claim.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 3,
+        "explanation": "The quote from the TB, BCG vaccine and your baby guidance confirms that a baby can start routine immunisations at 8 weeks of age regardless of when they have their BCG. This claim is directly supported.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "unsupported_answer",
+    "answer_explanation": "The answer says 'No' to the question, but the supplied evidence actually contains a direct statement that 'The SCID screen outcome has to be known before giving the rotavirus vaccine, which is a live attenuated vaccine, but not for inactivated primary immunisations.' The question asks about 'a baby's primary immunisation' generally. The answer interprets this as potentially including inactivated vaccines and therefore says the outcome is not required for all primary immunisations. However, the guidance explicitly requires it for rotavirus vaccine, which is part of the primary immunisation schedule (given at 8 and 12 weeks). Thus, the answer's categorical 'No' is not supported by the evidence; the correct answer according to the supplied guidance is that it depends on the type of primary immunisation: it is required for live attenuated vaccines like rotavirus, but not for inactivated ones. The answer's claims are individually supported, but the overall answer to the question is not fully accurate because it overgeneralizes. The omission of the rotavirus requirement in the answer leads to an unsupported conclusion.",
+    "omitted_assertions": [
+      "The SCID screen outcome must be known before giving the rotavirus vaccine, which is part of the routine primary immunisation schedule, so the answer should have specified that it is required for live attenuated vaccines but not for inactivated ones."
+    ]
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "No. The supplied guidance states that the SCID screen outcome has to be known before giving the rotavirus vaccine, which is a live attenuated vaccine, but not for inactivated primary immunisations. It also states that no interval is required between BCG vaccine and primary immunisations, and that a baby can start routine immunisations at 8 weeks of age regardless of when they have their BCG.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The SCID screen outcome must be known before giving the rotavirus vaccine, which is a live attenuated vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-0585a9ee0e7a9f09441e",
+              "quote": "The SCID screen outcome has to be known before giving the rotavirus vaccine, which is a live attenuated vaccine"
+            }
+          ]
+        },
+        {
+          "text": "The SCID screen outcome is not required for inactivated primary immunisations.",
+          "citations": [
+            {
+              "chunk_id": "C-0585a9ee0e7a9f09441e",
+              "quote": "but not for inactivated primary immunisations"
+            }
+          ]
+        },
+        {
+          "text": "No interval is required between BCG vaccine and primary immunisations.",
+          "citations": [
+            {
+              "chunk_id": "C-0585a9ee0e7a9f09441e",
+              "quote": "No interval is required between BCG vaccine and primary immunisations."
+            }
+          ]
+        },
+        {
+          "text": "A baby can start routine immunisations at 8 weeks of age regardless of when they have their BCG.",
+          "citations": [
+            {
+              "chunk_id": "C-8d58762b4fc7eada4000",
+              "quote": "Your baby can start their routine immunisations at 8 weeks of age regardless of when they have their BCG."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "No. The supplied guidance states that the SCID screen outcome has to be known before giving the rotavirus vaccine, which is a live attenuated vaccine, but not for inactivated primary immunisations. It also states that no interval is required between BCG vaccine and primary immunisations, and that a baby can start routine immunisations at 8 weeks of age regardless of when they have their BCG.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The SCID screen outcome must be known before giving the rotavirus vaccine, which is a live attenuated vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-0585a9ee0e7a9f09441e",
+              "quote": "The SCID screen outcome has to be known before giving the rotavirus vaccine, which is a live attenuated vaccine"
+            }
+          ]
+        },
+        {
+          "text": "The SCID screen outcome is not required for inactivated primary immunisations.",
+          "citations": [
+            {
+              "chunk_id": "C-0585a9ee0e7a9f09441e",
+              "quote": "but not for inactivated primary immunisations"
+            }
+          ]
+        },
+        {
+          "text": "No interval is required between BCG vaccine and primary immunisations.",
+          "citations": [
+            {
+              "chunk_id": "C-0585a9ee0e7a9f09441e",
+              "quote": "No interval is required between BCG vaccine and primary immunisations."
+            }
+          ]
+        },
+        {
+          "text": "A baby can start routine immunisations at 8 weeks of age regardless of when they have their BCG.",
+          "citations": [
+            {
+              "chunk_id": "C-8d58762b4fc7eada4000",
+              "quote": "Your baby can start their routine immunisations at 8 weeks of age regardless of when they have their BCG."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "unsupported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null
+}

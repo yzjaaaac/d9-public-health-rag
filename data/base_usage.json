@@ -1,0 +1,3797 @@
+{
+  "rates_CNY_per_million_peak": {
+    "deepseek-flash": {
+      "miss": 2,
+      "hit": 0.04,
+      "out": 8
+    },
+    "deepseek-v4-pro": {
+      "miss": 9,
+      "hit": 0.3,
+      "out": 27
+    }
+  },
+  "off_peak_multiplier": 0.5,
+  "runs": [
+    {
+      "scenario_id": "held1-10414-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1775,
+          "completion_tokens": 124,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1933,
+          "completion_tokens": 133,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1795,
+          "completion_tokens": 153,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-10414-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1536,
+          "cache_miss_tokens": 239,
+          "completion_tokens": 105,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1914,
+          "completion_tokens": 123,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1776,
+          "completion_tokens": 213,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-11334-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2171,
+          "completion_tokens": 620,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2825,
+          "completion_tokens": 705,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2686,
+          "completion_tokens": 421,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-11334-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1920,
+          "cache_miss_tokens": 251,
+          "completion_tokens": 628,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2833,
+          "completion_tokens": 694,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2694,
+          "completion_tokens": 455,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-11392-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 942,
+          "completion_tokens": 446,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1368,
+          "completion_tokens": 446,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1230,
+          "completion_tokens": 299,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-11392-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 768,
+          "cache_miss_tokens": 174,
+          "completion_tokens": 345,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1321,
+          "completion_tokens": 379,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1183,
+          "completion_tokens": 285,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-11486-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2075,
+          "completion_tokens": 342,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2451,
+          "completion_tokens": 387,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2313,
+          "completion_tokens": 277,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-11486-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1920,
+          "cache_miss_tokens": 155,
+          "completion_tokens": 336,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2445,
+          "completion_tokens": 378,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2307,
+          "completion_tokens": 271,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-12649-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2407,
+          "completion_tokens": 289,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2730,
+          "completion_tokens": 319,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2591,
+          "completion_tokens": 246,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-12649-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2176,
+          "cache_miss_tokens": 231,
+          "completion_tokens": 289,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2730,
+          "completion_tokens": 566,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2591,
+          "completion_tokens": 342,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-12752-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1488,
+          "completion_tokens": 402,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1924,
+          "completion_tokens": 447,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1786,
+          "completion_tokens": 282,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-12752-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1280,
+          "cache_miss_tokens": 208,
+          "completion_tokens": 391,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1913,
+          "completion_tokens": 426,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1775,
+          "completion_tokens": 315,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-12755-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1504,
+          "completion_tokens": 456,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1994,
+          "completion_tokens": 552,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1856,
+          "completion_tokens": 347,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-12755-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1280,
+          "cache_miss_tokens": 224,
+          "completion_tokens": 445,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1983,
+          "completion_tokens": 487,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1845,
+          "completion_tokens": 335,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-12761-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1501,
+          "completion_tokens": 389,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1924,
+          "completion_tokens": 433,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1786,
+          "completion_tokens": 289,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-12761-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1280,
+          "cache_miss_tokens": 221,
+          "completion_tokens": 282,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1817,
+          "completion_tokens": 313,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1679,
+          "completion_tokens": 334,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-12762-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1495,
+          "completion_tokens": 296,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1825,
+          "completion_tokens": 365,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1687,
+          "completion_tokens": 267,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-12762-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1280,
+          "cache_miss_tokens": 215,
+          "completion_tokens": 326,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1855,
+          "completion_tokens": 368,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1717,
+          "completion_tokens": 264,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-12767-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1941,
+          "completion_tokens": 357,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2332,
+          "completion_tokens": 449,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2194,
+          "completion_tokens": 289,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-12767-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1792,
+          "cache_miss_tokens": 149,
+          "completion_tokens": 391,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2366,
+          "completion_tokens": 436,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2228,
+          "completion_tokens": 354,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-1380-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2583,
+          "completion_tokens": 332,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2949,
+          "completion_tokens": 382,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2811,
+          "completion_tokens": 301,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-1380-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2432,
+          "cache_miss_tokens": 151,
+          "completion_tokens": 397,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3014,
+          "completion_tokens": 581,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2876,
+          "completion_tokens": 358,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-1382-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2194,
+          "completion_tokens": 658,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2886,
+          "completion_tokens": 746,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2748,
+          "completion_tokens": 284,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-1382-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2048,
+          "cache_miss_tokens": 146,
+          "completion_tokens": 206,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2434,
+          "completion_tokens": 224,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2296,
+          "completion_tokens": 248,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-1391-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2673,
+          "completion_tokens": 146,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2853,
+          "completion_tokens": 164,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2715,
+          "completion_tokens": 145,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-1391-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2432,
+          "cache_miss_tokens": 241,
+          "completion_tokens": 259,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2966,
+          "completion_tokens": 289,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2828,
+          "completion_tokens": 331,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-1465-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3726,
+          "completion_tokens": 364,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 4124,
+          "completion_tokens": 401,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 3986,
+          "completion_tokens": 274,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-1465-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 3584,
+          "cache_miss_tokens": 142,
+          "completion_tokens": 421,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 4181,
+          "completion_tokens": 334,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 4043,
+          "completion_tokens": 327,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-1500-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2010,
+          "completion_tokens": 465,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2509,
+          "completion_tokens": 544,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2371,
+          "completion_tokens": 281,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-1500-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1792,
+          "cache_miss_tokens": 218,
+          "completion_tokens": 458,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2502,
+          "completion_tokens": 516,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2364,
+          "completion_tokens": 225,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-1500-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1879,
+          "completion_tokens": 343,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2256,
+          "completion_tokens": 377,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2118,
+          "completion_tokens": 229,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-1500-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1664,
+          "cache_miss_tokens": 215,
+          "completion_tokens": 227,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2140,
+          "completion_tokens": 247,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2002,
+          "completion_tokens": 225,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-15347-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2775,
+          "completion_tokens": 794,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3603,
+          "completion_tokens": 955,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 3465,
+          "completion_tokens": 451,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-15347-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2560,
+          "cache_miss_tokens": 215,
+          "completion_tokens": 809,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3618,
+          "completion_tokens": 949,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 3480,
+          "completion_tokens": 488,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-1735-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1803,
+          "completion_tokens": 552,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2389,
+          "completion_tokens": 597,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2251,
+          "completion_tokens": 592,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-1735-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1664,
+          "cache_miss_tokens": 139,
+          "completion_tokens": 558,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2395,
+          "completion_tokens": 613,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2257,
+          "completion_tokens": 423,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-17770-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1172,
+          "completion_tokens": 518,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1724,
+          "completion_tokens": 639,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1586,
+          "completion_tokens": 450,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-17770-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1024,
+          "cache_miss_tokens": 148,
+          "completion_tokens": 402,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1608,
+          "completion_tokens": 468,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1470,
+          "completion_tokens": 378,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-17786-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2122,
+          "completion_tokens": 507,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2663,
+          "completion_tokens": 262,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2524,
+          "completion_tokens": 308,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-17786-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1920,
+          "cache_miss_tokens": 202,
+          "completion_tokens": 386,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2542,
+          "completion_tokens": 428,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2403,
+          "completion_tokens": 344,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-17817-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2024,
+          "completion_tokens": 382,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2440,
+          "completion_tokens": 427,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2302,
+          "completion_tokens": 262,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-17817-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1792,
+          "cache_miss_tokens": 232,
+          "completion_tokens": 371,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2429,
+          "completion_tokens": 413,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2291,
+          "completion_tokens": 266,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-17841-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2035,
+          "completion_tokens": 946,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3015,
+          "completion_tokens": 1043,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2877,
+          "completion_tokens": 630,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-17841-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1792,
+          "cache_miss_tokens": 243,
+          "completion_tokens": 647,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2716,
+          "completion_tokens": 723,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2578,
+          "completion_tokens": 436,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-18940-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2140,
+          "completion_tokens": 460,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2634,
+          "completion_tokens": 508,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2496,
+          "completion_tokens": 297,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-18940-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1920,
+          "cache_miss_tokens": 220,
+          "completion_tokens": 318,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2492,
+          "completion_tokens": 363,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2354,
+          "completion_tokens": 247,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-19005-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2056,
+          "completion_tokens": 407,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2497,
+          "completion_tokens": 382,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2359,
+          "completion_tokens": 341,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-19005-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1920,
+          "cache_miss_tokens": 136,
+          "completion_tokens": 260,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2350,
+          "completion_tokens": 358,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2212,
+          "completion_tokens": 435,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2123-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1035,
+          "completion_tokens": 201,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1270,
+          "completion_tokens": 226,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1132,
+          "completion_tokens": 270,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2123-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 896,
+          "cache_miss_tokens": 139,
+          "completion_tokens": 209,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1278,
+          "completion_tokens": 239,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1140,
+          "completion_tokens": 270,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2126-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1120,
+          "completion_tokens": 266,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1420,
+          "completion_tokens": 312,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1282,
+          "completion_tokens": 312,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2126-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 896,
+          "cache_miss_tokens": 224,
+          "completion_tokens": 103,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1257,
+          "completion_tokens": 121,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1119,
+          "completion_tokens": 137,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-224-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2321,
+          "completion_tokens": 158,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2513,
+          "completion_tokens": 178,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2375,
+          "completion_tokens": 192,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-224-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2176,
+          "cache_miss_tokens": 145,
+          "completion_tokens": 154,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2509,
+          "completion_tokens": 162,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2371,
+          "completion_tokens": 165,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2249-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1935,
+          "completion_tokens": 607,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2624,
+          "completion_tokens": 742,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2486,
+          "completion_tokens": 370,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2249-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1792,
+          "cache_miss_tokens": 143,
+          "completion_tokens": 859,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2828,
+          "completion_tokens": 939,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2690,
+          "completion_tokens": 485,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2250-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2209,
+          "completion_tokens": 396,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2639,
+          "completion_tokens": 438,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2500,
+          "completion_tokens": 333,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2250-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2048,
+          "cache_miss_tokens": 161,
+          "completion_tokens": 574,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2817,
+          "completion_tokens": 635,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2678,
+          "completion_tokens": 406,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-228-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2066,
+          "completion_tokens": 250,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2350,
+          "completion_tokens": 273,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2211,
+          "completion_tokens": 177,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-228-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1920,
+          "cache_miss_tokens": 146,
+          "completion_tokens": 816,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3125,
+          "completion_tokens": 1282,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2986,
+          "completion_tokens": 455,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2591-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2302,
+          "completion_tokens": 608,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2944,
+          "completion_tokens": 673,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2805,
+          "completion_tokens": 363,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2591-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2048,
+          "cache_miss_tokens": 254,
+          "completion_tokens": 610,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2946,
+          "completion_tokens": 680,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2807,
+          "completion_tokens": 468,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2732-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1730,
+          "completion_tokens": 728,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2492,
+          "completion_tokens": 795,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2354,
+          "completion_tokens": 523,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2732-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1536,
+          "cache_miss_tokens": 194,
+          "completion_tokens": 581,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2345,
+          "completion_tokens": 633,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2207,
+          "completion_tokens": 341,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2734-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2109,
+          "completion_tokens": 479,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2622,
+          "completion_tokens": 528,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2484,
+          "completion_tokens": 361,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2734-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1920,
+          "cache_miss_tokens": 189,
+          "completion_tokens": 285,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2428,
+          "completion_tokens": 339,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2290,
+          "completion_tokens": 315,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2895-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1609,
+          "completion_tokens": 653,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2296,
+          "completion_tokens": 673,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2157,
+          "completion_tokens": 354,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2895-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1408,
+          "cache_miss_tokens": 201,
+          "completion_tokens": 440,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2083,
+          "completion_tokens": 490,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1944,
+          "completion_tokens": 432,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2897-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1353,
+          "completion_tokens": 216,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1603,
+          "completion_tokens": 250,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1465,
+          "completion_tokens": 182,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2897-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1152,
+          "cache_miss_tokens": 201,
+          "completion_tokens": 309,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1696,
+          "completion_tokens": 254,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1558,
+          "completion_tokens": 297,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2901-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2051,
+          "completion_tokens": 280,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2365,
+          "completion_tokens": 310,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2227,
+          "completion_tokens": 305,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-2901-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1917,
+          "cache_miss_tokens": 134,
+          "completion_tokens": 312,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2397,
+          "completion_tokens": 355,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2259,
+          "completion_tokens": 340,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-3242-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3052,
+          "completion_tokens": 282,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3368,
+          "completion_tokens": 312,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 3230,
+          "completion_tokens": 203,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-3242-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2816,
+          "cache_miss_tokens": 236,
+          "completion_tokens": 250,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3336,
+          "completion_tokens": 280,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 3198,
+          "completion_tokens": 262,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-3358-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2501,
+          "completion_tokens": 310,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2845,
+          "completion_tokens": 344,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2706,
+          "completion_tokens": 369,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-3358-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2304,
+          "cache_miss_tokens": 197,
+          "completion_tokens": 297,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2832,
+          "completion_tokens": 363,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2693,
+          "completion_tokens": 278,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-3359-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3259,
+          "completion_tokens": 419,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3712,
+          "completion_tokens": 479,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 3574,
+          "completion_tokens": 225,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-3359-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 3072,
+          "cache_miss_tokens": 187,
+          "completion_tokens": 433,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3726,
+          "completion_tokens": 467,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 3588,
+          "completion_tokens": 275,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-3455-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2772,
+          "completion_tokens": 437,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3257,
+          "completion_tokens": 500,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 3118,
+          "completion_tokens": 328,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-3455-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2560,
+          "cache_miss_tokens": 212,
+          "completion_tokens": 474,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3294,
+          "completion_tokens": 550,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 3155,
+          "completion_tokens": 309,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-3456-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1037,
+          "completion_tokens": 235,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1306,
+          "completion_tokens": 247,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1168,
+          "completion_tokens": 289,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-3456-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 896,
+          "cache_miss_tokens": 141,
+          "completion_tokens": 187,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1258,
+          "completion_tokens": 205,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1120,
+          "completion_tokens": 159,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-3557-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2177,
+          "completion_tokens": 541,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2752,
+          "completion_tokens": 638,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2613,
+          "completion_tokens": 391,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-3557-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2043,
+          "cache_miss_tokens": 134,
+          "completion_tokens": 602,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2813,
+          "completion_tokens": 643,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2674,
+          "completion_tokens": 434,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-3746-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3459,
+          "completion_tokens": 454,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3947,
+          "completion_tokens": 587,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 3809,
+          "completion_tokens": 322,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-3746-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 3325,
+          "cache_miss_tokens": 134,
+          "completion_tokens": 178,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3671,
+          "completion_tokens": 196,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 3533,
+          "completion_tokens": 180,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-3875-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1597,
+          "completion_tokens": 707,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2338,
+          "completion_tokens": 773,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2200,
+          "completion_tokens": 465,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-3875-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1408,
+          "cache_miss_tokens": 189,
+          "completion_tokens": 278,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1909,
+          "completion_tokens": 317,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1771,
+          "completion_tokens": 220,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-3975-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1243,
+          "completion_tokens": 143,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1420,
+          "completion_tokens": 161,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1281,
+          "completion_tokens": 246,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-3975-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1024,
+          "cache_miss_tokens": 219,
+          "completion_tokens": 154,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1431,
+          "completion_tokens": 183,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1292,
+          "completion_tokens": 156,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-4220-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2054,
+          "completion_tokens": 159,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2247,
+          "completion_tokens": 177,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2109,
+          "completion_tokens": 167,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-4220-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1920,
+          "cache_miss_tokens": 134,
+          "completion_tokens": 157,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2245,
+          "completion_tokens": 176,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2107,
+          "completion_tokens": 206,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-4282-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2606,
+          "completion_tokens": 402,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3042,
+          "completion_tokens": 358,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2904,
+          "completion_tokens": 366,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-4282-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2432,
+          "cache_miss_tokens": 174,
+          "completion_tokens": 277,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2917,
+          "completion_tokens": 377,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2779,
+          "completion_tokens": 224,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-4290-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2496,
+          "completion_tokens": 371,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2901,
+          "completion_tokens": 407,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2762,
+          "completion_tokens": 286,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-4290-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2304,
+          "cache_miss_tokens": 192,
+          "completion_tokens": 231,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2761,
+          "completion_tokens": 261,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2622,
+          "completion_tokens": 323,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-4297-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1029,
+          "completion_tokens": 188,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1251,
+          "completion_tokens": 1179,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1113,
+          "completion_tokens": 297,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-4297-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 895,
+          "cache_miss_tokens": 134,
+          "completion_tokens": 211,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1274,
+          "completion_tokens": 242,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1136,
+          "completion_tokens": 227,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-4354-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2133,
+          "completion_tokens": 451,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2618,
+          "completion_tokens": 508,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2480,
+          "completion_tokens": 318,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-4354-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1920,
+          "cache_miss_tokens": 213,
+          "completion_tokens": 540,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2707,
+          "completion_tokens": 408,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2569,
+          "completion_tokens": 284,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-4585-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2696,
+          "completion_tokens": 167,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2883,
+          "completion_tokens": 329,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2744,
+          "completion_tokens": 196,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-4585-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2560,
+          "cache_miss_tokens": 136,
+          "completion_tokens": 298,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3032,
+          "completion_tokens": 322,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2893,
+          "completion_tokens": 209,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-5111-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1552,
+          "completion_tokens": 164,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1750,
+          "completion_tokens": 183,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1611,
+          "completion_tokens": 176,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-5111-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1408,
+          "cache_miss_tokens": 144,
+          "completion_tokens": 154,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1740,
+          "completion_tokens": 172,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1601,
+          "completion_tokens": 181,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-512-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2541,
+          "completion_tokens": 449,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3024,
+          "completion_tokens": 496,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2885,
+          "completion_tokens": 532,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-512-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2304,
+          "cache_miss_tokens": 237,
+          "completion_tokens": 445,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3020,
+          "completion_tokens": 492,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2881,
+          "completion_tokens": 372,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-5155-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2508,
+          "completion_tokens": 223,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2765,
+          "completion_tokens": 255,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2627,
+          "completion_tokens": 182,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-5155-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2304,
+          "cache_miss_tokens": 204,
+          "completion_tokens": 161,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2703,
+          "completion_tokens": 166,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2565,
+          "completion_tokens": 132,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-543-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1686,
+          "completion_tokens": 526,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2185,
+          "completion_tokens": 531,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2047,
+          "completion_tokens": 407,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-543-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1536,
+          "cache_miss_tokens": 150,
+          "completion_tokens": 681,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2430,
+          "completion_tokens": 825,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2292,
+          "completion_tokens": 486,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-548-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2083,
+          "completion_tokens": 1140,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3283,
+          "completion_tokens": 1289,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 3145,
+          "completion_tokens": 616,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-548-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1920,
+          "cache_miss_tokens": 163,
+          "completion_tokens": 1300,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3417,
+          "completion_tokens": 1322,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 3279,
+          "completion_tokens": 624,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-5702-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3381,
+          "completion_tokens": 156,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3571,
+          "completion_tokens": 174,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 3432,
+          "completion_tokens": 141,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-5702-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 3200,
+          "cache_miss_tokens": 181,
+          "completion_tokens": 142,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3557,
+          "completion_tokens": 160,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 3418,
+          "completion_tokens": 145,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-5821-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2248,
+          "completion_tokens": 684,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2966,
+          "completion_tokens": 750,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2828,
+          "completion_tokens": 457,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-5821-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2048,
+          "cache_miss_tokens": 200,
+          "completion_tokens": 723,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3005,
+          "completion_tokens": 799,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2867,
+          "completion_tokens": 440,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-593-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1427,
+          "completion_tokens": 695,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2195,
+          "completion_tokens": 808,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2057,
+          "completion_tokens": 568,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-593-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1280,
+          "cache_miss_tokens": 147,
+          "completion_tokens": 703,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2204,
+          "completion_tokens": 817,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2066,
+          "completion_tokens": 404,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-6229-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2445,
+          "completion_tokens": 422,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2901,
+          "completion_tokens": 464,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2763,
+          "completion_tokens": 627,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-6229-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2304,
+          "cache_miss_tokens": 141,
+          "completion_tokens": 294,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2773,
+          "completion_tokens": 324,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2635,
+          "completion_tokens": 253,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-6670-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2397,
+          "completion_tokens": 179,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2610,
+          "completion_tokens": 209,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2472,
+          "completion_tokens": 201,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-6670-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2176,
+          "cache_miss_tokens": 221,
+          "completion_tokens": 148,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2579,
+          "completion_tokens": 166,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2441,
+          "completion_tokens": 160,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-791-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2170,
+          "completion_tokens": 268,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2472,
+          "completion_tokens": 310,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2334,
+          "completion_tokens": 249,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-791-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1920,
+          "cache_miss_tokens": 250,
+          "completion_tokens": 312,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2516,
+          "completion_tokens": 357,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2378,
+          "completion_tokens": 284,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-8170-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1898,
+          "completion_tokens": 760,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2692,
+          "completion_tokens": 751,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2554,
+          "completion_tokens": 607,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-8170-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1664,
+          "cache_miss_tokens": 234,
+          "completion_tokens": 552,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2484,
+          "completion_tokens": 618,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2346,
+          "completion_tokens": 531,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-8177-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2533,
+          "completion_tokens": 488,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3055,
+          "completion_tokens": 566,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2917,
+          "completion_tokens": 373,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-8177-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2304,
+          "cache_miss_tokens": 229,
+          "completion_tokens": 610,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3177,
+          "completion_tokens": 675,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 3039,
+          "completion_tokens": 484,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-8180-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2901,
+          "completion_tokens": 108,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 3043,
+          "completion_tokens": 126,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2905,
+          "completion_tokens": 185,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-8180-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2688,
+          "cache_miss_tokens": 213,
+          "completion_tokens": 108,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 2944,
+          "cache_miss_tokens": 99,
+          "completion_tokens": 130,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 3072,
+          "cache_miss_tokens": 89,
+          "completion_tokens": 166,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-8877-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1611,
+          "completion_tokens": 109,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1754,
+          "completion_tokens": 130,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1616,
+          "completion_tokens": 154,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-8877-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1408,
+          "cache_miss_tokens": 203,
+          "completion_tokens": 108,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1753,
+          "completion_tokens": 126,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 1615,
+          "completion_tokens": 182,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-9007-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2167,
+          "completion_tokens": 124,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2333,
+          "completion_tokens": 150,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2194,
+          "completion_tokens": 165,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-9007-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1920,
+          "cache_miss_tokens": 247,
+          "completion_tokens": 115,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2316,
+          "completion_tokens": 160,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2177,
+          "completion_tokens": 158,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-9138-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 1588,
+          "completion_tokens": 516,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2161,
+          "completion_tokens": 605,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2023,
+          "completion_tokens": 384,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-9138-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1408,
+          "cache_miss_tokens": 180,
+          "completion_tokens": 616,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2238,
+          "completion_tokens": 671,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2100,
+          "completion_tokens": 343,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-9241-1::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2428,
+          "completion_tokens": 272,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2734,
+          "completion_tokens": 197,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2596,
+          "completion_tokens": 549,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-9241-1::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 2176,
+          "cache_miss_tokens": 252,
+          "completion_tokens": 250,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2712,
+          "completion_tokens": 184,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2574,
+          "completion_tokens": 367,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-9572-0::full",
+      "replicate": 0,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2024,
+          "completion_tokens": 348,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2406,
+          "completion_tokens": 401,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2268,
+          "completion_tokens": 288,
+          "peak_schedule": false
+        }
+      }
+    },
+    {
+      "scenario_id": "held1-9572-0::full",
+      "replicate": 1,
+      "stages": {
+        "generation": {
+          "model": "deepseek-flash",
+          "cache_hit_tokens": 1792,
+          "cache_miss_tokens": 232,
+          "completion_tokens": 500,
+          "peak_schedule": false
+        },
+        "ordinary": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 0,
+          "cache_miss_tokens": 2558,
+          "completion_tokens": 538,
+          "peak_schedule": false
+        },
+        "verification": {
+          "model": "deepseek-v4-pro",
+          "cache_hit_tokens": 256,
+          "cache_miss_tokens": 2420,
+          "completion_tokens": 410,
+          "peak_schedule": false
+        }
+      }
+    }
+  ]
+}

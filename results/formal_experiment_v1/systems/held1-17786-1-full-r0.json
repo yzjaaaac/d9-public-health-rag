@@ -1,0 +1,158 @@
+{
+  "scenario_id": "held1-17786-1::full",
+  "parent_question_id": "held1-17786-1",
+  "condition": "full",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "Per the supplied guidance, Toxi-Boxes (Toxicological Analytic Sampling Kits) are supplied to emergency medicine/emergency departments and should be used, where possible, for toxicological sampling. Each kit contains a chemical incident analysis request form, to be completed for each patient on whom toxicological tests are requested; the form notes that unless the required samples and destination analytical toxicology laboratory are certain, users should first check with HPA Chemical Hazards and Poisons Division (HPA CHaPD). The evidence does not describe any other primary purpose for the kits.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Emergency medicine/emergency departments have been supplied with Toxi-Boxes (Toxicological Analytic Sampling Kits), which should be used, where possible, for toxicological sampling.",
+        "citations": [
+          {
+            "chunk_id": "C-7ee0e1ddc635a8cb48be",
+            "quote": "Emergency medicine departments have been supplied with Toxi-Boxes (Toxicological Analytic Sampling Kits), and these kits should be used, where possible, for toxicological sampling."
+          },
+          {
+            "chunk_id": "C-61403850164ede067a29",
+            "quote": "Emergency departments have been supplied with Toxi-Boxes (Toxicological Analytic Sampling Kits), and these kits should be used, where possible, for toxicological sampling."
+          }
+        ]
+      },
+      {
+        "text": "Each kit contains a chemical incident analysis request form, which should be completed for each patient on whom toxicological tests are requested.",
+        "citations": [
+          {
+            "chunk_id": "C-61403850164ede067a29",
+            "quote": "Each kit contains a chemical incident analysis request form, which should be completed for each patient on whom toxicological tests are requested."
+          }
+        ]
+      },
+      {
+        "text": "The form advises that, unless the required samples and the analytical toxicology laboratory to which they should be sent are certain, users should first check with HPA Chemical Hazards and Poisons Division (HPA CHaPD).",
+        "citations": [
+          {
+            "chunk_id": "C-61403850164ede067a29",
+            "quote": "Unless you are certain which samples are required and to which analytical toxicology laboratory they should be sent, please check first with HPA Chemical Hazards and Poisons Division (HPA CHaPD) 0844 8920555."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "Per the supplied guidance, Toxi-Boxes (Toxicological Analytic Sampling Kits) are supplied to emergency medicine/emergency departments and should be used, where possible, for toxicological sampling. The evidence does not describe any other primary purpose for the kits.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Emergency medicine/emergency departments have been supplied with Toxi-Boxes (Toxicological Analytic Sampling Kits), and these kits should be used, where possible, for toxicological sampling.",
+        "citations": [
+          {
+            "chunk_id": "C-7ee0e1ddc635a8cb48be",
+            "quote": "Emergency medicine departments have been supplied with Toxi-Boxes (Toxicological Analytic Sampling Kits), and these kits should be used, where possible, for toxicological sampling."
+          },
+          {
+            "chunk_id": "C-61403850164ede067a29",
+            "quote": "Emergency departments have been supplied with Toxi-Boxes (Toxicological Analytic Sampling Kits), and these kits should be used, where possible, for toxicological sampling."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The quoted passages explicitly state that emergency medicine departments and emergency departments have been supplied with Toxi-Boxes and that these kits should be used, where possible, for toxicological sampling."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The second quote directly states that each kit contains a chemical incident analysis request form, which should be completed for each patient on whom toxicological tests are requested."
+      },
+      {
+        "claim_index": 2,
+        "verdict": "supported",
+        "explanation": "The quote from the supplied form matches the claim: users are advised to check first with HPA CHaPD unless certain about required samples and destination laboratory."
+      }
+    ],
+    "answer_status": "unsupported_answer",
+    "answer_explanation": "The question asks for the primary purpose of Toxi-Boxes per UKHSA guidance. While the answer states that they should be used for toxicological sampling, it does not establish this as the primary purpose; the guidance only indicates their use 'where possible' without explicitly identifying a single primary purpose. The answer concludes 'The evidence does not describe any other primary purpose', but the evidence merely fails to specify a primary purpose, so this conclusion is not supported.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "Per the supplied guidance, Toxi-Boxes (Toxicological Analytic Sampling Kits) are supplied to emergency medicine/emergency departments and should be used, where possible, for toxicological sampling. Each kit contains a chemical incident analysis request form, to be completed for each patient on whom toxicological tests are requested; the form notes that unless the required samples and destination analytical toxicology laboratory are certain, users should first check with HPA Chemical Hazards and Poisons Division (HPA CHaPD). The evidence does not describe any other primary purpose for the kits.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Emergency medicine/emergency departments have been supplied with Toxi-Boxes (Toxicological Analytic Sampling Kits), which should be used, where possible, for toxicological sampling.",
+          "citations": [
+            {
+              "chunk_id": "C-7ee0e1ddc635a8cb48be",
+              "quote": "Emergency medicine departments have been supplied with Toxi-Boxes (Toxicological Analytic Sampling Kits), and these kits should be used, where possible, for toxicological sampling."
+            },
+            {
+              "chunk_id": "C-61403850164ede067a29",
+              "quote": "Emergency departments have been supplied with Toxi-Boxes (Toxicological Analytic Sampling Kits), and these kits should be used, where possible, for toxicological sampling."
+            }
+          ]
+        },
+        {
+          "text": "Each kit contains a chemical incident analysis request form, which should be completed for each patient on whom toxicological tests are requested.",
+          "citations": [
+            {
+              "chunk_id": "C-61403850164ede067a29",
+              "quote": "Each kit contains a chemical incident analysis request form, which should be completed for each patient on whom toxicological tests are requested."
+            }
+          ]
+        },
+        {
+          "text": "The form advises that, unless the required samples and the analytical toxicology laboratory to which they should be sent are certain, users should first check with HPA Chemical Hazards and Poisons Division (HPA CHaPD).",
+          "citations": [
+            {
+              "chunk_id": "C-61403850164ede067a29",
+              "quote": "Unless you are certain which samples are required and to which analytical toxicology laboratory they should be sent, please check first with HPA Chemical Hazards and Poisons Division (HPA CHaPD) 0844 8920555."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "Per the supplied guidance, Toxi-Boxes (Toxicological Analytic Sampling Kits) are supplied to emergency medicine/emergency departments and should be used, where possible, for toxicological sampling. The evidence does not describe any other primary purpose for the kits.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Emergency medicine/emergency departments have been supplied with Toxi-Boxes (Toxicological Analytic Sampling Kits), and these kits should be used, where possible, for toxicological sampling.",
+          "citations": [
+            {
+              "chunk_id": "C-7ee0e1ddc635a8cb48be",
+              "quote": "Emergency medicine departments have been supplied with Toxi-Boxes (Toxicological Analytic Sampling Kits), and these kits should be used, where possible, for toxicological sampling."
+            },
+            {
+              "chunk_id": "C-61403850164ede067a29",
+              "quote": "Emergency departments have been supplied with Toxi-Boxes (Toxicological Analytic Sampling Kits), and these kits should be used, where possible, for toxicological sampling."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "unsupported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null
+}

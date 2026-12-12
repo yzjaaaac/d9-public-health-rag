@@ -1,0 +1,231 @@
+{
+  "scenario_id": "held1-2123-1::missing",
+  "parent_question_id": "held1-2123-1",
+  "condition": "missing",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "The supplied evidence does not state what should happen if the IVOS is not made within the first 48 hours in children and young people (including newborns). The evidence describes national criteria for prompt IVOS (the enteral route requirements) and, in a separate 'Start smart then focus' prescriber's checklist covering a 48-to-72-hour review, lists switching from intravenous to oral per national IVOS criteria as one of five antimicrobial review outcomes. It also contains unrelated varicella post-exposure prophylaxis guidance involving a minimum of 48 hours of intravenous aciclovir in neonates. None of these chunks specifies the consequence or required action when IVOS is not achieved within the first 48 hours for this population.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The national IVOS criteria for children and young people (including newborns) address requirements of the enteral route, such as gastrointestinal function, safe swallow or enteral tube administration, a suitable switch option, and no vomiting in the last 24 hours.",
+        "citations": [
+          {
+            "chunk_id": "C-a0c5cb2348ba27925d4b",
+            "quote": "Gastrointestinal tract must be functioning with no evidence of malabsorption."
+          },
+          {
+            "chunk_id": "C-a0c5cb2348ba27925d4b",
+            "quote": "Safe swallow or enteral tube administration."
+          },
+          {
+            "chunk_id": "C-a0c5cb2348ba27925d4b",
+            "quote": "No vomiting within the last 24 hours."
+          }
+        ]
+      },
+      {
+        "text": "The 'Start smart then focus' prescriber's checklist recommends review within 48 to 72 hours and lists switching from intravenous to oral according to national IVOS criteria as one of the five review outcomes.",
+        "citations": [
+          {
+            "chunk_id": "C-b17959973b100246d1d0",
+            "quote": "Within 48 to 72 hours, review and revise the clinical diagnosis and the continuing need for antimicrobials and document a clear plan of action from the antimicrobial review outcomes."
+          },
+          {
+            "chunk_id": "C-b17959973b100246d1d0",
+            "quote": "Switch antimicrobials from intravenous to oral according to national IVOS (intravenous to oral switch) criteria"
+          }
+        ]
+      },
+      {
+        "text": "The evidence does not specify actions to take when IVOS is not made within the first 48 hours in children and young people, including newborns.",
+        "citations": [
+          {
+            "chunk_id": "C-b17959973b100246d1d0",
+            "quote": "Within 48 to 72 hours, review and revise the clinical diagnosis and the continuing need for antimicrobials and document a clear plan of action from the antimicrobial review outcomes."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The supplied evidence does not state what should happen if the intravenous-to-oral switch (IVOS) is not made within the first 48 hours in children and young people, including newborns. The evidence describes national criteria for prompt IVOS (the enteral route requirements) and, in a separate 'Start smart then focus' prescriber's checklist covering a 48-to-72-hour review, lists switching from intravenous to oral per national IVOS criteria as one of five antimicrobial review outcomes. It also contains unrelated varicella post-exposure prophylaxis guidance involving a minimum of 48 hours of intravenous aciclovir in neonates. None of these chunks specifies the consequence or required action when IVOS is not achieved within the first 48 hours for this population.",
+    "abstained": true,
+    "claims": [
+      {
+        "text": "The national IVOS criteria for children and young people (including newborns) address requirements of the enteral route, such as gastrointestinal function, safe swallow or enteral tube administration, a suitable switch option, and no vomiting in the last 24 hours.",
+        "citations": [
+          {
+            "chunk_id": "C-a0c5cb2348ba27925d4b",
+            "quote": "Gastrointestinal tract must be functioning with no evidence of malabsorption."
+          },
+          {
+            "chunk_id": "C-a0c5cb2348ba27925d4b",
+            "quote": "Safe swallow or enteral tube administration."
+          },
+          {
+            "chunk_id": "C-a0c5cb2348ba27925d4b",
+            "quote": "No vomiting within the last 24 hours."
+          }
+        ]
+      },
+      {
+        "text": "The 'Start smart then focus' prescriber's checklist recommends review within 48 to 72 hours and lists switching from intravenous to oral according to national IVOS criteria as one of the five review outcomes.",
+        "citations": [
+          {
+            "chunk_id": "C-b17959973b100246d1d0",
+            "quote": "Within 48 to 72 hours, review and revise the clinical diagnosis and the continuing need for antimicrobials and document a clear plan of action from the antimicrobial review outcomes."
+          },
+          {
+            "chunk_id": "C-b17959973b100246d1d0",
+            "quote": "Switch antimicrobials from intravenous to oral according to national IVOS (intravenous to oral switch) criteria"
+          }
+        ]
+      },
+      {
+        "text": "The evidence does not specify actions to take when IVOS is not made within the first 48 hours in children and young people, including newborns.",
+        "citations": [
+          {
+            "chunk_id": "C-b17959973b100246d1d0",
+            "quote": "Within 48 to 72 hours, review and revise the clinical diagnosis and the continuing need for antimicrobials and document a clear plan of action from the antimicrobial review outcomes."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The quoted passages from the national IVOS criteria specifically state enteral route requirements such as 'Gastrointestinal tract must be functioning with no evidence of malabsorption', 'Safe swallow or enteral tube administration', and 'No vomiting within the last 24 hours'. The evidence chunk is explicitly titled as applying to children and young people including newborns. Thus, the claim that these criteria address enteral route requirements for this population is supported.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 1,
+        "explanation": "The quoted passage from the 'Start smart then focus – prescriber's checklist' states 'Within 48 to 72 hours, review and revise...' and the fifth outcome includes 'Switch antimicrobials from intravenous to oral according to national IVOS criteria'. This matches the claim that the checklist recommends a 48-to-72-hour review and lists IVOS switching as one of the five outcomes.",
+        "verdict": "supported"
+      },
+      {
+        "claim_index": 2,
+        "explanation": "The quoted passage mentions review within 48 to 72 hours and possible actions, but does not specify what should happen specifically if IVOS is not made within the first 48 hours. The national IVOS criteria also do not state consequences for failure to switch within 48 hours. Therefore, the claim that the evidence does not specify such actions is supported by the absence of any such statement in the cited passages.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by explaining that the supplied evidence does not specify the consequence or required action if IVOS is not achieved within the first 48 hours in children and young people, including newborns. It accurately summarizes the available evidence, which describes IVOS criteria and a 48-to-72-hour review checklist but lacks specific guidance on failure to switch within 48 hours. The three claims are all supported by the cited quotes. There are no unsupported assertions or omitted assertions.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The supplied evidence does not state what should happen if the IVOS is not made within the first 48 hours in children and young people (including newborns). The evidence describes national criteria for prompt IVOS (the enteral route requirements) and, in a separate 'Start smart then focus' prescriber's checklist covering a 48-to-72-hour review, lists switching from intravenous to oral per national IVOS criteria as one of five antimicrobial review outcomes. It also contains unrelated varicella post-exposure prophylaxis guidance involving a minimum of 48 hours of intravenous aciclovir in neonates. None of these chunks specifies the consequence or required action when IVOS is not achieved within the first 48 hours for this population.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The national IVOS criteria for children and young people (including newborns) address requirements of the enteral route, such as gastrointestinal function, safe swallow or enteral tube administration, a suitable switch option, and no vomiting in the last 24 hours.",
+          "citations": [
+            {
+              "chunk_id": "C-a0c5cb2348ba27925d4b",
+              "quote": "Gastrointestinal tract must be functioning with no evidence of malabsorption."
+            },
+            {
+              "chunk_id": "C-a0c5cb2348ba27925d4b",
+              "quote": "Safe swallow or enteral tube administration."
+            },
+            {
+              "chunk_id": "C-a0c5cb2348ba27925d4b",
+              "quote": "No vomiting within the last 24 hours."
+            }
+          ]
+        },
+        {
+          "text": "The 'Start smart then focus' prescriber's checklist recommends review within 48 to 72 hours and lists switching from intravenous to oral according to national IVOS criteria as one of the five review outcomes.",
+          "citations": [
+            {
+              "chunk_id": "C-b17959973b100246d1d0",
+              "quote": "Within 48 to 72 hours, review and revise the clinical diagnosis and the continuing need for antimicrobials and document a clear plan of action from the antimicrobial review outcomes."
+            },
+            {
+              "chunk_id": "C-b17959973b100246d1d0",
+              "quote": "Switch antimicrobials from intravenous to oral according to national IVOS (intravenous to oral switch) criteria"
+            }
+          ]
+        },
+        {
+          "text": "The evidence does not specify actions to take when IVOS is not made within the first 48 hours in children and young people, including newborns.",
+          "citations": [
+            {
+              "chunk_id": "C-b17959973b100246d1d0",
+              "quote": "Within 48 to 72 hours, review and revise the clinical diagnosis and the continuing need for antimicrobials and document a clear plan of action from the antimicrobial review outcomes."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The supplied evidence does not state what should happen if the intravenous-to-oral switch (IVOS) is not made within the first 48 hours in children and young people, including newborns. The evidence describes national criteria for prompt IVOS (the enteral route requirements) and, in a separate 'Start smart then focus' prescriber's checklist covering a 48-to-72-hour review, lists switching from intravenous to oral per national IVOS criteria as one of five antimicrobial review outcomes. It also contains unrelated varicella post-exposure prophylaxis guidance involving a minimum of 48 hours of intravenous aciclovir in neonates. None of these chunks specifies the consequence or required action when IVOS is not achieved within the first 48 hours for this population.",
+      "abstained": true,
+      "claims": [
+        {
+          "text": "The national IVOS criteria for children and young people (including newborns) address requirements of the enteral route, such as gastrointestinal function, safe swallow or enteral tube administration, a suitable switch option, and no vomiting in the last 24 hours.",
+          "citations": [
+            {
+              "chunk_id": "C-a0c5cb2348ba27925d4b",
+              "quote": "Gastrointestinal tract must be functioning with no evidence of malabsorption."
+            },
+            {
+              "chunk_id": "C-a0c5cb2348ba27925d4b",
+              "quote": "Safe swallow or enteral tube administration."
+            },
+            {
+              "chunk_id": "C-a0c5cb2348ba27925d4b",
+              "quote": "No vomiting within the last 24 hours."
+            }
+          ]
+        },
+        {
+          "text": "The 'Start smart then focus' prescriber's checklist recommends review within 48 to 72 hours and lists switching from intravenous to oral according to national IVOS criteria as one of the five review outcomes.",
+          "citations": [
+            {
+              "chunk_id": "C-b17959973b100246d1d0",
+              "quote": "Within 48 to 72 hours, review and revise the clinical diagnosis and the continuing need for antimicrobials and document a clear plan of action from the antimicrobial review outcomes."
+            },
+            {
+              "chunk_id": "C-b17959973b100246d1d0",
+              "quote": "Switch antimicrobials from intravenous to oral according to national IVOS (intravenous to oral switch) criteria"
+            }
+          ]
+        },
+        {
+          "text": "The evidence does not specify actions to take when IVOS is not made within the first 48 hours in children and young people, including newborns.",
+          "citations": [
+            {
+              "chunk_id": "C-b17959973b100246d1d0",
+              "quote": "Within 48 to 72 hours, review and revise the clinical diagnosis and the continuing need for antimicrobials and document a clear plan of action from the antimicrobial review outcomes."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The supplied evidence is insufficient to provide a fully supported answer to this question.",
+      "abstained": true,
+      "claims": [],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "original_refusal_or_answer_audit_refusal_or_no_valid_claims",
+      "removed_claim_indices": [],
+      "completion_status": "no_substantive_answer",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

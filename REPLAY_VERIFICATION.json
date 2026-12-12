@@ -1,0 +1,34 @@
+{
+  "archive_files_verified": 390,
+  "base_retrievals_replayed": 70,
+  "standard_systems_replayed": 179,
+  "archived_operational_exceptions": [
+    [
+      "held1-4297-1::full",
+      0
+    ]
+  ],
+  "assessment_rows_rebuilt": 540,
+  "corrected_primary_states": 13,
+  "diagnostic_rows_matched": 12,
+  "paired_contrasts_matched": 3,
+  "H10_removed_claim_indices": [
+    1
+  ],
+  "H10_abstained": true,
+  "system_cost_estimates": [
+    {
+      "arm": "baseline",
+      "CNY_per_100_base_runs": 0.274
+    },
+    {
+      "arm": "ordinary_review",
+      "CNY_per_100_base_runs": 2.005
+    },
+    {
+      "arm": "span_verification",
+      "CNY_per_100_base_runs": 1.77
+    }
+  ],
+  "model_calls": 0
+}

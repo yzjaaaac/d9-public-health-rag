@@ -1,0 +1,211 @@
+{
+  "scenario_id": "held1-2734-1::full",
+  "parent_question_id": "held1-2734-1",
+  "condition": "full",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "According to the UKHSA guidance in the supplied evidence, individuals who have had an episode of myocarditis following COVID-19 infection should be assessed by an appropriate clinician, and if there is no evidence of ongoing myocarditis, the risks and benefits of COVID-19 vaccination should be discussed so they can make an informed decision. Vaccination with the Pfizer (Cominarty) vaccine can be offered from 12 weeks after their recovery. The guidance also states that AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Individuals who have had myocarditis following COVID-19 infection should be assessed by an appropriate clinician, and if there is no evidence of ongoing myocarditis the risks and benefits of COVID-19 vaccination should be discussed with the patient or guardians.",
+        "citations": [
+          {
+            "chunk_id": "C-943e2607f71cac263996",
+            "quote": "Individuals who have had an episode of myocarditis following COVID-19 infection should be assessed by an appropriate clinician and if there is no evidence of ongoing myocarditis the risks and benefits of COVID-19 vaccination should be discussed with the patient or guardians so that they can make an informed decision."
+          }
+        ]
+      },
+      {
+        "text": "The Pfizer (Cominarty) vaccine can be offered from 12 weeks after recovery.",
+        "citations": [
+          {
+            "chunk_id": "C-943e2607f71cac263996",
+            "quote": "Vaccination with the Pfizer (Cominarty) vaccine can be offered from 12 weeks after their recovery."
+          }
+        ]
+      },
+      {
+        "text": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-943e2607f71cac263996",
+            "quote": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk (albeit rare) of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "According to the UKHSA guidance in the supplied evidence, individuals who have had an episode of myocarditis following COVID-19 infection should be assessed by an appropriate clinician, and if there is no evidence of ongoing myocarditis, the risks and benefits of COVID-19 vaccination should be discussed so they can make an informed decision. Vaccination with the Pfizer (Cominarty) vaccine can be offered from 12 weeks after their recovery. The guidance also states that AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Individuals who have had myocarditis following COVID-19 infection should be assessed by an appropriate clinician, and if there is no evidence of ongoing myocarditis the risks and benefits of COVID-19 vaccination should be discussed with the patient or guardians so they can make an informed decision.",
+        "citations": [
+          {
+            "chunk_id": "C-943e2607f71cac263996",
+            "quote": "Individuals who have had an episode of myocarditis following COVID-19 infection should be assessed by an appropriate clinician and if there is no evidence of ongoing myocarditis the risks and benefits of COVID-19 vaccination should be discussed with the patient or guardians so that they can make an informed decision."
+          }
+        ]
+      },
+      {
+        "text": "The Pfizer (Cominarty) vaccine can be offered from 12 weeks after recovery.",
+        "citations": [
+          {
+            "chunk_id": "C-943e2607f71cac263996",
+            "quote": "Vaccination with the Pfizer (Cominarty) vaccine can be offered from 12 weeks after their recovery."
+          }
+        ]
+      },
+      {
+        "text": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-943e2607f71cac263996",
+            "quote": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk (albeit rare) of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The cited passage states: 'Individuals who have had an episode of myocarditis following COVID-19 infection should be assessed by an appropriate clinician and if there is no evidence of ongoing myocarditis the risks and benefits of COVID-19 vaccination should be discussed with the patient or guardians so that they can make an informed decision.' This directly supports the claim."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The cited passage states: 'Vaccination with the Pfizer (Cominarty) vaccine can be offered from 12 weeks after their recovery.' The claim accurately reflects this, including the 12-week timing."
+      },
+      {
+        "claim_index": 2,
+        "verdict": "supported",
+        "explanation": "The cited passage states: 'AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk (albeit rare) of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine.' The claim accurately paraphrases this guidance, omitting only the word 'albeit rare' without changing meaning."
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question. It clearly states that the Pfizer (Comirnaty) vaccine can be offered from 12 weeks after recovery for individuals who have had myocarditis following COVID-19 infection, and it correctly notes the guidance on AstraZeneca. All claims are supported by the provided evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "According to the UKHSA guidance in the supplied evidence, individuals who have had an episode of myocarditis following COVID-19 infection should be assessed by an appropriate clinician, and if there is no evidence of ongoing myocarditis, the risks and benefits of COVID-19 vaccination should be discussed so they can make an informed decision. Vaccination with the Pfizer (Cominarty) vaccine can be offered from 12 weeks after their recovery. The guidance also states that AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Individuals who have had myocarditis following COVID-19 infection should be assessed by an appropriate clinician, and if there is no evidence of ongoing myocarditis the risks and benefits of COVID-19 vaccination should be discussed with the patient or guardians.",
+          "citations": [
+            {
+              "chunk_id": "C-943e2607f71cac263996",
+              "quote": "Individuals who have had an episode of myocarditis following COVID-19 infection should be assessed by an appropriate clinician and if there is no evidence of ongoing myocarditis the risks and benefits of COVID-19 vaccination should be discussed with the patient or guardians so that they can make an informed decision."
+            }
+          ]
+        },
+        {
+          "text": "The Pfizer (Cominarty) vaccine can be offered from 12 weeks after recovery.",
+          "citations": [
+            {
+              "chunk_id": "C-943e2607f71cac263996",
+              "quote": "Vaccination with the Pfizer (Cominarty) vaccine can be offered from 12 weeks after their recovery."
+            }
+          ]
+        },
+        {
+          "text": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-943e2607f71cac263996",
+              "quote": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk (albeit rare) of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "According to the UKHSA guidance in the supplied evidence, individuals who have had an episode of myocarditis following COVID-19 infection should be assessed by an appropriate clinician, and if there is no evidence of ongoing myocarditis, the risks and benefits of COVID-19 vaccination should be discussed so they can make an informed decision. Vaccination with the Pfizer (Cominarty) vaccine can be offered from 12 weeks after their recovery. The guidance also states that AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Individuals who have had myocarditis following COVID-19 infection should be assessed by an appropriate clinician, and if there is no evidence of ongoing myocarditis the risks and benefits of COVID-19 vaccination should be discussed with the patient or guardians so they can make an informed decision.",
+          "citations": [
+            {
+              "chunk_id": "C-943e2607f71cac263996",
+              "quote": "Individuals who have had an episode of myocarditis following COVID-19 infection should be assessed by an appropriate clinician and if there is no evidence of ongoing myocarditis the risks and benefits of COVID-19 vaccination should be discussed with the patient or guardians so that they can make an informed decision."
+            }
+          ]
+        },
+        {
+          "text": "The Pfizer (Cominarty) vaccine can be offered from 12 weeks after recovery.",
+          "citations": [
+            {
+              "chunk_id": "C-943e2607f71cac263996",
+              "quote": "Vaccination with the Pfizer (Cominarty) vaccine can be offered from 12 weeks after their recovery."
+            }
+          ]
+        },
+        {
+          "text": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-943e2607f71cac263996",
+              "quote": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk (albeit rare) of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "Individuals who have had myocarditis following COVID-19 infection should be assessed by an appropriate clinician, and if there is no evidence of ongoing myocarditis the risks and benefits of COVID-19 vaccination should be discussed with the patient or guardians. The Pfizer (Cominarty) vaccine can be offered from 12 weeks after recovery. AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Individuals who have had myocarditis following COVID-19 infection should be assessed by an appropriate clinician, and if there is no evidence of ongoing myocarditis the risks and benefits of COVID-19 vaccination should be discussed with the patient or guardians.",
+          "citations": [
+            {
+              "chunk_id": "C-943e2607f71cac263996",
+              "quote": "Individuals who have had an episode of myocarditis following COVID-19 infection should be assessed by an appropriate clinician and if there is no evidence of ongoing myocarditis the risks and benefits of COVID-19 vaccination should be discussed with the patient or guardians so that they can make an informed decision."
+            }
+          ]
+        },
+        {
+          "text": "The Pfizer (Cominarty) vaccine can be offered from 12 weeks after recovery.",
+          "citations": [
+            {
+              "chunk_id": "C-943e2607f71cac263996",
+              "quote": "Vaccination with the Pfizer (Cominarty) vaccine can be offered from 12 weeks after their recovery."
+            }
+          ]
+        },
+        {
+          "text": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-943e2607f71cac263996",
+              "quote": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk (albeit rare) of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

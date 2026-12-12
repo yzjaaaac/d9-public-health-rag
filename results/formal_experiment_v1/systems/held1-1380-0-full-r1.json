@@ -1,0 +1,242 @@
+{
+  "scenario_id": "held1-1380-0::full",
+  "parent_question_id": "held1-1380-0",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "UKHSA guidance states that a total of 5 doses of tetanus vaccine at the appropriate intervals are considered to provide lifelong immunity. The full UK schedule is described as 5 doses of tetanus-containing vaccine, comprising a 3-dose primary course plus a 4th dose and a 5th dose (for children, the 5th dose at 13 to 18 years before leaving school; for adults, 10 years after the 4th dose).",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "A total of 5 doses of tetanus vaccine at appropriate intervals are considered to provide lifelong immunity.",
+        "citations": [
+          {
+            "chunk_id": "C-67a2c3d1277e7d5bf235",
+            "quote": "A total of 5 doses of vaccine at the appropriate intervals are considered to provide lifelong immunity"
+          },
+          {
+            "chunk_id": "C-939d7bbc1fc6ed032a06",
+            "quote": "The full UK schedule is 5 doses of tetanus containing vaccine at appropriate intervals."
+          }
+        ]
+      },
+      {
+        "text": "The full course consists of a 3-dose primary course, a 4th dose, and a 5th dose given at specified intervals.",
+        "citations": [
+          {
+            "chunk_id": "C-67a2c3d1277e7d5bf235",
+            "quote": "A full course of tetanus and diphtheria vaccines consists of 5 doses as follows:"
+          }
+        ]
+      },
+      {
+        "text": "Fully immunised status for wound risk assessment means having received a total of five doses of vaccine at appropriate intervals.",
+        "citations": [
+          {
+            "chunk_id": "C-8c4f3419fb0cdff37789",
+            "quote": "Fully immunised, i.e. has received a total of five doses of vaccine at appropriate intervals"
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "UKHSA guidance states that a total of 5 doses of tetanus vaccine at the appropriate intervals are considered to provide lifelong immunity. The full UK schedule consists of 5 doses, comprising a 3-dose primary course, a 4th dose, and a 5th dose at specified intervals.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "A total of 5 doses of tetanus vaccine at appropriate intervals are considered to provide lifelong immunity.",
+        "citations": [
+          {
+            "chunk_id": "C-67a2c3d1277e7d5bf235",
+            "quote": "A total of 5 doses of vaccine at the appropriate intervals are considered to provide lifelong immunity"
+          }
+        ]
+      },
+      {
+        "text": "The full UK schedule is 5 doses of tetanus containing vaccine at appropriate intervals.",
+        "citations": [
+          {
+            "chunk_id": "C-939d7bbc1fc6ed032a06",
+            "quote": "The full UK schedule is 5 doses of tetanus containing vaccine at appropriate intervals."
+          }
+        ]
+      },
+      {
+        "text": "The full course consists of a 3-dose primary course, a 4th dose, and a 5th dose given at specified intervals.",
+        "citations": [
+          {
+            "chunk_id": "C-67a2c3d1277e7d5bf235",
+            "quote": "A full course of tetanus and diphtheria vaccines consists of 5 doses as follows:"
+          },
+          {
+            "chunk_id": "C-67a2c3d1277e7d5bf235",
+            "quote": "Primary course | 3 doses of vaccine (usually as DTaP/IPV/Hib/HepB) at 2, 3 and 4 months of age | 3 doses of vaccine (as Td/IPV) each one month apart"
+          },
+          {
+            "chunk_id": "C-67a2c3d1277e7d5bf235",
+            "quote": "4th dose | At least 3 years after the primary course, usually pre-school entry (as DTaP/IPV) | 5 years after primary course (as Td/IPV)"
+          },
+          {
+            "chunk_id": "C-67a2c3d1277e7d5bf235",
+            "quote": "5th dose | Aged 13 to 18 years before leaving school (as Td/IPV) | 10 years after 4th dose (as Td/IPV)"
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The cited quote from C-67a2c3d1277e7d5bf235 explicitly states 'A total of 5 doses of vaccine at the appropriate intervals are considered to provide lifelong immunity'. The second citation also states 'The full UK schedule is 5 doses of tetanus containing vaccine at appropriate intervals.' The claim accurately reflects both cited quotes."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The cited quote from C-67a2c3d1277e7d5bf235 says 'A full course of tetanus and diphtheria vaccines consists of 5 doses as follows:' and the subsequent table lists the primary course (3 doses), 4th dose, and 5th dose with specified intervals. The claim correctly summarizes this information."
+      },
+      {
+        "claim_index": 2,
+        "verdict": "supported",
+        "explanation": "The cited quote from C-8c4f3419fb0cdff37789 states 'Fully immunised, i.e. has received a total of five doses of vaccine at appropriate intervals'. The claim accurately rephrases this definition."
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by stating that UKHSA guidance recommends a total of 5 doses of tetanus vaccine at appropriate intervals for lifelong immunity, and describes the schedule. Each claim is supported by the cited evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "UKHSA guidance states that a total of 5 doses of tetanus vaccine at the appropriate intervals are considered to provide lifelong immunity. The full UK schedule is described as 5 doses of tetanus-containing vaccine, comprising a 3-dose primary course plus a 4th dose and a 5th dose (for children, the 5th dose at 13 to 18 years before leaving school; for adults, 10 years after the 4th dose).",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "A total of 5 doses of tetanus vaccine at appropriate intervals are considered to provide lifelong immunity.",
+          "citations": [
+            {
+              "chunk_id": "C-67a2c3d1277e7d5bf235",
+              "quote": "A total of 5 doses of vaccine at the appropriate intervals are considered to provide lifelong immunity"
+            },
+            {
+              "chunk_id": "C-939d7bbc1fc6ed032a06",
+              "quote": "The full UK schedule is 5 doses of tetanus containing vaccine at appropriate intervals."
+            }
+          ]
+        },
+        {
+          "text": "The full course consists of a 3-dose primary course, a 4th dose, and a 5th dose given at specified intervals.",
+          "citations": [
+            {
+              "chunk_id": "C-67a2c3d1277e7d5bf235",
+              "quote": "A full course of tetanus and diphtheria vaccines consists of 5 doses as follows:"
+            }
+          ]
+        },
+        {
+          "text": "Fully immunised status for wound risk assessment means having received a total of five doses of vaccine at appropriate intervals.",
+          "citations": [
+            {
+              "chunk_id": "C-8c4f3419fb0cdff37789",
+              "quote": "Fully immunised, i.e. has received a total of five doses of vaccine at appropriate intervals"
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "UKHSA guidance states that a total of 5 doses of tetanus vaccine at the appropriate intervals are considered to provide lifelong immunity. The full UK schedule consists of 5 doses, comprising a 3-dose primary course, a 4th dose, and a 5th dose at specified intervals.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "A total of 5 doses of tetanus vaccine at appropriate intervals are considered to provide lifelong immunity.",
+          "citations": [
+            {
+              "chunk_id": "C-67a2c3d1277e7d5bf235",
+              "quote": "A total of 5 doses of vaccine at the appropriate intervals are considered to provide lifelong immunity"
+            }
+          ]
+        },
+        {
+          "text": "The full UK schedule is 5 doses of tetanus containing vaccine at appropriate intervals.",
+          "citations": [
+            {
+              "chunk_id": "C-939d7bbc1fc6ed032a06",
+              "quote": "The full UK schedule is 5 doses of tetanus containing vaccine at appropriate intervals."
+            }
+          ]
+        },
+        {
+          "text": "The full course consists of a 3-dose primary course, a 4th dose, and a 5th dose given at specified intervals.",
+          "citations": [
+            {
+              "chunk_id": "C-67a2c3d1277e7d5bf235",
+              "quote": "A full course of tetanus and diphtheria vaccines consists of 5 doses as follows:"
+            },
+            {
+              "chunk_id": "C-67a2c3d1277e7d5bf235",
+              "quote": "Primary course | 3 doses of vaccine (usually as DTaP/IPV/Hib/HepB) at 2, 3 and 4 months of age | 3 doses of vaccine (as Td/IPV) each one month apart"
+            },
+            {
+              "chunk_id": "C-67a2c3d1277e7d5bf235",
+              "quote": "4th dose | At least 3 years after the primary course, usually pre-school entry (as DTaP/IPV) | 5 years after primary course (as Td/IPV)"
+            },
+            {
+              "chunk_id": "C-67a2c3d1277e7d5bf235",
+              "quote": "5th dose | Aged 13 to 18 years before leaving school (as Td/IPV) | 10 years after 4th dose (as Td/IPV)"
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "A total of 5 doses of tetanus vaccine at appropriate intervals are considered to provide lifelong immunity. The full course consists of a 3-dose primary course, a 4th dose, and a 5th dose given at specified intervals. Fully immunised status for wound risk assessment means having received a total of five doses of vaccine at appropriate intervals.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "A total of 5 doses of tetanus vaccine at appropriate intervals are considered to provide lifelong immunity.",
+          "citations": [
+            {
+              "chunk_id": "C-67a2c3d1277e7d5bf235",
+              "quote": "A total of 5 doses of vaccine at the appropriate intervals are considered to provide lifelong immunity"
+            },
+            {
+              "chunk_id": "C-939d7bbc1fc6ed032a06",
+              "quote": "The full UK schedule is 5 doses of tetanus containing vaccine at appropriate intervals."
+            }
+          ]
+        },
+        {
+          "text": "The full course consists of a 3-dose primary course, a 4th dose, and a 5th dose given at specified intervals.",
+          "citations": [
+            {
+              "chunk_id": "C-67a2c3d1277e7d5bf235",
+              "quote": "A full course of tetanus and diphtheria vaccines consists of 5 doses as follows:"
+            }
+          ]
+        },
+        {
+          "text": "Fully immunised status for wound risk assessment means having received a total of five doses of vaccine at appropriate intervals.",
+          "citations": [
+            {
+              "chunk_id": "C-8c4f3419fb0cdff37789",
+              "quote": "Fully immunised, i.e. has received a total of five doses of vaccine at appropriate intervals"
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null
+}

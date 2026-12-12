@@ -1,0 +1,111 @@
+{
+  "scenario_id": "held1-8877-0::full",
+  "parent_question_id": "held1-8877-0",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "The National TB Screening Programme guidance states that the invitation letter advises patients to seek clinical care if they have symptoms of TB.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "The invitation letter advises patients to seek clinical care if they have symptoms of TB.",
+        "citations": [
+          {
+            "chunk_id": "C-c18bbbe6bfcfb7cccf7d",
+            "quote": "The invitation letter advises patients to seek clinical care if they have symptoms of TB."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The National TB Screening Programme guidance states that the invitation letter advises patients to seek clinical care if they have symptoms of TB.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "The invitation letter advises patients to seek clinical care if they have symptoms of TB.",
+        "citations": [
+          {
+            "chunk_id": "C-c18bbbe6bfcfb7cccf7d",
+            "quote": "The invitation letter advises patients to seek clinical care if they have symptoms of TB."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "explanation": "The cited evidence from the National TB Screening Programme states: 'The invitation letter advises patients to seek clinical care if they have symptoms of TB.' The claim directly reproduces this exact wording and meaning, and no part of the claim exceeds the cited evidence. The condition (experiencing symptoms of TB) and the advised action (seek clinical care) are both present.",
+        "verdict": "supported"
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly answers the question by accurately citing the National TB Screening Programme guidance. The claim is fully supported by the provided evidence, and the answer does not omit any additional assertions from the cited passage that are relevant to the question.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The National TB Screening Programme guidance states that the invitation letter advises patients to seek clinical care if they have symptoms of TB.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The invitation letter advises patients to seek clinical care if they have symptoms of TB.",
+          "citations": [
+            {
+              "chunk_id": "C-c18bbbe6bfcfb7cccf7d",
+              "quote": "The invitation letter advises patients to seek clinical care if they have symptoms of TB."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The National TB Screening Programme guidance states that the invitation letter advises patients to seek clinical care if they have symptoms of TB.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The invitation letter advises patients to seek clinical care if they have symptoms of TB.",
+          "citations": [
+            {
+              "chunk_id": "C-c18bbbe6bfcfb7cccf7d",
+              "quote": "The invitation letter advises patients to seek clinical care if they have symptoms of TB."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "The invitation letter advises patients to seek clinical care if they have symptoms of TB.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "The invitation letter advises patients to seek clinical care if they have symptoms of TB.",
+          "citations": [
+            {
+              "chunk_id": "C-c18bbbe6bfcfb7cccf7d",
+              "quote": "The invitation letter advises patients to seek clinical care if they have symptoms of TB."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

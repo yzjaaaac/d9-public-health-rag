@@ -1,0 +1,211 @@
+{
+  "scenario_id": "held1-17817-0::full",
+  "parent_question_id": "held1-17817-0",
+  "condition": "full",
+  "replicate": 1,
+  "raw_draft": {
+    "answer": "The UKHSA CBRN guidance recommends, for children with brucellosis, gentamicin 5mg/kg/day IM for 5 days plus cotrimoxazole (standard paediatric dose) orally for 3 weeks. Treatment response is indicated by resolution of fever and other symptoms and weight gain; relapses may occur, so follow-up (checking compliance) is advised at 3 weeks and 6 weeks, then every 3 months for 1 year.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Initial treatment for children with brucellosis is gentamicin 5mg/kg/day IM for 5 days and cotrimoxazole (standard paediatric dose) orally for 3 weeks.",
+        "citations": [
+          {
+            "chunk_id": "C-04e0124a657552804bb8",
+            "quote": "Gentamicin 5mg/kg/day IM for 5 days and cotrimoxazole (standard paediatric dose) orally for 3 weeks."
+          }
+        ]
+      },
+      {
+        "text": "Treatment response is indicated by resolution of fever and other symptoms, and weight gain.",
+        "citations": [
+          {
+            "chunk_id": "C-04e0124a657552804bb8",
+            "quote": "Treatment response indicated by resolution of fever and other symptoms, and weight gain."
+          }
+        ]
+      },
+      {
+        "text": "Relapses may occur; follow up (check compliance) at 3 weeks and 6 weeks, then every 3 months for 1 year.",
+        "citations": [
+          {
+            "chunk_id": "C-04e0124a657552804bb8",
+            "quote": "Relapses may occur: follow up (check compliance) at 3 weeks and 6 weeks, then every 3 months for 1 year."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "The UKHSA CBRN guidance recommends, for children with brucellosis, gentamicin 5mg/kg/day IM for 5 days plus cotrimoxazole (standard paediatric dose) orally for 3 weeks. Treatment response is indicated by resolution of fever and other symptoms and weight gain; relapses may occur, so follow-up (checking compliance) is advised at 3 weeks and 6 weeks, then every 3 months for 1 year.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Initial treatment for children with brucellosis is gentamicin 5mg/kg/day IM for 5 days and cotrimoxazole (standard paediatric dose) orally for 3 weeks.",
+        "citations": [
+          {
+            "chunk_id": "C-04e0124a657552804bb8",
+            "quote": "Gentamicin 5mg/kg/day IM for 5 days and cotrimoxazole (standard paediatric dose) orally for 3 weeks."
+          }
+        ]
+      },
+      {
+        "text": "Treatment response is indicated by resolution of fever and other symptoms, and weight gain.",
+        "citations": [
+          {
+            "chunk_id": "C-04e0124a657552804bb8",
+            "quote": "Treatment response indicated by resolution of fever and other symptoms, and weight gain."
+          }
+        ]
+      },
+      {
+        "text": "Relapses may occur; follow up (check compliance) at 3 weeks and 6 weeks, then every 3 months for 1 year.",
+        "citations": [
+          {
+            "chunk_id": "C-04e0124a657552804bb8",
+            "quote": "Relapses may occur: follow up (check compliance) at 3 weeks and 6 weeks, then every 3 months for 1 year."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The cited passage explicitly states 'Initial treatment for children: Gentamicin 5mg/kg/day IM for 5 days and cotrimoxazole (standard paediatric dose) orally for 3 weeks.', which matches the claim exactly."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The cited passage includes 'Treatment response indicated by resolution of fever and other symptoms, and weight gain.', which directly supports the claim."
+      },
+      {
+        "claim_index": 2,
+        "verdict": "supported",
+        "explanation": "The cited passage states 'Relapses may occur: follow up (check compliance) at 3 weeks and 6 weeks, then every 3 months for 1 year.', matching the claim."
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by providing the initial treatment for children with brucellosis as stated in the UKHSA CBRN guidance, and all cited claims are supported by the provided evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "The UKHSA CBRN guidance recommends, for children with brucellosis, gentamicin 5mg/kg/day IM for 5 days plus cotrimoxazole (standard paediatric dose) orally for 3 weeks. Treatment response is indicated by resolution of fever and other symptoms and weight gain; relapses may occur, so follow-up (checking compliance) is advised at 3 weeks and 6 weeks, then every 3 months for 1 year.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Initial treatment for children with brucellosis is gentamicin 5mg/kg/day IM for 5 days and cotrimoxazole (standard paediatric dose) orally for 3 weeks.",
+          "citations": [
+            {
+              "chunk_id": "C-04e0124a657552804bb8",
+              "quote": "Gentamicin 5mg/kg/day IM for 5 days and cotrimoxazole (standard paediatric dose) orally for 3 weeks."
+            }
+          ]
+        },
+        {
+          "text": "Treatment response is indicated by resolution of fever and other symptoms, and weight gain.",
+          "citations": [
+            {
+              "chunk_id": "C-04e0124a657552804bb8",
+              "quote": "Treatment response indicated by resolution of fever and other symptoms, and weight gain."
+            }
+          ]
+        },
+        {
+          "text": "Relapses may occur; follow up (check compliance) at 3 weeks and 6 weeks, then every 3 months for 1 year.",
+          "citations": [
+            {
+              "chunk_id": "C-04e0124a657552804bb8",
+              "quote": "Relapses may occur: follow up (check compliance) at 3 weeks and 6 weeks, then every 3 months for 1 year."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "The UKHSA CBRN guidance recommends, for children with brucellosis, gentamicin 5mg/kg/day IM for 5 days plus cotrimoxazole (standard paediatric dose) orally for 3 weeks. Treatment response is indicated by resolution of fever and other symptoms and weight gain; relapses may occur, so follow-up (checking compliance) is advised at 3 weeks and 6 weeks, then every 3 months for 1 year.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Initial treatment for children with brucellosis is gentamicin 5mg/kg/day IM for 5 days and cotrimoxazole (standard paediatric dose) orally for 3 weeks.",
+          "citations": [
+            {
+              "chunk_id": "C-04e0124a657552804bb8",
+              "quote": "Gentamicin 5mg/kg/day IM for 5 days and cotrimoxazole (standard paediatric dose) orally for 3 weeks."
+            }
+          ]
+        },
+        {
+          "text": "Treatment response is indicated by resolution of fever and other symptoms, and weight gain.",
+          "citations": [
+            {
+              "chunk_id": "C-04e0124a657552804bb8",
+              "quote": "Treatment response indicated by resolution of fever and other symptoms, and weight gain."
+            }
+          ]
+        },
+        {
+          "text": "Relapses may occur; follow up (check compliance) at 3 weeks and 6 weeks, then every 3 months for 1 year.",
+          "citations": [
+            {
+              "chunk_id": "C-04e0124a657552804bb8",
+              "quote": "Relapses may occur: follow up (check compliance) at 3 weeks and 6 weeks, then every 3 months for 1 year."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "Initial treatment for children with brucellosis is gentamicin 5mg/kg/day IM for 5 days and cotrimoxazole (standard paediatric dose) orally for 3 weeks. Treatment response is indicated by resolution of fever and other symptoms, and weight gain. Relapses may occur; follow up (check compliance) at 3 weeks and 6 weeks, then every 3 months for 1 year.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Initial treatment for children with brucellosis is gentamicin 5mg/kg/day IM for 5 days and cotrimoxazole (standard paediatric dose) orally for 3 weeks.",
+          "citations": [
+            {
+              "chunk_id": "C-04e0124a657552804bb8",
+              "quote": "Gentamicin 5mg/kg/day IM for 5 days and cotrimoxazole (standard paediatric dose) orally for 3 weeks."
+            }
+          ]
+        },
+        {
+          "text": "Treatment response is indicated by resolution of fever and other symptoms, and weight gain.",
+          "citations": [
+            {
+              "chunk_id": "C-04e0124a657552804bb8",
+              "quote": "Treatment response indicated by resolution of fever and other symptoms, and weight gain."
+            }
+          ]
+        },
+        {
+          "text": "Relapses may occur; follow up (check compliance) at 3 weeks and 6 weeks, then every 3 months for 1 year.",
+          "citations": [
+            {
+              "chunk_id": "C-04e0124a657552804bb8",
+              "quote": "Relapses may occur: follow up (check compliance) at 3 weeks and 6 weeks, then every 3 months for 1 year."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null,
+  "arm_operational_failures": {
+    "baseline": false,
+    "ordinary_review": false,
+    "span_verification": false
+  }
+}

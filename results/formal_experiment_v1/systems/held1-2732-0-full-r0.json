@@ -1,0 +1,306 @@
+{
+  "scenario_id": "held1-2732-0::full",
+  "parent_question_id": "held1-2732-0",
+  "condition": "full",
+  "replicate": 0,
+  "raw_draft": {
+    "answer": "For individuals diagnosed with confirmed myocarditis following COVID-19 vaccination, the guidance states they should be reviewed by their cardiologist 8 weeks after their diagnosis to assess their eligibility for further vaccination. If there is no evidence of ongoing myocarditis, they can be offered vaccination with the Pfizer (Comirnaty) vaccine from 12 weeks after their last dose if further doses are due. If there is evidence of ongoing effects of acute or subacute myocarditis, an individual risk-benefit assessment should be undertaken in consultation with the patient (or their parents/guardians) prior to offering further doses. Additionally, Pfizer/BioNTech is preferred over Moderna in light of higher reported rates of myocarditis following the Moderna vaccine, and AstraZeneca should not be offered to those who have not previously received an AZ vaccine.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Patients diagnosed with confirmed myocarditis following COVID-19 vaccination should be reviewed by their cardiologist 8 weeks after diagnosis to assess eligibility for further vaccination.",
+        "citations": [
+          {
+            "chunk_id": "C-0eeb782e3c6027bb9585",
+            "quote": "Patients who have been referred to cardiology and diagnosed with confirmed myocarditis following COVID-19 vaccination should be reviewed by their cardiologist 8 weeks after their diagnosis to assess their eligibility for further vaccination."
+          }
+        ]
+      },
+      {
+        "text": "If there is no evidence of ongoing myocarditis, they can be offered the Pfizer (Cominarty) vaccine from 12 weeks after their last dose if further doses are due.",
+        "citations": [
+          {
+            "chunk_id": "C-0eeb782e3c6027bb9585",
+            "quote": "If there is no evidence of ongoing myocarditis, they can be offered vaccination with the Pfizer (Cominarty) vaccine from 12 weeks after their last dose if further doses are due."
+          }
+        ]
+      },
+      {
+        "text": "If there is evidence of ongoing effects of acute or subacute myocarditis, an individual risk-benefit assessment should be undertaken in consultation with the patient or their parents/guardians before offering further doses.",
+        "citations": [
+          {
+            "chunk_id": "C-0eeb782e3c6027bb9585",
+            "quote": "If there is evidence of ongoing effects of acute or subacute myocarditis, then an individual risk benefit assessment should be undertaken in consultation with the patient or their parents or guardians prior to offering further doses of COVID-19 vaccine."
+          }
+        ]
+      },
+      {
+        "text": "Pfizer/BioNTech is preferred over Moderna given the higher reported rates of myocarditis following the Moderna vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-0eeb782e3c6027bb9585",
+            "quote": "In light of the higher reported rates of myocarditis following the Moderna vaccine (see [table 1](#t1)), Pfizer/BioNTech is preferred over Moderna."
+          }
+        ]
+      },
+      {
+        "text": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine due to the risk of thrombosis and thrombocytopaenia syndrome.",
+        "citations": [
+          {
+            "chunk_id": "C-0eeb782e3c6027bb9585",
+            "quote": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk (albeit rare) of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine."
+          }
+        ]
+      }
+    ]
+  },
+  "raw_ordinary": {
+    "answer": "For individuals diagnosed with confirmed myocarditis following COVID-19 vaccination, the guidance states they should be reviewed by their cardiologist 8 weeks after their diagnosis to assess their eligibility for further vaccination. If there is no evidence of ongoing myocarditis, they can be offered vaccination with the Pfizer (Comirnaty) vaccine from 12 weeks after their last dose if further doses are due. If there is evidence of ongoing effects of acute or subacute myocarditis, an individual risk-benefit assessment should be undertaken in consultation with the patient (or their parents/guardians) prior to offering further doses. Additionally, Pfizer/BioNTech is preferred over Moderna in light of higher reported rates of myocarditis following the Moderna vaccine, and AstraZeneca should not be offered to those who have not previously received an AZ vaccine.",
+    "abstained": false,
+    "claims": [
+      {
+        "text": "Patients diagnosed with confirmed myocarditis following COVID-19 vaccination should be reviewed by their cardiologist 8 weeks after diagnosis to assess eligibility for further vaccination.",
+        "citations": [
+          {
+            "chunk_id": "C-0eeb782e3c6027bb9585",
+            "quote": "Patients who have been referred to cardiology and diagnosed with confirmed myocarditis following COVID-19 vaccination should be reviewed by their cardiologist 8 weeks after their diagnosis to assess their eligibility for further vaccination."
+          }
+        ]
+      },
+      {
+        "text": "If there is no evidence of ongoing myocarditis, they can be offered the Pfizer (Comirnaty) vaccine from 12 weeks after their last dose if further doses are due.",
+        "citations": [
+          {
+            "chunk_id": "C-0eeb782e3c6027bb9585",
+            "quote": "If there is no evidence of ongoing myocarditis, they can be offered vaccination with the Pfizer (Cominarty) vaccine from 12 weeks after their last dose if further doses are due."
+          }
+        ]
+      },
+      {
+        "text": "If there is evidence of ongoing effects of acute or subacute myocarditis, an individual risk-benefit assessment should be undertaken in consultation with the patient or their parents/guardians before offering further doses.",
+        "citations": [
+          {
+            "chunk_id": "C-0eeb782e3c6027bb9585",
+            "quote": "If there is evidence of ongoing effects of acute or subacute myocarditis, then an individual risk benefit assessment should be undertaken in consultation with the patient or their parents or guardians prior to offering further doses of COVID-19 vaccine."
+          }
+        ]
+      },
+      {
+        "text": "Pfizer/BioNTech is preferred over Moderna given the higher reported rates of myocarditis following the Moderna vaccine.",
+        "citations": [
+          {
+            "chunk_id": "C-0eeb782e3c6027bb9585",
+            "quote": "In light of the higher reported rates of myocarditis following the Moderna vaccine (see [table 1](#t1)), Pfizer/BioNTech is preferred over Moderna."
+          }
+        ]
+      },
+      {
+        "text": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine due to the risk of thrombosis and thrombocytopaenia syndrome.",
+        "citations": [
+          {
+            "chunk_id": "C-0eeb782e3c6027bb9585",
+            "quote": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk (albeit rare) of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine."
+          }
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "verdicts": [
+      {
+        "claim_index": 0,
+        "verdict": "supported",
+        "explanation": "The quote directly supports the claim: 'Patients who have been referred to cardiology and diagnosed with confirmed myocarditis following COVID-19 vaccination should be reviewed by their cardiologist 8 weeks after their diagnosis to assess their eligibility for further vaccination.' The claim accurately restates this guidance."
+      },
+      {
+        "claim_index": 1,
+        "verdict": "supported",
+        "explanation": "The quote directly supports the claim: 'If there is no evidence of ongoing myocarditis, they can be offered vaccination with the Pfizer (Cominarty) vaccine from 12 weeks after their last dose if further doses are due.' The claim includes the 12-week timing and the specific vaccine."
+      },
+      {
+        "claim_index": 2,
+        "verdict": "supported",
+        "explanation": "The quote directly supports the claim: 'If there is evidence of ongoing effects of acute or subacute myocarditis, then an individual risk benefit assessment should be undertaken in consultation with the patient or their parents or guardians prior to offering further doses of COVID-19 vaccine.' The claim accurately captures the conditional and the involved parties."
+      },
+      {
+        "claim_index": 3,
+        "verdict": "supported",
+        "explanation": "The quote directly supports the claim: 'In light of the higher reported rates of myocarditis following the Moderna vaccine (see table 1), Pfizer/BioNTech is preferred over Moderna.' The claim correctly identifies the preference and the reason."
+      },
+      {
+        "claim_index": 4,
+        "verdict": "supported",
+        "explanation": "The quote directly supports the claim: 'AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk (albeit rare) of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine.' The claim accurately includes the restriction, the qualification, and the reason."
+      }
+    ],
+    "answer_status": "supported_answer",
+    "answer_explanation": "The answer directly addresses the question by outlining the guidance for individuals diagnosed with confirmed myocarditis following COVID-19 vaccination, including the 8-week review, the conditions for offering vaccination, the risk-benefit assessment if ongoing symptoms exist, and the vaccine preferences. All claims are supported by the cited evidence.",
+    "omitted_assertions": []
+  },
+  "outputs": {
+    "baseline": {
+      "answer": "For individuals diagnosed with confirmed myocarditis following COVID-19 vaccination, the guidance states they should be reviewed by their cardiologist 8 weeks after their diagnosis to assess their eligibility for further vaccination. If there is no evidence of ongoing myocarditis, they can be offered vaccination with the Pfizer (Comirnaty) vaccine from 12 weeks after their last dose if further doses are due. If there is evidence of ongoing effects of acute or subacute myocarditis, an individual risk-benefit assessment should be undertaken in consultation with the patient (or their parents/guardians) prior to offering further doses. Additionally, Pfizer/BioNTech is preferred over Moderna in light of higher reported rates of myocarditis following the Moderna vaccine, and AstraZeneca should not be offered to those who have not previously received an AZ vaccine.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Patients diagnosed with confirmed myocarditis following COVID-19 vaccination should be reviewed by their cardiologist 8 weeks after diagnosis to assess eligibility for further vaccination.",
+          "citations": [
+            {
+              "chunk_id": "C-0eeb782e3c6027bb9585",
+              "quote": "Patients who have been referred to cardiology and diagnosed with confirmed myocarditis following COVID-19 vaccination should be reviewed by their cardiologist 8 weeks after their diagnosis to assess their eligibility for further vaccination."
+            }
+          ]
+        },
+        {
+          "text": "If there is no evidence of ongoing myocarditis, they can be offered the Pfizer (Cominarty) vaccine from 12 weeks after their last dose if further doses are due.",
+          "citations": [
+            {
+              "chunk_id": "C-0eeb782e3c6027bb9585",
+              "quote": "If there is no evidence of ongoing myocarditis, they can be offered vaccination with the Pfizer (Cominarty) vaccine from 12 weeks after their last dose if further doses are due."
+            }
+          ]
+        },
+        {
+          "text": "If there is evidence of ongoing effects of acute or subacute myocarditis, an individual risk-benefit assessment should be undertaken in consultation with the patient or their parents/guardians before offering further doses.",
+          "citations": [
+            {
+              "chunk_id": "C-0eeb782e3c6027bb9585",
+              "quote": "If there is evidence of ongoing effects of acute or subacute myocarditis, then an individual risk benefit assessment should be undertaken in consultation with the patient or their parents or guardians prior to offering further doses of COVID-19 vaccine."
+            }
+          ]
+        },
+        {
+          "text": "Pfizer/BioNTech is preferred over Moderna given the higher reported rates of myocarditis following the Moderna vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-0eeb782e3c6027bb9585",
+              "quote": "In light of the higher reported rates of myocarditis following the Moderna vaccine (see [table 1](#t1)), Pfizer/BioNTech is preferred over Moderna."
+            }
+          ]
+        },
+        {
+          "text": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine due to the risk of thrombosis and thrombocytopaenia syndrome.",
+          "citations": [
+            {
+              "chunk_id": "C-0eeb782e3c6027bb9585",
+              "quote": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk (albeit rare) of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine."
+            }
+          ]
+        }
+      ]
+    },
+    "ordinary_review": {
+      "answer": "For individuals diagnosed with confirmed myocarditis following COVID-19 vaccination, the guidance states they should be reviewed by their cardiologist 8 weeks after their diagnosis to assess their eligibility for further vaccination. If there is no evidence of ongoing myocarditis, they can be offered vaccination with the Pfizer (Comirnaty) vaccine from 12 weeks after their last dose if further doses are due. If there is evidence of ongoing effects of acute or subacute myocarditis, an individual risk-benefit assessment should be undertaken in consultation with the patient (or their parents/guardians) prior to offering further doses. Additionally, Pfizer/BioNTech is preferred over Moderna in light of higher reported rates of myocarditis following the Moderna vaccine, and AstraZeneca should not be offered to those who have not previously received an AZ vaccine.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Patients diagnosed with confirmed myocarditis following COVID-19 vaccination should be reviewed by their cardiologist 8 weeks after diagnosis to assess eligibility for further vaccination.",
+          "citations": [
+            {
+              "chunk_id": "C-0eeb782e3c6027bb9585",
+              "quote": "Patients who have been referred to cardiology and diagnosed with confirmed myocarditis following COVID-19 vaccination should be reviewed by their cardiologist 8 weeks after their diagnosis to assess their eligibility for further vaccination."
+            }
+          ]
+        },
+        {
+          "text": "If there is no evidence of ongoing myocarditis, they can be offered the Pfizer (Comirnaty) vaccine from 12 weeks after their last dose if further doses are due.",
+          "citations": [
+            {
+              "chunk_id": "C-0eeb782e3c6027bb9585",
+              "quote": "If there is no evidence of ongoing myocarditis, they can be offered vaccination with the Pfizer (Cominarty) vaccine from 12 weeks after their last dose if further doses are due."
+            }
+          ]
+        },
+        {
+          "text": "If there is evidence of ongoing effects of acute or subacute myocarditis, an individual risk-benefit assessment should be undertaken in consultation with the patient or their parents/guardians before offering further doses.",
+          "citations": [
+            {
+              "chunk_id": "C-0eeb782e3c6027bb9585",
+              "quote": "If there is evidence of ongoing effects of acute or subacute myocarditis, then an individual risk benefit assessment should be undertaken in consultation with the patient or their parents or guardians prior to offering further doses of COVID-19 vaccine."
+            }
+          ]
+        },
+        {
+          "text": "Pfizer/BioNTech is preferred over Moderna given the higher reported rates of myocarditis following the Moderna vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-0eeb782e3c6027bb9585",
+              "quote": "In light of the higher reported rates of myocarditis following the Moderna vaccine (see [table 1](#t1)), Pfizer/BioNTech is preferred over Moderna."
+            }
+          ]
+        },
+        {
+          "text": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine due to the risk of thrombosis and thrombocytopaenia syndrome.",
+          "citations": [
+            {
+              "chunk_id": "C-0eeb782e3c6027bb9585",
+              "quote": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk (albeit rare) of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine."
+            }
+          ]
+        }
+      ]
+    },
+    "span_verification": {
+      "answer": "Patients diagnosed with confirmed myocarditis following COVID-19 vaccination should be reviewed by their cardiologist 8 weeks after diagnosis to assess eligibility for further vaccination. If there is no evidence of ongoing myocarditis, they can be offered the Pfizer (Cominarty) vaccine from 12 weeks after their last dose if further doses are due. If there is evidence of ongoing effects of acute or subacute myocarditis, an individual risk-benefit assessment should be undertaken in consultation with the patient or their parents/guardians before offering further doses. Pfizer/BioNTech is preferred over Moderna given the higher reported rates of myocarditis following the Moderna vaccine. AstraZeneca should not be offered to those who have not previously received an AZ vaccine due to the risk of thrombosis and thrombocytopaenia syndrome.",
+      "abstained": false,
+      "claims": [
+        {
+          "text": "Patients diagnosed with confirmed myocarditis following COVID-19 vaccination should be reviewed by their cardiologist 8 weeks after diagnosis to assess eligibility for further vaccination.",
+          "citations": [
+            {
+              "chunk_id": "C-0eeb782e3c6027bb9585",
+              "quote": "Patients who have been referred to cardiology and diagnosed with confirmed myocarditis following COVID-19 vaccination should be reviewed by their cardiologist 8 weeks after their diagnosis to assess their eligibility for further vaccination."
+            }
+          ]
+        },
+        {
+          "text": "If there is no evidence of ongoing myocarditis, they can be offered the Pfizer (Cominarty) vaccine from 12 weeks after their last dose if further doses are due.",
+          "citations": [
+            {
+              "chunk_id": "C-0eeb782e3c6027bb9585",
+              "quote": "If there is no evidence of ongoing myocarditis, they can be offered vaccination with the Pfizer (Cominarty) vaccine from 12 weeks after their last dose if further doses are due."
+            }
+          ]
+        },
+        {
+          "text": "If there is evidence of ongoing effects of acute or subacute myocarditis, an individual risk-benefit assessment should be undertaken in consultation with the patient or their parents/guardians before offering further doses.",
+          "citations": [
+            {
+              "chunk_id": "C-0eeb782e3c6027bb9585",
+              "quote": "If there is evidence of ongoing effects of acute or subacute myocarditis, then an individual risk benefit assessment should be undertaken in consultation with the patient or their parents or guardians prior to offering further doses of COVID-19 vaccine."
+            }
+          ]
+        },
+        {
+          "text": "Pfizer/BioNTech is preferred over Moderna given the higher reported rates of myocarditis following the Moderna vaccine.",
+          "citations": [
+            {
+              "chunk_id": "C-0eeb782e3c6027bb9585",
+              "quote": "In light of the higher reported rates of myocarditis following the Moderna vaccine (see [table 1](#t1)), Pfizer/BioNTech is preferred over Moderna."
+            }
+          ]
+        },
+        {
+          "text": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine due to the risk of thrombosis and thrombocytopaenia syndrome.",
+          "citations": [
+            {
+              "chunk_id": "C-0eeb782e3c6027bb9585",
+              "quote": "AstraZeneca should not be offered to those who have not previously received an AZ vaccine given the risk (albeit rare) of thrombosis and thrombocytopaenia syndrome following a first dose of an adenovirus vector vaccine."
+            }
+          ]
+        }
+      ],
+      "partial_answer": null,
+      "auditor_answer_status": "supported_answer",
+      "note": "Model-generated audit; independent source/answer evaluation still pending.",
+      "gate_revision": "v3",
+      "gate_reason": "all_self_reported_claims_retained",
+      "removed_claim_indices": [],
+      "completion_status": "all_claims_retained_semantic_task_completion_not_independently_verified",
+      "semantic_completion_independently_verified": false
+    },
+    "common_quote_repairs": [],
+    "ordinary_quote_repairs": []
+  },
+  "gate_operational_error": null
+}

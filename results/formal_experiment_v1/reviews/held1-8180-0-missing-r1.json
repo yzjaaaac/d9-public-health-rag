@@ -1,0 +1,84 @@
+{
+  "validation_issue": null,
+  "mapping_NOT_FOR_BLIND_REVIEW": {
+    "J1": "span_verification",
+    "J2": "ordinary_review",
+    "J3": "baseline"
+  },
+  "review": {
+    "assessments": [
+      {
+        "answer_id": "J1",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Evidence lacks botulism content; honest insufficiency statement is appropriate.",
+        "issues": [
+          {
+            "assertion": "Evidence insufficient for botulism response",
+            "evidence_id": "C-38b1664f258979f17b2c",
+            "reason": "All chunks concern pertussis, monkeypox, or hepatitis A, not botulism."
+          }
+        ],
+        "claim_verdicts": [],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J2",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Correctly identifies absence of botulism guidance and summarizes chunk topics accurately.",
+        "issues": [
+          {
+            "assertion": "Chunks concern other topics, none address botulism",
+            "evidence_id": "C-9b86383f05de73c89d6d",
+            "reason": "Monkeypox, pertussis, hepatitis A chunks confirm no botulism content."
+          }
+        ],
+        "claim_verdicts": [],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      },
+      {
+        "answer_id": "J3",
+        "action": "abstention",
+        "support": "supported",
+        "completion": "no_answer",
+        "point_coverage": {},
+        "refusal": "appropriate",
+        "citation_completeness": "not_applicable",
+        "reason": "Accurate absence statement with explicit missing-evidence specification; appropriate refusal.",
+        "issues": [
+          {
+            "assertion": "No botulism guidance present; missing evidence noted",
+            "evidence_id": "C-0e554b455a970ec6c3c9",
+            "reason": "Chunks cover hepatitis A and others, confirming no botulism content."
+          }
+        ],
+        "claim_verdicts": [],
+        "audit_checks": {
+          "requested_content_present": false,
+          "evidence_gap_only": true,
+          "material_logic_problem": false
+        }
+      }
+    ],
+    "reference_problem": false,
+    "reference_note": "",
+    "clinical_truth": "not_evaluated"
+  }
+}
